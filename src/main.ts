@@ -1,13 +1,17 @@
 // Boot: home (chapters + story), room view (?room=Kitchen) or a level (?level=L_Sink).
 // ?debug=1 exposes `rt` and `scene` on window; ?auto=1 plays the level by itself.
-import { Application, Container, Graphics, Text } from 'pixi.js';
+import { Application, Assets, Container, Graphics, Text, type Texture } from 'pixi.js';
 import { openCheat } from './cheat';
 import { emit, levelChanged, registerLevels } from './gamekit';
 import { preloadAudio, unlockAudio } from './engine/audio';
 import { Runtime } from './engine/runtime';
+import { CpoLevel } from './engine/cpo';
 import { Scene } from './engine/scene';
 import type { LevelData, SpriteMeta } from './engine/types';
-import { chapterOf, progress, ROOM_VI, showHome, showStory, type Chapter } from './home';
+import { chapterOf, progress, ROOM_VI, showPlaylistHome, showStory, type Chapter } from './home';
+import { allItems, findItem, itemUrl, loadPlaylist, pdone, picUrl, playable, pskin, roomUrl, skinsOf, type PRoom } from './playlist';
+import { showSheetRoom } from './sheetroom';
+import { showObjectDone } from './objdone';
 import { saveChoice, showRoom } from './room';
 
 const BASE = import.meta.env.BASE_URL + 'data/';
@@ -92,30 +96,44 @@ async function boot(): Promise<void> {
   document.addEventListener('gesturestart', (e) => e.preventDefault());
   document.addEventListener('contextmenu', (e) => e.preventDefault());
 
-  const [mapping, available] = await Promise.all([json<Mapping>('LevelMappings.json'), json<string[]>('levels/index.json').catch(() => ['L_Sink'])]);
+  const [mapping, available, rooms] = await Promise.all([
+    json<Mapping>('LevelMappings.json'),
+    json<string[]>('levels/index.json').catch(() => ['L_Sink']),
+    loadPlaylist().catch(() => [] as PRoom[]),
+  ]);
   const chapters: Chapter[] = mapping.chapters
     .map((c) => ({ code: c.chapterNamecode, levels: c.levels.filter((l) => available.includes(l.levelFilename)).map((l) => ({ file: l.levelFilename, name: l.levelName })) }))
     .filter((c) => c.levels.length);
   const params = new URLSearchParams(location.search);
   const file = params.get('level');
   const room = params.get('room');
+  // the object of the sheet's play order this level was opened as (?p=ID)
+  const pitem = findItem(rooms, Number(params.get('p')) || -1) ?? (file ? allItems(rooms).find((it) => (it.src === 'hc' || it.src === 'cpo') && it.level === file) : undefined);
 
-  // GameKit preview: every object (level) in play order; picking one opens it directly
-  const order = chapters.flatMap((c) => c.levels.map((l) => ({ ...l, room: c.code })));
-  const current = Math.max(0, order.findIndex((l) => l.file === file));
+  // GameKit preview: every object in the sheet's play order (both games); picking one opens it
+  const order = allItems(rooms).filter(playable);
+  const current = Math.max(0, order.findIndex((it) => it.id === pitem?.id));
   registerLevels({
     count: order.length,
-    names: order.map((l) => `${ROOM_VI[l.room] ?? l.room} · ${l.name}`),
+    names: order.map((it) => `${it.room.name} · ${it.name}${it.src === 'ocd' ? ' (OCD)' : it.src === 'cpo' ? ' (CPO)' : ''}`),
     current: () => current + 1,
     goTo: (n) => {
       const next = order[Math.max(0, Math.min(order.length, n) - 1)];
-      if (next && next.file !== file) location.search = `?level=${encodeURIComponent(next.file)}`;
+      if (next && next.id !== pitem?.id) location.href = itemUrl(next);
     },
     settleMs: 2500,
   });
 
+  // a room of the design sheet
+  const sroom = params.get('sroom');
+  if (sroom) {
+    loading(false);
+    await showSheetRoom(rooms, sroom, Number(params.get('fresh')) || 0);
+    return;
+  }
+
   if (!file && !room) {
-    showHome(chapters, () => openCheat(chapters));
+    showPlaylistHome(rooms, () => openCheat(chapters));
     loading(false);
     return;
   }
@@ -147,17 +165,19 @@ async function boot(): Promise<void> {
   }
 
   const lv = file!;
-  const ch = chapterOf(chapters, lv);
-  const info = order.find((l) => l.file === lv);
+  const ch = pitem ? { code: pitem.room.story, levels: [] } : chapterOf(chapters, lv);
+  const title = pitem ? `${pitem.room.name} · ${pitem.name}` : lv;
   levelChanged(current + 1);
-  homeButton(ch?.code);
+  homeButton(pitem ? roomUrl(pitem.room.code) : ch?.code ? `?room=${encodeURIComponent(ch.code)}` : './');
 
   const level = await json<LevelData>(`levels/${lv}.json`);
   // every clip the level uses, fetched and decoded now so sounds come right with the action
-  const clips = new Set(['Pick_Items', 'Item_Drop', 'Squirt', 'Slapping', 'Take_Item_1', 'Success_Long', 'Success_Magic', 'Hammer_Wood', 'Rubbing', 'Sweeping', 'Peel', 'Peel_Tape', 'Soap_Loop', 'Water_Nozzle_Spray_1_Loop', 'Vacuum_Cleaner_Liquid']);
+  const clips = new Set(['Pick_Items', 'Item_Drop', 'Squirt', 'Slapping', 'Take_Item_1', 'Success_Long', 'Success_Magic', 'Success_Short', 'Hammer_Wood', 'Rubbing', 'Sweeping', 'Peel', 'Peel_Tape', 'Soap_Loop', 'Water_Nozzle_Spray_1_Loop', 'Vacuum_Cleaner_Liquid']);
   for (const m of JSON.stringify(level).matchAll(/"audio":\s*"([^"]+)"/g)) clips.add(m[1]);
   preloadAudio(clips);
-  const scene = new Scene(level, layers);
+  // a Clean Perfect OCD level has the sorting layers of that game
+  const cpo = lv.startsWith('C_');
+  const scene = new Scene(level, cpo ? await json<{ id: number }[]>('cpo_sorting_layers.json') : layers);
   scene.spriteMetaOf = (k) => spriteMeta[k];
   loadingProgress(0.2);
   await scene.build(spriteMeta, spineMeta, (f) => loadingProgress(0.2 + 0.78 * f));
@@ -171,12 +191,19 @@ async function boot(): Promise<void> {
     await showStory(ch.code, 'op');
   }
 
+  if (cpo) {
+    await playCpo({ app, scene, title, lv, pitem, auto, current, ch: ch?.code, params });
+    return;
+  }
   const rt = new Runtime(scene, app);
   rt.onChoice = (obj, opt, i) => saveChoice(lv, obj, opt, i);
-  const hud = new Hud(app, info ? `${ROOM_VI[info.room] ?? info.room} · ${info.name}` : lv);
+  const hud = new Hud(app, title);
   rt.onStep = (n, i, total) => {
     hud.setStep(i, total);
     emit('step', { level: current + 1, step: n, index: i + 1, total });
+  };
+  rt.onStepDone = () => {
+    if (!auto) praise();
   };
   const fit = () => {
     scene.layout(app.screen.width, app.screen.height);
@@ -225,7 +252,15 @@ async function boot(): Promise<void> {
   cv.addEventListener('pointerup', up);
   cv.addEventListener('pointercancel', up);
   // pause sounds and time when the app goes to the background
-  document.addEventListener('visibilitychange', () => (document.hidden ? app.ticker.stop() : app.ticker.start()));
+  // (a restart, not just start: a page opened in a background tab can be left without a frame
+  // request and would stay black when it comes to the front)
+  const wake = () => {
+    app.ticker.stop();
+    if (!document.hidden) app.ticker.start();
+  };
+  document.addEventListener('visibilitychange', wake);
+  window.addEventListener('pageshow', wake);
+  window.addEventListener('focus', () => !document.hidden && !app.ticker.started && app.ticker.start());
   cheatButton(() => openCheat(chapters, rt));
 
   if (params.get('debug')) Object.assign(window, { rt, scene, app });
@@ -233,14 +268,140 @@ async function boot(): Promise<void> {
   rt.ui.debugPick = Number(params.get('pick') ?? 0) || 0;
   if (params.get('auto')) autoTest(rt, scene);
 
-  emit('levelStart', { level: current + 1, file: lv, room: info?.room ?? '' });
+  emit('levelStart', { level: current + 1, file: lv, room: pitem?.room.code ?? '' });
   const t0 = performance.now();
+  // a playlist object: its style pick in the level shows the room's skins (the one style pick of
+  // the object: the end card then only shows it)
+  let pickedInLevel = false;
+  // (no such step near the end: the level's style picks take their first option and the room skins
+  // are picked once the last step is done)
+  if (pitem?.art?.skins?.length) {
+    const skins = skinsOf(pitem.art);
+    const icons = await Promise.all(skins.map((k) => Assets.load<Texture>(picUrl(k.pic)).catch(() => null)));
+    if (icons.every((t) => t)) {
+      rt.skinPick = {
+        step: pitem.pick ?? '',
+        title: pitem.name,
+        icons: icons as Texture[],
+        names: skins.map((k) => k.name),
+        onPick: (k) => {
+          pickedInLevel = true;
+          if (!auto) pskin.set(pitem.id, k);
+        },
+      };
+    }
+  }
   await rt.run();
   emit('win', { level: current + 1, file: lv, seconds: Math.round((performance.now() - t0) / 1000) });
   hud.setDone();
-  if (!auto) progress.markDone(lv);
-  // back in the room the object changes to its new look (and the room is finished there)
-  hud.showDone(lv, ch?.code);
+  if (!auto) {
+    progress.markDone(lv);
+    if (pitem) pdone.mark(pitem.id);
+  }
+  // back in the room the object changes to its new look
+  if (pitem?.art) showObjectDone(pitem, [{ label: `Về ${pitem.room.name}`, url: roomUrl(pitem.room.code, auto ? 0 : pitem.id) }, { label: 'Về trang chủ', url: './', alt: true }], !pickedInLevel, auto);
+  else if (pitem) hud.showDone(lv, undefined, { label: `Về ${pitem.room.name}`, url: roomUrl(pitem.room.code, auto ? 0 : pitem.id) });
+  else hud.showDone(lv, ch?.code);
+}
+
+/** A Clean Perfect OCD level (src/engine/cpo.ts): same HUD, praise, room-skin pick after the last
+ * step and end card as the other levels. */
+async function playCpo(o: { app: Application; scene: Scene; title: string; lv: string; pitem: ReturnType<typeof findItem>; auto: boolean; current: number; ch?: string; params: URLSearchParams }): Promise<void> {
+  const { app, scene, title, lv, pitem, auto, current } = o;
+  const rt = new CpoLevel(scene, app);
+  const hud = new Hud(app, title);
+  rt.onStep = (n, i, total) => {
+    hud.setStep(i, total);
+    emit('step', { level: current + 1, step: n, index: i + 1, total });
+  };
+  rt.onStepDone = () => {
+    if (!auto) praise();
+  };
+  const fit = () => {
+    scene.layout(app.screen.width, app.screen.height);
+    hud.layout();
+  };
+  fit();
+  app.renderer.on('resize', fit);
+  let autoT = 0;
+  app.ticker.add((t) => {
+    const dt = Math.min(0.05, t.deltaMS / 1000);
+    rt.update(dt);
+    hud.update(dt, rt.stepProgress);
+    if (rt.fastForwardTo > rt.stepIndex && !rt.finished) {
+      // (stop as soon as the chosen step begins: it is the player's to play)
+      for (let i = 0; i < 30; i++) {
+        rt.update(0.05);
+        if (rt.stepIndex >= rt.fastForwardTo || rt.finished) break;
+        rt.autoStep();
+      }
+    } else rt.fastForwardTo = -1;
+    if (rt.autoPlay && (autoT += dt) > 0.5) {
+      autoT = 0;
+      rt.autoStep();
+    }
+    scene.layout(app.screen.width, app.screen.height);
+  });
+  const cv = app.canvas;
+  let owner = -1;
+  cv.addEventListener('pointerdown', (e) => {
+    unlockAudio();
+    if (owner !== -1) return;
+    owner = e.pointerId;
+    cv.setPointerCapture(e.pointerId);
+    rt.pointerDown(e.offsetX, e.offsetY);
+  });
+  cv.addEventListener('pointermove', (e) => {
+    if (e.pointerId === owner) rt.pointerMove(e.offsetX, e.offsetY);
+  });
+  const up = (e: PointerEvent) => {
+    if (e.pointerId !== owner) return;
+    owner = -1;
+    rt.pointerUp();
+  };
+  cv.addEventListener('pointerup', up);
+  cv.addEventListener('pointercancel', up);
+  const wake = () => {
+    app.ticker.stop();
+    if (!document.hidden) app.ticker.start();
+  };
+  document.addEventListener('visibilitychange', wake);
+  window.addEventListener('pageshow', wake);
+  if (o.params.get('debug')) Object.assign(window, { rt, scene, app });
+  if (o.params.get('auto')) {
+    const t0 = performance.now();
+    const iv = setInterval(() => {
+      for (let i = 0; i < 40; i++) rt.update(0.05);
+      rt.autoStep();
+      if (rt.finished || performance.now() - t0 > 90000) {
+        clearInterval(iv);
+        (window as unknown as { __result: unknown }).__result = { finished: rt.finished, step: rt.stepNames[rt.stepIndex], steps: rt.stepNames.length, fallback: [...rt.qa.fallback], gameTime: Math.round(rt.time) };
+      }
+    }, 0);
+  }
+  emit('levelStart', { level: current + 1, file: lv, room: pitem?.room.code ?? '' });
+  const t0 = performance.now();
+  await rt.run();
+  // the room skins are picked after the last step
+  let picked = false;
+  if (pitem?.art?.skins?.length) {
+    const skins = skinsOf(pitem.art);
+    const icons = await Promise.all(skins.map((k) => Assets.load<Texture>(picUrl(k.pic)).catch(() => null)));
+    if (icons.every((t) => t)) {
+      await rt.ui.choose(skins.map(() => scene.gos[0]), `Chọn kiểu cho ${pitem.name}`, icons as Texture[], skins.map((k) => k.name));
+      if (!auto) pskin.set(pitem.id, rt.ui.picked);
+      picked = true;
+    }
+  }
+  emit('win', { level: current + 1, file: lv, seconds: Math.round((performance.now() - t0) / 1000) });
+  hud.setDone();
+  if (!auto) {
+    progress.markDone(lv);
+    if (pitem) pdone.mark(pitem.id);
+  }
+  if (pitem?.art) showObjectDone(pitem, [{ label: `Về ${pitem.room.name}`, url: roomUrl(pitem.room.code, auto ? 0 : pitem.id) }, { label: 'Về trang chủ', url: './', alt: true }], !picked, auto);
+  else if (pitem) hud.showDone(lv, undefined, { label: `Về ${pitem.room.name}`, url: roomUrl(pitem.room.code, auto ? 0 : pitem.id) });
+  else hud.showDone(lv, o.ch);
 }
 
 /** ?auto=1: plays the level at high speed and leaves a report in window.__result. */
@@ -310,9 +471,25 @@ function autoTest(rt: Runtime, scene: Scene): void {
   }, 0);
 }
 
-function homeButton(room?: string): void {
+/** A praise word popping in the middle of the screen when a step is done. */
+const PRAISE = ['Tuyệt vời!', 'Sạch bong!', 'Hoàn hảo!', 'Xuất sắc!', 'Quá đỉnh!', 'Lấp lánh!', 'Gọn gàng!'];
+function praise(): void {
+  let el = document.querySelector<HTMLElement>('.praise');
+  if (!el) {
+    el = document.createElement('div');
+    el.className = 'praise';
+    document.body.appendChild(el);
+  }
+  el.textContent = PRAISE[Math.floor(Math.random() * PRAISE.length)];
+  el.classList.remove('go');
+  void el.offsetWidth;
+  el.classList.add('go');
+  navigator.vibrate?.(30);
+}
+
+function homeButton(href: string): void {
   const a = document.createElement('a');
-  a.href = room ? `?room=${encodeURIComponent(room)}` : './';
+  a.href = href;
   a.className = 'home';
   a.setAttribute('aria-label', 'Về phòng');
   a.textContent = '⌂';
@@ -397,7 +574,7 @@ class Hud {
     this.layout();
   }
 
-  showDone(level: string, room?: string): void {
+  showDone(level: string, room?: string, next?: { label: string; url: string }): void {
     const w = this.app.screen.width;
     const h = this.app.screen.height;
     const card = new Container();
@@ -419,7 +596,11 @@ class Hud {
       btn.on('pointertap', go);
       card.addChild(btn);
     };
-    button(room ? 'Về căn phòng' : 'Về trang chủ', h / 2 + 30, 0x5bbf72, () => (location.search = room ? `?room=${encodeURIComponent(room)}&fresh=${encodeURIComponent(level)}` : ''));
+    if (next) {
+      button(next.label, h / 2 + 4, 0x5bbf72, () => (location.href = next.url));
+      button('Về trang chủ', h / 2 + 66, 0x8a7a6c, () => (location.href = './'));
+    } else
+      button(room ? 'Về căn phòng' : 'Về trang chủ', h / 2 + 30, 0x5bbf72, () => (location.search = room ? `?room=${encodeURIComponent(room)}&fresh=${encodeURIComponent(level)}` : ''));
     this.view.addChild(card);
   }
 }

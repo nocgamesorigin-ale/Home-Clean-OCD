@@ -99,13 +99,18 @@ export class ChooserUI {
   private queue: Promise<unknown> = Promise.resolve();
 
   /** One picker at a time: a second request waits for the first to be answered. */
-  choose(options: GO[], titleText = 'Chọn một kiểu'): Promise<GO> {
-    const p = this.queue.then(() => this.show(options, titleText));
+  /** Index of the button picked last (options may repeat when pictures are given). */
+  picked = 0;
+
+  /** `icons` / `labels`: pictures and names shown instead of the options' own thumbnails (the
+   * room skins of a playlist object). */
+  choose(options: GO[], titleText = 'Chọn một kiểu', icons?: Texture[], labels?: string[]): Promise<GO> {
+    const p = this.queue.then(() => this.show(options, titleText, icons, labels));
     this.queue = p.catch(() => undefined);
     return p;
   }
 
-  private show(options: GO[], titleText: string): Promise<GO> {
+  private show(options: GO[], titleText: string, icons?: Texture[], labels?: string[]): Promise<GO> {
     const opts = options.filter((o) => o);
     if (!opts.length) return Promise.reject(new Error('no options'));
     this.busy = true;
@@ -130,13 +135,21 @@ export class ChooserUI {
         btn.position.set(x, y);
         const box = new Graphics().roundRect(-cell / 2 + 5, -cell / 2 + 5, cell - 10, cell - 10, 13).fill(0xf3ede4).stroke({ color: 0xd9c8b0, width: 2 });
         btn.addChild(box);
-        const t = this.iconOf(o);
+        const t = icons?.[i] ?? this.iconOf(o);
+        const name = labels?.[i];
         if (t) {
           const s = new Sprite(t);
           s.anchor.set(0.5);
-          const k = (cell - 24) / Math.max(t.width, t.height);
+          const k = (cell - (name ? 30 : 24)) / Math.max(t.width, t.height);
           s.scale.set(k);
+          if (name) s.y = -6;
           btn.addChild(s);
+          if (name) {
+            const lbl = new Text({ text: name, style: { fontFamily: 'system-ui, sans-serif', fontSize: 10, fontWeight: '700', fill: 0x6b5442 } });
+            lbl.anchor.set(0.5, 1);
+            lbl.y = cell / 2 - 8;
+            btn.addChild(lbl);
+          }
         } else {
           const lbl = new Text({ text: String(i + 1), style: { fontSize: 28, fontWeight: '800', fill: 0x6b5442 } });
           lbl.anchor.set(0.5);
@@ -149,6 +162,7 @@ export class ChooserUI {
           this.busy = false;
           this.first = null;
           this.pickers = [];
+          this.picked = i;
           resolve(o);
         };
         if (i === 0) {

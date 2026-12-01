@@ -1,0 +1,756 @@
+{
+  "rooms": [
+    {
+      "code": "LivingRoom",
+      "name": "Phòng khách",
+      "story": "LivingRoom",
+      "bg": {
+        "w": 1024,
+        "h": 1536,
+        "dirty": "r:LivingRoom/bg_dirty.jpg",
+        "clean": "r:LivingRoom/bg_clean.jpg"
+      },
+      "items": [
+        {
+          "id": 4,
+          "name": "Cửa sổ",
+          "src": "hc",
+          "level": "L_Window",
+          "art": {
+            "x": 0.7612,
+            "y": 0.293,
+            "w": 0.2979,
+            "dirty": "r:LivingRoom/obj_04_cua_so_dirty.png",
+            "clean": "r:LivingRoom/obj_04_cua_so_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:LivingRoom/obj_04_cua_so_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:LivingRoom/obj_04_cua_so_skin3.png"
+              }
+            ]
+          },
+          "pick": "TweenStep-ChooseWindow"
+        },
+        {
+          "id": 6,
+          "name": "Lò sưởi",
+          "src": "cpo",
+          "level": "C_51",
+          "art": {
+            "x": 0.2627,
+            "y": 0.348,
+            "w": 0.3809,
+            "dirty": "r:LivingRoom/obj_06_lo_suoi_dirty.png",
+            "clean": "r:LivingRoom/obj_06_lo_suoi_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:LivingRoom/obj_06_lo_suoi_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:LivingRoom/obj_06_lo_suoi_skin3.png"
+              }
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "Tivi",
+          "src": "hc",
+          "level": "L_TV_Inhouse",
+          "art": {
+            "x": 0.8315,
+            "y": 0.5228,
+            "w": 0.2705,
+            "dirty": "r:LivingRoom/obj_05_tivi_dirty.png",
+            "clean": "r:LivingRoom/obj_05_tivi_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:LivingRoom/obj_05_tivi_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:LivingRoom/obj_05_tivi_skin3.png"
+              }
+            ]
+          },
+          "pick": "TweenStep-OptionTV"
+        },
+        {
+          "id": 1,
+          "name": "Thảm 2",
+          "src": "ocd",
+          "level": "21",
+          "art": {
+            "x": 0.5,
+            "y": 0.7832,
+            "w": 1,
+            "pin": [
+              0.1,
+              0.75
+            ],
+            "dirty": "r:LivingRoom/obj_01_tham_2_dirty.png",
+            "clean": "r:LivingRoom/obj_01_tham_2_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:LivingRoom/obj_01_tham_2_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:LivingRoom/obj_01_tham_2_skin3.png"
+              }
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "Ghế sofa",
+          "src": "hc",
+          "level": "L_Sofa",
+          "art": {
+            "x": 0.3618,
+            "y": 0.5999,
+            "w": 0.6338,
+            "dirty": "r:LivingRoom/obj_02_ghe_sofa_dirty.png",
+            "clean": "r:LivingRoom/obj_02_ghe_sofa_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:LivingRoom/obj_02_ghe_sofa_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:LivingRoom/obj_02_ghe_sofa_skin3.png"
+              }
+            ]
+          },
+          "pick": "TweenStep-NewSofa"
+        },
+        {
+          "id": 3,
+          "name": "Bàn trà",
+          "src": "hc",
+          "level": "L_TableLiving",
+          "art": {
+            "x": 0.5225,
+            "y": 0.7432,
+            "w": 0.5527,
+            "dirty": "r:LivingRoom/obj_03_ban_tra_dirty.png",
+            "clean": "r:LivingRoom/obj_03_ban_tra_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:LivingRoom/obj_03_ban_tra_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:LivingRoom/obj_03_ban_tra_skin3.png"
+              }
+            ]
+          },
+          "pick": "TweenStep-ChooseTable"
+        }
+      ]
+    },
+    {
+      "code": "Kitchen",
+      "name": "Phòng bếp",
+      "story": "Kitchen",
+      "bg": {
+        "w": 1024,
+        "h": 1536,
+        "dirty": "r:Kitchen/bg_dirty.jpg",
+        "clean": "r:Kitchen/bg_clean.jpg"
+      },
+      "items": [
+        {
+          "id": 11,
+          "name": "Máy hút mùi",
+          "src": "hc",
+          "level": "L_HoodVent",
+          "art": {
+            "x": 0.3755,
+            "y": 0.2178,
+            "w": 0.2627,
+            "dirty": "r:Kitchen/obj_12_may_hut_mui_dirty.png",
+            "clean": "r:Kitchen/obj_12_may_hut_mui_clean.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Kitchen/obj_12_may_hut_mui_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Kitchen/obj_12_may_hut_mui_skin3.png"
+              }
+            ],
+            "skinName": "Nguyên bản"
+          },
+          "artId": 12,
+          "pick": "TweenStep_Decor"
+        },
+        {
+          "id": 9,
+          "name": "Tủ lạnh",
+          "src": "cpo",
+          "level": "C_5",
+          "art": {
+            "x": 0.1382,
+            "y": 0.5111,
+            "w": 0.2373,
+            "dirty": "r:Kitchen/obj_10_tu_lanh_dirty.png",
+            "clean": "r:Kitchen/obj_10_tu_lanh_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Kitchen/obj_10_tu_lanh_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Kitchen/obj_10_tu_lanh_skin3.png"
+              }
+            ]
+          },
+          "artId": 10
+        },
+        {
+          "id": 10,
+          "name": "Bếp ga",
+          "src": "hc",
+          "level": "L_Stove",
+          "art": {
+            "x": 0.3618,
+            "y": 0.5241,
+            "w": 0.2432,
+            "dirty": "r:Kitchen/obj_11_bep_ga_dirty.png",
+            "clean": "r:Kitchen/obj_11_bep_ga_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Kitchen/obj_11_bep_ga_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Kitchen/obj_11_bep_ga_skin3.png"
+              }
+            ]
+          },
+          "artId": 11
+        },
+        {
+          "id": 8,
+          "name": "Tủ bếp bên dưới",
+          "src": "hc",
+          "level": "L_SinkCabinet",
+          "art": {
+            "x": 0.7393,
+            "y": 0.5007,
+            "w": 0.5137,
+            "pin": [
+              0.3,
+              0.6
+            ],
+            "dirty": "r:Kitchen/obj_09_tu_bep_ben_duoi_dirty.png",
+            "clean": "r:Kitchen/obj_09_tu_bep_ben_duoi_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Kitchen/obj_09_tu_bep_ben_duoi_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Kitchen/obj_09_tu_bep_ben_duoi_skin3.png"
+              }
+            ]
+          },
+          "artId": 9,
+          "pick": "TweenStep_Door"
+        },
+        {
+          "id": 7,
+          "name": "Bồn rửa bát",
+          "src": "ocd",
+          "level": "16",
+          "art": {
+            "x": 0.7334,
+            "y": 0.4238,
+            "w": 0.5215,
+            "dirty": "r:Kitchen/obj_08_bon_rua_bat_dirty.png",
+            "clean": "r:Kitchen/obj_08_bon_rua_bat_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Kitchen/obj_08_bon_rua_bat_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Kitchen/obj_08_bon_rua_bat_skin3.png"
+              }
+            ]
+          },
+          "artId": 8
+        },
+        {
+          "id": 12,
+          "name": "Lò vi sóng",
+          "src": "cpo",
+          "level": "C_6",
+          "art": {
+            "clean": "r:Kitchen/obj_13_lo_vi_song_clean.png",
+            "dirty": "r:Kitchen/obj_13_lo_vi_song_dirty.png",
+            "x": 0.5688,
+            "y": 0.387,
+            "w": 0.1846,
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Kitchen/obj_13_lo_vi_song_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Kitchen/obj_13_lo_vi_song_skin3.png"
+              }
+            ],
+            "skinName": "Nguyên bản"
+          },
+          "artId": 13
+        }
+      ]
+    },
+    {
+      "code": "Bathroom",
+      "name": "Phòng tắm",
+      "story": "Bathroom",
+      "bg": {
+        "w": 1024,
+        "h": 1536,
+        "dirty": "r:Bathroom/bg_dirty.jpg",
+        "clean": "r:Bathroom/bg_clean.jpg"
+      },
+      "items": [
+        {
+          "id": 16,
+          "name": "Quạt gió",
+          "src": "hc",
+          "level": "L_VentilationFan_Reskin",
+          "art": {
+            "x": 0.3687,
+            "y": 0.2409,
+            "w": 0.1455,
+            "dirty": "r:Bathroom/obj_17_quat_gio_dirty.png",
+            "clean": "r:Bathroom/obj_17_quat_gio_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Bathroom/obj_17_quat_gio_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bathroom/obj_17_quat_gio_skin3.png"
+              }
+            ]
+          },
+          "artId": 17,
+          "pick": "TweenStep-ChooseNewCover"
+        },
+        {
+          "id": 15,
+          "name": "Bồn tiểu",
+          "src": "ocd",
+          "level": "11",
+          "art": {
+            "x": 0.2383,
+            "y": 0.5023,
+            "w": 0.0977,
+            "dirty": "r:Bathroom/obj_16_bon_tieu_dirty.png",
+            "clean": "r:Bathroom/obj_16_bon_tieu_clean.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Bathroom/obj_16_bon_tieu_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bathroom/obj_16_bon_tieu_skin3.png"
+              }
+            ],
+            "skinName": "Nguyên bản"
+          },
+          "artId": 16
+        },
+        {
+          "id": 17,
+          "name": "Bồn rửa mặt",
+          "src": "cpo",
+          "level": "C_3",
+          "art": {
+            "x": 0.8267,
+            "y": 0.4427,
+            "w": 0.292,
+            "dirty": "r:Bathroom/obj_18_bon_rua_mat_dirty.png",
+            "clean": "r:Bathroom/obj_18_bon_rua_mat_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Bathroom/obj_18_bon_rua_mat_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bathroom/obj_18_bon_rua_mat_skin3.png"
+              }
+            ]
+          },
+          "artId": 18
+        },
+        {
+          "id": 13,
+          "name": "Bồn tắm",
+          "src": "hc",
+          "level": "L_Bathtub_Reskin",
+          "art": {
+            "x": 0.5239,
+            "y": 0.5811,
+            "w": 0.46,
+            "dirty": "r:Bathroom/obj_14_bon_tam_dirty.png",
+            "clean": "r:Bathroom/obj_14_bon_tam_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Bathroom/obj_14_bon_tam_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bathroom/obj_14_bon_tam_skin3.png"
+              }
+            ]
+          },
+          "artId": 14
+        },
+        {
+          "id": 14,
+          "name": "Bồn cầu",
+          "src": "hc",
+          "level": "L_Toilet",
+          "art": {
+            "x": 0.1431,
+            "y": 0.6227,
+            "w": 0.2334,
+            "dirty": "r:Bathroom/obj_15_bon_cau_dirty.png",
+            "clean": "r:Bathroom/obj_15_bon_cau_clean.png",
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Bathroom/obj_15_bon_cau_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bathroom/obj_15_bon_cau_skin3.png"
+              }
+            ]
+          },
+          "artId": 15,
+          "pick": "TweenStep-NewToilet"
+        },
+        {
+          "id": 18,
+          "name": "Máy giặt",
+          "src": "cpo",
+          "level": "C_1",
+          "art": {
+            "x": 0.8428,
+            "y": 0.6195,
+            "w": 0.252,
+            "dirty": "r:Bathroom/obj_19_may_giat_dirty.png",
+            "clean": "r:Bathroom/obj_19_may_giat_clean.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Bathroom/obj_19_may_giat_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bathroom/obj_19_may_giat_skin3.png"
+              }
+            ],
+            "skinName": "Nguyên bản"
+          },
+          "artId": 19
+        }
+      ]
+    },
+    {
+      "code": "Garage",
+      "name": "Gara",
+      "story": "Gara",
+      "items": [
+        {
+          "id": 19,
+          "name": "Xe đạp",
+          "src": "hc",
+          "level": "L_Bicycle"
+        },
+        {
+          "id": 20,
+          "name": "Ô tô",
+          "src": "cpo",
+          "level": "C_24"
+        },
+        {
+          "id": 21,
+          "name": "Máy cắt cỏ",
+          "src": "cpo",
+          "level": "C_48"
+        },
+        {
+          "id": 22,
+          "name": "Giá treo dụng cụ",
+          "src": "hc",
+          "level": "L_Toolrack_Gara"
+        },
+        {
+          "id": 23,
+          "name": "Máy phát điện",
+          "src": null,
+          "level": null
+        }
+      ]
+    },
+    {
+      "code": "Office",
+      "name": "Phòng làm việc",
+      "story": "Inhouse",
+      "bg": {
+        "w": 582,
+        "h": 1024,
+        "dirty": "h:bg_002__9c278280",
+        "clean": "h:bg_001__9c0cdcb5"
+      },
+      "items": [
+        {
+          "id": 29,
+          "name": "Cúp",
+          "src": "ocd",
+          "level": "15",
+          "art": {
+            "x": 0.57,
+            "y": 0.585,
+            "w": 0.085,
+            "dirty": "o:f7f8012b8efbbbb4.webp",
+            "clean": "o:0efaff5ea1718514.webp"
+          },
+          "artId": 30
+        },
+        {
+          "id": 24,
+          "name": "Bàn làm việc",
+          "src": "hc",
+          "level": "L_Table",
+          "art": {
+            "x": 0.45,
+            "y": 0.71,
+            "w": 0.64,
+            "dirty": "h:ban__3270fc25",
+            "clean": "h:ban_01__d7faf936",
+            "pin": [
+              0.5,
+              0.72
+            ],
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "h:ban_02__7074612b"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "h:ban_03__e84dd251"
+              }
+            ]
+          },
+          "artId": 25,
+          "pick": "TweenStep-NewTable"
+        },
+        {
+          "id": 25,
+          "name": "Lọ hoa",
+          "src": null,
+          "level": null
+        },
+        {
+          "id": 26,
+          "name": "Laptop",
+          "src": "ocd",
+          "level": "32",
+          "art": {
+            "x": 0.42,
+            "y": 0.575,
+            "w": 0.24,
+            "clean": "o:7c0117ec1883a6b4.webp"
+          },
+          "artId": 27
+        },
+        {
+          "id": 31,
+          "name": "Túi da",
+          "src": "ocd",
+          "level": "30",
+          "art": {
+            "x": 0.86,
+            "y": 0.77,
+            "w": 0.24,
+            "dirty": "o:8dc0c85e7254ca94.webp",
+            "clean": "o:25a1955b956ba574.webp"
+          },
+          "artId": 32
+        },
+        {
+          "id": 28,
+          "name": "Ghế gỗ làm việc",
+          "src": null,
+          "level": null
+        },
+        {
+          "id": 27,
+          "name": "Đôi giày vàng",
+          "src": "ocd",
+          "level": "17",
+          "art": {
+            "x": 0.26,
+            "y": 0.85,
+            "w": 0.3,
+            "dirty": "o:61c63e035b1dc104.webp",
+            "clean": "o:f88976a6b9d1ebe4.webp"
+          },
+          "artId": 28
+        },
+        {
+          "id": 30,
+          "name": "Quả bóng đá",
+          "src": "ocd",
+          "level": "13",
+          "art": {
+            "x": 0.72,
+            "y": 0.86,
+            "w": 0.15,
+            "dirty": "o:7eb8ebca97b62664.webp",
+            "clean": "o:48252bd4e2a88f24.webp"
+          },
+          "artId": 31
+        }
+      ]
+    },
+    {
+      "code": "Yard",
+      "name": "Sân nhà",
+      "story": "Yard",
+      "bg": {
+        "w": 513,
+        "h": 1024,
+        "dirty": "h:bg_old__3c119ede",
+        "clean": "h:bg_new__bc73eb8e",
+        "cleanWith": 33
+      },
+      "items": [
+        {
+          "id": 34,
+          "name": "Tổ ong",
+          "src": "ocd",
+          "level": "9",
+          "art": {
+            "x": 0.2,
+            "y": 0.22,
+            "w": 0.17,
+            "dirty": "o:855ac7f8edebb484.webp",
+            "clean": "o:ae271b80547040d4.webp"
+          },
+          "artId": 35
+        },
+        {
+          "id": 35,
+          "name": "Tháp nước",
+          "src": null,
+          "level": null
+        },
+        {
+          "id": 33,
+          "name": "Bể bơi",
+          "src": "hc",
+          "level": "L_Pool_Pool_New",
+          "art": {
+            "x": 0.5,
+            "y": 0.58,
+            "w": 0.8,
+            "dirty": "h:pool_dirty__4b284ab3",
+            "clean": "h:pool_clean__836e2d89"
+          },
+          "artId": 34
+        },
+        {
+          "id": 32,
+          "name": "Dọn cỏ",
+          "src": "hc",
+          "level": "L_Grass",
+          "art": {
+            "x": 0.45,
+            "y": 0.8,
+            "w": 0.5,
+            "dirty": "h:road__c2e55a96",
+            "clean": "h:road_2__b2a93daa",
+            "pin": [
+              0.55,
+              0.45
+            ],
+            "skinName": "Nguyên bản",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "h:road_3__247b590f"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "h:road_4__abd4b739"
+              }
+            ]
+          },
+          "artId": 33,
+          "pick": "TweenStep-ChooseNewRoad"
+        },
+        {
+          "id": 36,
+          "name": "Móng ngựa",
+          "src": "ocd",
+          "level": "10",
+          "art": {
+            "x": 0.8,
+            "y": 0.84,
+            "w": 0.17,
+            "dirty": "o:afb49230d97dc084.webp",
+            "clean": "o:8c6ebde7d60e46c4.webp"
+          },
+          "artId": 37
+        }
+      ]
+    }
+  ]
+}

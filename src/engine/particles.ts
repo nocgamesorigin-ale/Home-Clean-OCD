@@ -32,6 +32,8 @@ export interface PSData {
   vel?: [number, number];
   force?: [number, number];
   sheet?: [number, number, number];
+  /** Unity scalingMode (0 hierarchy, 1 local, 2 shape); only in newer exports */
+  scaling?: number;
 }
 
 interface Part {
@@ -137,6 +139,8 @@ export class Emitter {
   container = false;
   /** water jets: tiny fast drops drawn as long lines */
   private readonly jet: boolean;
+  /** Unity's stretched billboard (render mode 1), when the export says so */
+  private readonly stretch: { v: number; l: number } | null;
 
   constructor(
     readonly go: GO,
@@ -144,6 +148,7 @@ export class Emitter {
     rend: CompData | undefined,
   ) {
     if (rend?.additive) this.view.blendMode = 'add';
+    this.stretch = rend?.mode === 1 ? { v: Number(rend.vscale) || 0, l: Number(rend.lscale ?? 2) } : null;
     this.jet = /drop|water|spray|jet|nozzle|hose/i.test(`${go.name} ${go.parent?.name ?? ''} ${(rend?.tex as string) ?? ''}`);
     const key = rend?.tex as string | undefined;
     this.hasTex = !!key;
@@ -202,6 +207,7 @@ export class Emitter {
   }
 
   private zCache: [number, number] | null = null;
+  private localAt: { x: number; y: number } | null = null;
 
   private spawn(world: Container): void {
     if (this.parts.length >= Math.min(this.d.max, 400)) return;
@@ -258,7 +264,10 @@ export class Emitter {
       dx /= len;
       dy /= len;
     }
-    const speed = rnd(this.d.speed);
+    let speed = rnd(this.d.speed);
+    // a jet fired into the picture (hundreds of units a second, toward the surface): in the
+    // original it reads as a mist cloud at the nozzle, not a streak across the screen
+    if (this.d.scaling !== undefined && speed > 40) speed = 1.2 / Math.max(0.2, (this.d.life[0] + this.d.life[1]) / 2);
     const cols = this.d.colors;
     const c0 = cols[Math.floor(Math.random() * cols.length)] ?? [1, 1, 1, 1];
     const s = this.pool.pop() ?? new Sprite();
@@ -270,8 +279,14 @@ export class Emitter {
     // Unity scales particles with the transforms above the system (effects sit under tools scaled < 1)
     // (the longer axis, not the area: a system turned 90° about X — Unity's usual cone setup —
     // has one axis flattened to ~0 in 2D, and the area would shrink its particles to nothing)
-    const hs = Math.min(1, Math.max(Math.hypot(m.a, m.b), Math.hypot(m.c, m.d)) || 1);
-    this.parts.push({ s, x: wx, y: wy, vx: dx * speed, vy: dy * speed, age: 0, life: Math.max(0.05, rnd(this.d.life)), size: rnd(this.d.size) * hs, rot: rnd(this.d.rot), spin, tint: c0, frame });
+    const lossy = Math.max(Math.hypot(m.a, m.b), Math.hypot(m.c, m.d)) || 1;
+    const sc = this.d.scaling;
+    // newer exports know Unity's scaling mode: hierarchy scales size and speed with every
+    // transform above, local with the system's own scale only, shape not at all
+    const own = Math.abs((this.go.data.scale as number[] | undefined)?.[0] ?? 1);
+    const hs = sc === undefined ? Math.min(1, lossy) : sc === 0 ? lossy : sc === 1 ? own : 1;
+    const vs = sc === 0 ? lossy : 1;
+    this.parts.push({ s, x: wx, y: wy, vx: dx * speed * vs, vy: dy * speed * vs, age: 0, life: Math.max(0.05, rnd(this.d.life)), size: rnd(this.d.size) * hs, rot: rnd(this.d.rot), spin, tint: c0, frame });
   }
 
   private recycle(p: Part): void {
@@ -322,6 +337,12 @@ export class Emitter {
         }
       }
     }
+    // local simulation (newer exports): the particles go along with the emitter (a tool's spray)
+    if (this.d.scaling !== undefined && this.d.space === 0 && active) {
+      const { x, y } = this.emitterFrame(world);
+      if (this.localAt) for (const p of this.parts) (p.x += x - this.localAt.x), (p.y += y - this.localAt.y);
+      this.localAt = { x, y };
+    } else this.localAt = null;
     const g = -9.81 * this.d.gravity;
     for (let i = this.parts.length - 1; i >= 0; i--) {
       const p = this.parts[i];
@@ -353,7 +374,12 @@ export class Emitter {
       // startSize is the particle's world size; the world is y-up, sprites are y-down
       const sc = size / Math.max(tw, th);
       const v = Math.hypot(vx, vy);
-      if (v > 3.5 && !this.d.spin && size < 0.6) {
+      if (this.stretch) {
+        // stretched billboard: length = size × lengthScale + speed × velocityScale
+        s.rotation = Math.atan2(vy, vx);
+        const len = Math.max(size, size * this.stretch.l + v * this.stretch.v);
+        s.scale.set(len / tw, -size / th);
+      } else if (v > 3.5 && !this.d.spin && size < 0.6) {
         // fast sprays are Unity's stretched billboards: a streak along the velocity
         // (a water jet is hundreds of tiny drops drawn as lines)
         s.rotation = Math.atan2(vy, vx);

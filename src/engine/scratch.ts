@@ -64,8 +64,10 @@ export class ScratchCard {
   mode: number;
   private rt: RenderTexture | null = null;
   private maskSprite: Sprite | null = null;
-  private stamp = new Sprite(brush());
-  /** the blend mode of the root of a render call is ignored: the stamp sits in a container */
+  /** stamps of one stroke, drawn into the mask in a single render pass (one batch) */
+  private stamps: Sprite[] = [];
+  private used = 0;
+  /** the blend mode of the root of a render call is ignored: the stamps sit in a container */
   private stampRoot = new Container();
   private opaque = new Uint8Array(GRID * GRID);
   private painted = new Uint8Array(GRID * GRID);
@@ -81,8 +83,6 @@ export class ScratchCard {
     private readonly renderer: Renderer,
   ) {
     this.mode = num(data.Mode);
-    this.stamp.anchor.set(0.5);
-    this.stampRoot.addChild(this.stamp);
     this.setup();
   }
 
@@ -147,6 +147,13 @@ export class ScratchCard {
   /** Brush at a world-space point with a radius in world units. */
   /** Returns true when the brush touched the surface. */
   scratchAt(world: Point, worldRadius: number, worldToGlobal: (p: Point) => Point): boolean {
+    const hit = this.stampAt(world, worldRadius, worldToGlobal);
+    this.flush();
+    return hit;
+  }
+
+  /** Queue one stamp (drawn by flush) and mark the progress grid under it. */
+  private stampAt(world: Point, worldRadius: number, worldToGlobal: (p: Point) => Point): boolean {
     const s = this.surface?.sprite;
     if (!s || !this.rt || !this.go.selfActive) return false;
     const local = s.toLocal(worldToGlobal(world));
@@ -155,25 +162,46 @@ export class ScratchCard {
     const px = local.x + s.anchor.x * this.texW;
     const py = local.y + s.anchor.y * this.texH;
     if (px < -rPx || py < -rPx || px > this.texW + rPx || py > this.texH + rPx) return false;
-    this.stamp.position.set(px / 2, py / 2);
-    this.stamp.width = this.stamp.height = rPx;
-    this.stamp.blendMode = this.mode === 0 ? 'erase' : 'normal';
-    this.renderer.render({ container: this.stampRoot, target: this.rt, clear: false });
+    let st = this.stamps[this.used];
+    if (!st) {
+      st = new Sprite(brush());
+      st.anchor.set(0.5);
+      this.stamps.push(st);
+      this.stampRoot.addChild(st);
+    }
+    this.used++;
+    st.visible = true;
+    st.position.set(px / 2, py / 2);
+    st.width = st.height = rPx;
+    st.blendMode = this.mode === 0 ? 'erase' : 'normal';
     // progress grid
     const gx = (px / this.texW) * GRID;
     const gy = (py / this.texH) * GRID;
     // the stamp is rPx wide in the half-size mask = a radius of rPx texture pixels
     const gr = (rPx / this.texW) * GRID + 0.5;
     const gry = (rPx / this.texH) * GRID + 0.5;
+    // the brush "touches" only over the surface's drawn shape, not the empty corners of its
+    // picture: the rubbing effects and sounds start on the dirt, not next to it
+    let touched = false;
     for (let j = Math.max(0, Math.floor(gy - gry)); j <= Math.min(GRID - 1, Math.ceil(gy + gry)); j++)
       for (let i = Math.max(0, Math.floor(gx - gr)); i <= Math.min(GRID - 1, Math.ceil(gx + gr)); i++) {
         const k = j * GRID + i;
-        if (!this.opaque[k] || this.painted[k]) continue;
+        if (!this.opaque[k]) continue;
         if (((i + 0.5 - gx) / gr) ** 2 + ((j + 0.5 - gy) / gry) ** 2 > 1) continue;
+        touched = true;
+        if (this.painted[k]) continue;
         this.painted[k] = 1;
         this.count++;
       }
-    return true;
+    return touched;
+  }
+
+  /** Draw the queued stamps into the mask in one pass. */
+  private flush(): void {
+    if (!this.used || !this.rt) return;
+    for (let i = this.used; i < this.stamps.length; i++) this.stamps[i].visible = false;
+    this.renderer.render({ container: this.stampRoot, target: this.rt, clear: false });
+    this.used = 0;
   }
 
   /** A stroke from a to b: stamps along the segment so a fast swipe leaves no gaps. */
@@ -183,8 +211,9 @@ export class ScratchCard {
     let hit = false;
     for (let i = 1; i <= n; i++) {
       const k = i / n;
-      hit = this.scratchAt(new Point(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k), worldRadius, worldToGlobal) || hit;
+      hit = this.stampAt(new Point(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k), worldRadius, worldToGlobal) || hit;
     }
+    this.flush();
     return hit;
   }
 

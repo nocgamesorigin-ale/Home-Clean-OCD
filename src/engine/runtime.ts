@@ -7,7 +7,7 @@
 //    until they finish.
 // A "holder" GameObject (ActionsOnDoneHolder, TweenOnTrigger, a DragColliderTarget...)
 // runs its children's actions the same way when its event fires.
-import { Assets, Graphics, Matrix, Point, Rectangle, type Application, type Texture } from 'pixi.js';
+import { Assets, Graphics, Matrix, Point, Rectangle, Sprite, type Application, type Texture } from 'pixi.js';
 import { play, stopLoops, type Voice } from './audio';
 import { syncSpinePart, type GO, type Scene } from './scene';
 import type { Spine } from '@esotericsoftware/spine-pixi-v8';
@@ -90,6 +90,11 @@ export class Runtime {
   finished = false;
   /** Called for every step start, for the HUD. */
   onStep?: (name: string, index: number, total: number) => void;
+  /** A playlist object's style pick: the step that shows the room skins, their pictures and names,
+   * and what to do with the skin index picked (other ChooseOption steps then pick their first). */
+  skinPick?: { step: string; title: string; icons: Texture[]; names: string[]; onPick: (k: number) => void; atEnd?: boolean };
+  /** A step the player worked on is finished (not the last one). */
+  onStepDone?: (name: string, index: number) => void;
   /** A decoration / style was picked (object namecode, option namecode), for the home rooms. */
   onChoice?: (obj: string, option: string, index: number) => void;
   /** Step names of the level, and the one being played. */
@@ -189,8 +194,29 @@ export class Runtime {
   /** Seconds since the player last touched the screen (drives the hand hint). */
   private idle = 0;
 
+  /** A held tool leans with the finger's motion and comes upright when it stops (added on top of
+   * its own rotation, taken off again when it is let go). */
+  private lean: { it: GO; applied: number; v: number; born: number } | null = null;
+
+  private updateLean(dt: number): void {
+    const L = this.lean;
+    if (!L) return;
+    const held = this.drag?.item === L.it && L.it.activeInHierarchy;
+    // (the first moments of a grab belong to the tool's own pick-up turn)
+    const target = held && this.time - L.born > 0.25 ? clamp(L.v * 1.6, -0.18, 0.18) : 0;
+    L.v *= Math.exp(-dt * 10);
+    const next = L.applied + (target - L.applied) * Math.min(1, dt * 12);
+    L.it.view.rotation += next - L.applied;
+    L.applied = next;
+    if (!held && Math.abs(next) < 0.002) {
+      L.it.view.rotation -= next;
+      this.lean = null;
+    }
+  }
+
   update(dt: number): void {
     this.time += dt;
+    this.updateLean(dt);
     for (const g of this.randomAnims) {
       const on = g.activeInHierarchy;
       if (on && !this.shownBefore.has(g)) {
@@ -393,14 +419,86 @@ export class Runtime {
 
   // ---- script -----------------------------------------------------------------
 
+  /** Page pictures of the UI "books" (BookCurl stickers such as newspapers), by BookCurl id. */
+  private bookPages = new Map<number, Sprite>();
+
+  /** The original draws some stickers (newspapers on a window) with a UI page-curl "book" the
+   * web does not have: its page picture is drawn in its place from the start, on the object's
+   * surface but under what is dragged off it (planks, trash, tools). */
+  private makeBookPages(): void {
+    for (const bc of this.scene.gos) {
+      const curl = bc.comp('BookCurl');
+      if (!curl || this.bookPages.has(bc.id)) continue;
+      const book = this.scene.get(curl.m_Book as Ref);
+      const key = (book?.comp('Book')?.bookPages as { sprite?: string }[] | undefined)?.find((pg) => pg?.sprite)?.sprite;
+      // a sticker that has its own sprite in the scene is peeled as that sprite
+      if (!key || this.scene.gos.some((o) => o.comp('SpriteRenderer')?.sprite === key)) continue;
+      const tex = Assets.get<Texture>('s:' + key);
+      const meta = this.scene.spriteMetaOf?.(key);
+      const spot = this.scene.get(book?.comp('Book')?.RightNext as Ref) ?? book;
+      if (!tex || !meta || !spot) continue;
+      const pic = new Sprite(tex);
+      pic.anchor.set(0.5);
+      // UI pixels: one unit per pixel under the book's 0.01 scale
+      pic.scale.set(meta.w / meta.iw, -(meta.h / meta.ih));
+      spot.view.addChild(pic);
+      // shown when its step comes (placePage): what covered it before is gone by then
+      pic.visible = false;
+      this.scene.layer.attach(pic);
+      this.bookPages.set(bc.id, pic);
+    }
+  }
+
+  /** A book page comes in on the surface: just above what is under it now (not the tools).
+   * False (and the page dropped) when it would not land sensibly on screen: the UI rect sizes are
+   * not exported, and a book under a stretched canvas comes out misplaced. */
+  private placePage(pic: Sprite): boolean {
+    // (measured shown: a hidden sprite has no bounds)
+    pic.alpha = 0;
+    pic.visible = true;
+    const c = pic.getBounds();
+    const cx = c.x + c.width / 2;
+    const cy = c.y + c.height / 2;
+    const W = this.app.screen.width;
+    const H = this.app.screen.height;
+    if (cx < 0 || cy < 0 || cx > W || cy > H || c.width > W * 1.2 || c.height > H * 1.2 || c.width < 8 || c.height < 8) {
+      pic.destroy();
+      return false;
+    }
+    const dragged = (o: GO) => {
+      for (let a: GO | null = o; a; a = a.parent) if (a.comps().some((x) => x.t === 'DraggableItem' || 'm_DragCollider' in x)) return true;
+      return false;
+    };
+    let top = 0;
+    for (const o of this.scene.gos)
+      if (o.sprite && o.sprite.visible && o.activeInHierarchy && !dragged(o) && o.sprite.getBounds().containsPoint(cx, cy)) top = Math.max(top, o.sortKey);
+    pic.zIndex = top + 1;
+    this.scene.layer.sortRenderLayerChildren();
+    void this.tween(0.35, (k) => (pic.alpha = k));
+    return true;
+  }
+
   /** Plays the level's steps; `seq` picks another sequence holder (a room's SequenceManagerOverview). */
   async run(seq?: GO): Promise<void> {
+    this.makeBookPages();
     const sm = seq ?? this.scene.gos.find((g) => g.comp('SequenceManager'));
     if (!sm) return;
     const steps: GO[] = [];
     for (const seq of sm.children) if (seq.comp('TweenSequence') && seq.selfActive) for (const st of seq.children) if (st.comp('TweenStep') && st.selfActive) steps.push(st);
     this.stepNames = steps.map((s) => s.name);
     this.cleanEndIndex = cleanEnd(steps);
+    // the object's room-skin pick comes after the last step the player works on: the level's own
+    // style step is used only when nothing but other style picks / scenery follows it, else the
+    // pick shows once every step is done
+    const sp = this.skinPick;
+    if (sp) {
+      const at = steps.findIndex((st) => st.name === sp.step);
+      const worked = (st: GO) => descendants(st).some((o) => o.selfActive && o.comps().some((c) => c.m_Enabled !== 0 && isTask(c) && c.t !== 'ChooseOption'));
+      if (at < 0 || steps.slice(at + 1).some(worked)) {
+        sp.step = '';
+        sp.atEnd = true;
+      }
+    }
     for (let i = 0; i < steps.length; i++) {
       this.stepIndex = i;
       this.stepName = steps[i].name;
@@ -428,6 +526,13 @@ export class Runtime {
       });
       await this.runList(steps[i].children);
       if (wantUI && !uiSeen && !this.badge.shown) this.qa.noToolUI.add(steps[i].name);
+      // a cleaning step the player worked on is done: a chime, a sparkle over the object and a
+      // praise word (not the closing style picks; the last step gets the level's big celebration)
+      if (this.stepKeys.size && i < steps.length - 1 && i < this.cleanEndIndex) {
+        play('Success_Short', { volume: 0.7 });
+        this.fx.burst('sparkle', this.scene.camX, this.scene.camY, 16, this.scene.camSize * 0.55);
+        this.onStepDone?.(steps[i].name, i);
+      }
       this.stepProgress = 1;
       await this.sleep(0.6);
       stepDone = true;
@@ -441,6 +546,11 @@ export class Runtime {
       this.slotFlush.clear();
       this.voices.clear();
       this.dragVoice = null;
+    }
+    if (sp?.atEnd && sp.icons.length) {
+      const o = this.scene.gos[0];
+      await this.ui.choose(sp.icons.map(() => o), `Chọn kiểu cho ${sp.title}`, sp.icons, sp.names);
+      sp.onPick(this.ui.picked);
     }
     this.progress = 1;
     this.stopSounds();
@@ -519,15 +629,19 @@ export class Runtime {
         for (const o of this.gosOf(c.m_ListSprite)) if (o.sprite) o.sprite.renderable = !!c.active;
         return;
       case 'MoveObjectIn': {
-        const objs = this.gosOf(c.m_GameObj, c.m_ListGameObject);
-        const targets = this.gosOf(c.m_TargetObject, c.m_ListTargetObject);
+        // two pairings: m_GameObj -> m_TargetObject, and m_ListGameObject[i] -> m_ListTargetObject[i].
+        // A target without its object is ignored (L_Grass "Raker": m_TargetObject = the raker itself,
+        // which merged into one list sent the raker onto its own off-screen spot)
+        const pairs: [GO, GO | undefined][] = [];
+        const single = this.gosOf(c.m_GameObj);
+        const singleT = this.gosOf(c.m_TargetObject);
+        for (const o of single) pairs.push([o, singleT[0]]);
+        const list = this.gosOf(c.m_ListGameObject);
+        const listT = this.gosOf(c.m_ListTargetObject);
+        list.forEach((o, i) => pairs.push([o, listT[i] ?? listT[0] ?? singleT[0]]));
         await Promise.all(
-          objs.map((o, i) => {
-            const t = targets[i] ?? targets[0];
-            if (!t) return Promise.resolve();
-            // like DOTween: moves the object, switched on or not
-            return this.moveTo(o, t.worldPos(), T);
-          }),
+          // like DOTween: moves the object, switched on or not
+          pairs.map(([o, t]) => (t ? this.moveTo(o, t.worldPos(), T) : Promise.resolve())),
         );
         return;
       }
@@ -1367,7 +1481,7 @@ export class Runtime {
         // m_CompleteBySlot: how many slots finish the task (0 = all). A scrape over 136 debris
         // points needs only a few: the scratch card next to it decides when the job is done
         const needN = Math.max(0, num(c.m_CompleteBySlot));
-        // a spray / scrape over many points (foam spots, debris): 80% of them finish the job and
+        // a spray / scrape over many points (foam spots, debris): 85% of them finish the job and
         // the rest follow by themselves; a few slots to put things in all count
         const many = slots.length >= 6 && needN === 0;
         const live = () => slots.filter((s) => fired.has(s.go) || s.go.selfActive).length;
@@ -1544,8 +1658,8 @@ export class Runtime {
             best = avg;
             gainAt = this.time;
           }
-          // 80% of the job done: the rest cleans itself (a quick fade), no hunting for the last bits
-          const stalled = avg >= 0.7 && this.time - gainAt > 1.2;
+          // 85% of the job done: the rest cleans itself (a quick fade), no hunting for the last bits
+          const stalled = avg >= 0.78 && this.time - gainAt > 1.5;
           if (stalled || avg >= AUTO_DONE || cards.every((k) => k.progress >= need(k))) {
             // (a card the next step switches to the other mode meanwhile is left alone)
             const modes = cards.map((k) => k.mode);
@@ -1610,7 +1724,19 @@ export class Runtime {
       case 'ChooseOptionTool': {
         const opts = refs(c.m_ListOption).map((r) => this.scene.get(r)).filter((o): o is GO => !!o);
         if (!opts.length) return null;
-        void this.ui.choose(opts, c.t === 'ChooseOptionTool' ? 'Chọn dụng cụ' : 'Chọn một kiểu').then(async (o) => {
+        // a playlist object: its one style pick shows the room's skins (the room shows the one picked);
+        // the level's other style picks take their first option without asking
+        const sp = c.t === 'ChooseOption' ? this.skinPick : undefined;
+        let chosen: Promise<GO>;
+        if (sp && this.stepName === sp.step) {
+          const shown = sp.icons.map((_, k) => opts[Math.min(k, opts.length - 1)]);
+          chosen = this.ui.choose(shown, `Chọn kiểu cho ${sp.title}`, sp.icons, sp.names).then((o) => {
+            sp.onPick(this.ui.picked);
+            return o;
+          });
+        } else if (sp) chosen = Promise.resolve(opts[0]);
+        else chosen = this.ui.choose(opts, c.t === 'ChooseOptionTool' ? 'Chọn dụng cụ' : 'Chọn một kiểu');
+        void chosen.then(async (o) => {
           this.lastChoice = o;
           const nc = o.comps().find((x) => 'namecode' in x)?.namecode as string | undefined;
           if (c.m_ObjNamecode && nc) this.onChoice?.(c.m_ObjNamecode as string, nc, opts.indexOf(o));
@@ -1745,6 +1871,9 @@ export class Runtime {
         task.onTap = (p) => {
           if (area.length && !area.some((a) => this.contains(a, p))) return;
           n++;
+          // the tap lands: a little sparkle where the finger hit (the original's click tweens are
+          // sometimes not exported, and a tap with no answer reads as a miss)
+          this.fx.burst('sparkle', p.x, p.y, 10, 0.5);
           if (onClick) void this.runList(onClick.children);
           if (n >= need) {
             for (const r of refs(c.m_ListTweenOnDone)) {
@@ -1760,7 +1889,13 @@ export class Runtime {
         return task;
       }
       case 'BookCurlObject': {
-        const curls = this.gosOf(c.m_ListBookCurl);
+        let curls = this.gosOf(c.m_ListBookCurl);
+        // a list whose stickers were not exported (null refs): the level's stickers no other
+        // BookCurlObject peels
+        if (!curls.length && Array.isArray(c.m_ListBookCurl) && c.m_ListBookCurl.length) {
+          const claimed = new Set(this.scene.gos.flatMap((o) => o.comps().filter((x) => x.t === 'BookCurlObject').flatMap((x) => this.gosOf(x.m_ListBookCurl))));
+          curls = this.scene.gos.filter((o) => o.comp('BookCurl') && o.activeInHierarchy && !claimed.has(o));
+        }
         if (!curls.length) return null;
         // the original peels a copy of each sticker drawn by a UI "book" (page curl), which the web
         // does not draw: the sticker's own sprite (same picture) is peeled off with the finger instead
@@ -1802,6 +1937,7 @@ export class Runtime {
           if (--left <= 0) void this.sleep(0.5).then(task.finish);
         };
         const own = pairs.filter((x): x is { bc: GO; go: GO } => !!x.go);
+        for (const x of own) this.bookPages.get(x.bc.id)?.destroy();
         if (own.length) {
           for (const x of own) x.go.setActive(true); // the step hid them for the book copies
           task.items = own.map((x) => x.go);
@@ -1817,15 +1953,38 @@ export class Runtime {
             for (const m of [...task.items]) task.onPluck!(m, new Point(0.4, 0.6));
           };
         }
-        // a sticker with no picture of its own: a tap peels it
-        const bare = pairs.filter((x) => !x.go);
+        // a sticker with no picture of its own (a newspaper only the UI book drew): its page picture
+        // is drawn where the book was, and a tap on it peels it off
+        const bare = pairs
+          .filter((x) => !x.go)
+          .map((x) => {
+            const page = this.bookPages.get(x.bc.id);
+            const pic = page && !page.destroyed && this.placePage(page) ? page : null;
+            return { bc: x.bc, pic, done: false };
+          });
         if (bare.length) {
-          let j = 0;
-          task.onTap = () => {
-            const x = bare[j++];
-            if (x) peelOff(x.bc);
+          const at = (x: (typeof bare)[number]) => (x.pic ? this.scene.world.toLocal(x.pic.getGlobalPosition()) : new Point(this.scene.camX, this.scene.camY));
+          task.onTap = (p) => {
+            const open = bare.filter((x) => !x.done);
+            // the page under the finger (or, without pictures, the next one)
+            const gp = this.scene.world.toGlobal(p);
+            const x = open.find((y) => y.pic?.getBounds().containsPoint(gp.x, gp.y)) ?? open.find((y) => !y.pic);
+            if (!x) return;
+            x.done = true;
+            const pic = x.pic;
+            if (pic) {
+              const r0 = pic.rotation;
+              const p0 = pic.position.clone();
+              void this.tween(0.8, (k) => {
+                const e = 1 - (1 - k) * (1 - k);
+                pic.position.set(p0.x + 60 * e, p0.y - 40 * e + 260 * k * k);
+                pic.rotation = r0 + 0.6 * e;
+                pic.alpha = 1 - k * k;
+              }).then(() => pic.destroy());
+            }
+            peelOff(x.bc);
           };
-          task.taps = () => [new Point(this.scene.camX, this.scene.camY)];
+          task.taps = () => bare.filter((x) => !x.done).map(at);
         }
         return task;
       }
@@ -2781,6 +2940,11 @@ export class Runtime {
     this.drag.moved++;
     const after = this.drag.item.worldPos();
     if (Math.hypot(after.x - before.x, after.y - before.y) > 0.01) this.toolWorking();
+    if (this.lean?.it !== this.drag.item) {
+      if (this.lean) this.lean.it.view.rotation -= this.lean.applied;
+      this.lean = { it: this.drag.item, applied: 0, v: 0, born: this.time };
+    }
+    this.lean.v += after.x - before.x;
     // every task using this item hears about the move (e.g. a sponge that fills slots and scrubs)
     const it = this.drag.item;
     for (const t of [...this.tasks]) if (!t.done && t.items.includes(it)) t.onMove?.(it);
@@ -2951,6 +3115,8 @@ export class Runtime {
     const d = this.drag;
     if (!d) return;
     this.drag = null;
+    // a tool with its own put-down turn tweens back to its base rotation (lean included)
+    if (this.lean?.it === d.item && this.toolBase.has(d.item)) this.lean = null;
     this.releasePull();
     this.runDragList(d.item, 'm_ListTweenEndDrag');
     let used = false;
@@ -3144,7 +3310,7 @@ function key(r: Ref): string {
 }
 
 /** Share of a cleaning job (scrub, foam spots) after which the rest finishes by itself. */
-const AUTO_DONE = 0.8;
+const AUTO_DONE = 0.85;
 
 function clamp(v: number, a: number, b: number): number {
   return Math.max(a, Math.min(b, v));

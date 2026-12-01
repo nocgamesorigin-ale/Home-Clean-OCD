@@ -1,5 +1,7 @@
 // Home screen, chapter progress and the story pictures of the original game.
 // Progress lives in localStorage: which levels are done and which story pages were seen.
+import { allItems, itemUrl, pdone, playable, pskin, roomUrl, type PRoom } from './playlist';
+
 const BASE = import.meta.env.BASE_URL + 'data/story/';
 
 export interface Chapter {
@@ -92,6 +94,8 @@ export const progress = {
       localStorage.removeItem('home-clean-web.picks');
       localStorage.removeItem('home-clean-web.choices');
       localStorage.removeItem('home-clean-web.deco');
+      pdone.reset();
+      pskin.reset();
     } catch {
       /* private mode */
     }
@@ -137,6 +141,53 @@ export function showStory(code: string, which: 'op' | 'ed'): Promise<void> {
     });
     document.body.appendChild(el);
   });
+}
+
+/** Home page in the order of the design sheet: rooms, their objects, and which game each comes from. */
+export function showPlaylistHome(rooms: PRoom[], onCheat: () => void): void {
+  const done = pdone.get();
+  const items = allItems(rooms).filter(playable);
+  const doneN = items.filter((it) => done.has(it.id)).length;
+  const next = items.find((it) => !done.has(it.id)) ?? items[0];
+  const el = document.createElement('div');
+  el.className = 'menu homepage';
+  el.innerHTML = `<img class="logo" src="${BASE}Logo.webp" alt="Home Cleaning ASMR">
+    <div class="sum"><span>Tiến trình ngôi nhà</span><b>${doneN}/${items.length}</b><i style="--p:${(doneN / Math.max(1, items.length)) * 100}%"></i></div>
+    ${next ? `<a class="continue" href="${next.room.bg ? roomUrl(next.room.code) : itemUrl(next)}">▶ ${doneN ? 'Chơi tiếp' : 'Bắt đầu'} · ${next.room.name}</a>` : ''}`;
+  for (const room of rooms) {
+    const own = room.items.filter(playable);
+    const n = own.filter((it) => done.has(it.id)).length;
+    const complete = own.length > 0 && n === own.length;
+    const st = STORY[room.story];
+    const pic = (complete ? st?.ed : st?.op) ?? st?.op ?? st?.ed;
+    const card = document.createElement('section');
+    card.className = `chapter${complete ? ' complete' : ''}`;
+    card.innerHTML = `
+      <div class="cover" style="background-image:url('${BASE}${pic}.webp')">
+        <div class="shade"></div>
+        <h2>${room.name}</h2>
+        <div class="bar"><i style="--p:${(n / Math.max(1, own.length)) * 100}%"></i><span>${n}/${own.length}</span></div>
+        ${room.bg ? `<a class="${complete ? 'badge' : 'play'}" href="${roomUrl(room.code)}">${complete ? '✓ Hoàn thành' : n ? 'Vào phòng' : 'Bắt đầu'}</a>` : ''}
+      </div>
+      <ol class="objs">${room.items
+        .map((it) =>
+          playable(it)
+            ? `<li><a href="${itemUrl(it)}" class="${done.has(it.id) ? 'done' : ''}"><span class="no">${it.id}</span><span class="nm">${it.name}</span><span class="src ${it.src}">${it.src === 'ocd' ? 'Cleaning-OCD' : it.src === 'cpo' ? 'Clean Perfect' : 'Home-Clean'}</span></a></li>`
+            : `<li><div class="none"><span class="no">${it.id}</span><span class="nm">${it.name}</span><span class="src">Chưa có level</span></div></li>`,
+        )
+        .join('')}</ol>`;
+    el.appendChild(card);
+  }
+  const cheat = document.createElement('button');
+  cheat.className = 'cheat-btn';
+  cheat.textContent = '🛠';
+  cheat.setAttribute('aria-label', 'Cheat test');
+  cheat.addEventListener('click', onCheat);
+  document.body.append(el, cheat);
+  if (!progress.seen().has('intro')) {
+    progress.markSeen('intro');
+    void showStory('LivingRoom', 'op');
+  }
 }
 
 export function showHome(chapters: Chapter[], onCheat: () => void): void {

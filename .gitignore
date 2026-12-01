@@ -5,3 +5,9 @@ dist
 .DS_Store
 *.apk
 android
+
+# source art kept out of git (room art drop folder, reskin drop folder, generated references)
+public/rooms/
+public/reskin/
+docs/reskin_refs/
+.reskin/

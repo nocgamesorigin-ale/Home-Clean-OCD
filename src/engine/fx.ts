@@ -7,6 +7,8 @@ import { Assets, Container, Sprite, Texture, type Point } from 'pixi.js';
 
 export type FxKind =
   | 'sparkle' | 'bubble' | 'dust' | 'drop' | 'fire' | 'leaf'
+  // water hitting a surface: droplets thrown out all round, and a puff of mist
+  | 'splash'
   // streams: shot from the emitter toward an aim point (the tool's working spot)
   | 'spray' | 'foam' | 'paint' | 'wind' | 'suck'
   | 'spark' | 'mud' | 'chip' | 'dirtydrop' | 'smoke';
@@ -179,6 +181,19 @@ export class Fx {
         p.gravity = -7;
         p.max = 0.5 + Math.random() * 0.3;
         break;
+      case 'splash': {
+        const mist = Math.random() < 0.25;
+        s.texture = mist ? soft('rgba(225,240,255,0.35)') : soft('rgba(190,225,255,0.95)');
+        const a = Math.random() * Math.PI * 2;
+        const v = mist ? 0.4 + Math.random() * 0.6 : 1.5 + Math.random() * 2.5;
+        size = mist ? 0.35 + Math.random() * 0.35 : 0.04 + Math.random() * 0.08;
+        p.vx = Math.cos(a) * v;
+        p.vy = Math.abs(Math.sin(a)) * v * 0.9 + (mist ? 0.2 : 0.6);
+        p.gravity = mist ? 0 : -9;
+        p.grow = mist ? 1.5 : 0;
+        p.max = mist ? 0.45 + Math.random() * 0.3 : 0.3 + Math.random() * 0.3;
+        break;
+      }
       case 'fire':
         s.texture = soft(Math.random() < 0.5 ? 'rgba(255,170,50,0.9)' : 'rgba(255,90,30,0.85)');
         size = 0.3 + Math.random() * 0.3;
