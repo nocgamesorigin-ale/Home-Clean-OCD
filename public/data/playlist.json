@@ -17,9 +17,9 @@
           "src": "hc",
           "level": "L_Window",
           "art": {
-            "x": 0.7612,
-            "y": 0.293,
-            "w": 0.2979,
+            "x": 0.2983,
+            "y": 0.3844,
+            "w": 0.1475,
             "dirty": "r:LivingRoom/obj_04_cua_so_dirty.png",
             "clean": "r:LivingRoom/obj_04_cua_so_clean.png",
             "skinName": "Nguyên bản",
@@ -42,9 +42,9 @@
           "src": "cpo",
           "level": "C_51",
           "art": {
-            "x": 0.2627,
-            "y": 0.348,
-            "w": 0.3809,
+            "x": 0.5352,
+            "y": 0.4355,
+            "w": 0.2441,
             "dirty": "r:LivingRoom/obj_06_lo_suoi_dirty.png",
             "clean": "r:LivingRoom/obj_06_lo_suoi_clean.png",
             "skinName": "Nguyên bản",
@@ -66,9 +66,9 @@
           "src": "hc",
           "level": "L_TV_Inhouse",
           "art": {
-            "x": 0.8315,
-            "y": 0.5228,
-            "w": 0.2705,
+            "x": 0.7305,
+            "y": 0.472,
+            "w": 0.1445,
             "dirty": "r:LivingRoom/obj_05_tivi_dirty.png",
             "clean": "r:LivingRoom/obj_05_tivi_clean.png",
             "skinName": "Nguyên bản",
@@ -91,9 +91,9 @@
           "src": "ocd",
           "level": "21",
           "art": {
-            "x": 0.5,
-            "y": 0.7832,
-            "w": 1,
+            "x": 0.4971,
+            "y": 0.627,
+            "w": 0.6016,
             "pin": [
               0.1,
               0.75
@@ -119,9 +119,9 @@
           "src": "hc",
           "level": "L_Sofa",
           "art": {
-            "x": 0.3618,
-            "y": 0.5999,
-            "w": 0.6338,
+            "x": 0.3315,
+            "y": 0.5322,
+            "w": 0.2861,
             "dirty": "r:LivingRoom/obj_02_ghe_sofa_dirty.png",
             "clean": "r:LivingRoom/obj_02_ghe_sofa_clean.png",
             "skinName": "Nguyên bản",
@@ -144,9 +144,9 @@
           "src": "hc",
           "level": "L_TableLiving",
           "art": {
-            "x": 0.5225,
-            "y": 0.7432,
-            "w": 0.5527,
+            "x": 0.5288,
+            "y": 0.5768,
+            "w": 0.208,
             "dirty": "r:LivingRoom/obj_03_ban_tra_dirty.png",
             "clean": "r:LivingRoom/obj_03_ban_tra_clean.png",
             "skinName": "Nguyên bản",
@@ -182,9 +182,9 @@
           "src": "hc",
           "level": "L_HoodVent",
           "art": {
-            "x": 0.3755,
-            "y": 0.2178,
-            "w": 0.2627,
+            "x": 0.6113,
+            "y": 0.1868,
+            "w": 0.2598,
             "dirty": "r:Kitchen/obj_12_may_hut_mui_dirty.png",
             "clean": "r:Kitchen/obj_12_may_hut_mui_clean.png",
             "skins": [
@@ -208,9 +208,9 @@
           "src": "cpo",
           "level": "C_5",
           "art": {
-            "x": 0.1382,
-            "y": 0.5111,
-            "w": 0.2373,
+            "x": 0.8896,
+            "y": 0.4889,
+            "w": 0.2051,
             "dirty": "r:Kitchen/obj_10_tu_lanh_dirty.png",
             "clean": "r:Kitchen/obj_10_tu_lanh_clean.png",
             "skinName": "Nguyên bản",
@@ -233,9 +233,9 @@
           "src": "hc",
           "level": "L_Stove",
           "art": {
-            "x": 0.3618,
-            "y": 0.5241,
-            "w": 0.2432,
+            "x": 0.6133,
+            "y": 0.5094,
+            "w": 0.2305,
             "dirty": "r:Kitchen/obj_11_bep_ga_dirty.png",
             "clean": "r:Kitchen/obj_11_bep_ga_clean.png",
             "skinName": "Nguyên bản",
@@ -258,9 +258,9 @@
           "src": "hc",
           "level": "L_SinkCabinet",
           "art": {
-            "x": 0.7393,
-            "y": 0.5007,
-            "w": 0.5137,
+            "x": 0.3916,
+            "y": 0.5511,
+            "w": 0.7832,
             "pin": [
               0.3,
               0.6
@@ -288,9 +288,9 @@
           "src": "ocd",
           "level": "16",
           "art": {
-            "x": 0.7334,
-            "y": 0.4238,
-            "w": 0.5215,
+            "x": 0.2124,
+            "y": 0.4482,
+            "w": 0.2979,
             "dirty": "r:Kitchen/obj_08_bon_rua_bat_dirty.png",
             "clean": "r:Kitchen/obj_08_bon_rua_bat_clean.png",
             "skinName": "Nguyên bản",
@@ -315,8 +315,8 @@
           "art": {
             "clean": "r:Kitchen/obj_13_lo_vi_song_clean.png",
             "dirty": "r:Kitchen/obj_13_lo_vi_song_dirty.png",
-            "x": 0.5688,
-            "y": 0.387,
+            "x": 0.4253,
+            "y": 0.4046,
             "w": 0.1846,
             "skins": [
               {
@@ -351,9 +351,9 @@
           "src": "hc",
           "level": "L_VentilationFan_Reskin",
           "art": {
-            "x": 0.3687,
-            "y": 0.2409,
-            "w": 0.1455,
+            "x": 0.543,
+            "y": 0.265,
+            "w": 0.1289,
             "dirty": "r:Bathroom/obj_17_quat_gio_dirty.png",
             "clean": "r:Bathroom/obj_17_quat_gio_clean.png",
             "skinName": "Nguyên bản",
@@ -377,9 +377,9 @@
           "src": "ocd",
           "level": "11",
           "art": {
-            "x": 0.2383,
-            "y": 0.5023,
-            "w": 0.0977,
+            "x": 0.5322,
+            "y": 0.3923,
+            "w": 0.0918,
             "dirty": "r:Bathroom/obj_16_bon_tieu_dirty.png",
             "clean": "r:Bathroom/obj_16_bon_tieu_clean.png",
             "skins": [
@@ -402,9 +402,9 @@
           "src": "cpo",
           "level": "C_3",
           "art": {
-            "x": 0.8267,
-            "y": 0.4427,
-            "w": 0.292,
+            "x": 0.6797,
+            "y": 0.3812,
+            "w": 0.1836,
             "dirty": "r:Bathroom/obj_18_bon_rua_mat_dirty.png",
             "clean": "r:Bathroom/obj_18_bon_rua_mat_clean.png",
             "skinName": "Nguyên bản",
@@ -427,9 +427,9 @@
           "src": "hc",
           "level": "L_Bathtub_Reskin",
           "art": {
-            "x": 0.5239,
-            "y": 0.5811,
-            "w": 0.46,
+            "x": 0.3467,
+            "y": 0.541,
+            "w": 0.2871,
             "dirty": "r:Bathroom/obj_14_bon_tam_dirty.png",
             "clean": "r:Bathroom/obj_14_bon_tam_clean.png",
             "skinName": "Nguyên bản",
@@ -452,9 +452,9 @@
           "src": "hc",
           "level": "L_Toilet",
           "art": {
-            "x": 0.1431,
-            "y": 0.6227,
-            "w": 0.2334,
+            "x": 0.5347,
+            "y": 0.5713,
+            "w": 0.1416,
             "dirty": "r:Bathroom/obj_15_bon_cau_dirty.png",
             "clean": "r:Bathroom/obj_15_bon_cau_clean.png",
             "skinName": "Nguyên bản",
@@ -478,9 +478,9 @@
           "src": "cpo",
           "level": "C_1",
           "art": {
-            "x": 0.8428,
-            "y": 0.6195,
-            "w": 0.252,
+            "x": 0.6934,
+            "y": 0.5667,
+            "w": 0.1621,
             "dirty": "r:Bathroom/obj_19_may_giat_dirty.png",
             "clean": "r:Bathroom/obj_19_may_giat_clean.png",
             "skins": [
@@ -509,37 +509,128 @@
           "name": "Xe đạp",
           "src": "hc",
           "level": "L_Bicycle",
-          "artId": 38
+          "artId": 38,
+          "art": {
+            "clean": "r:Garage/obj_38_xe_dap_clean.png",
+            "dirty": "r:Garage/obj_38_xe_dap_dirty.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Garage/obj_38_xe_dap_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Garage/obj_38_xe_dap_skin3.png"
+              }
+            ],
+            "x": 0.3237,
+            "y": 0.585,
+            "w": 0.2666
+          }
         },
         {
           "id": 20,
           "name": "Ô tô",
           "src": "cpo",
           "level": "C_24",
-          "artId": 39
+          "artId": 39,
+          "art": {
+            "clean": "r:Garage/obj_39_o_to_clean.png",
+            "dirty": "r:Garage/obj_39_o_to_dirty.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Garage/obj_39_o_to_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Garage/obj_39_o_to_skin3.png"
+              }
+            ],
+            "x": 0.6392,
+            "y": 0.625,
+            "w": 0.2666
+          }
         },
         {
           "id": 21,
           "name": "Máy cắt cỏ",
           "src": "cpo",
           "level": "C_48",
-          "artId": 40
+          "artId": 40,
+          "art": {
+            "clean": "r:Garage/obj_40_may_cat_co_clean.png",
+            "dirty": "r:Garage/obj_40_may_cat_co_dirty.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Garage/obj_40_may_cat_co_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Garage/obj_40_may_cat_co_skin3.png"
+              }
+            ],
+            "x": 0.3916,
+            "y": 0.793,
+            "w": 0.2559
+          }
         },
         {
           "id": 22,
           "name": "Giá treo dụng cụ",
           "src": "hc",
           "level": "L_Toolrack_Gara",
-          "artId": 41
+          "artId": 41,
+          "art": {
+            "clean": "r:Garage/obj_41_gia_treo_dung_cu_clean.png",
+            "dirty": "r:Garage/obj_41_gia_treo_dung_cu_dirty.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Garage/obj_41_gia_treo_dung_cu_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Garage/obj_41_gia_treo_dung_cu_skin3.png"
+              }
+            ],
+            "x": 0.3115,
+            "y": 0.3171,
+            "w": 0.2031
+          }
         },
         {
           "id": 23,
           "name": "Tủ đồ nghề",
           "src": "cpo",
           "level": "C_46",
-          "artId": 42
+          "artId": 42,
+          "art": {
+            "clean": "r:Garage/obj_42_tu_do_nghe_clean.png",
+            "dirty": "r:Garage/obj_42_tu_do_nghe_dirty.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Garage/obj_42_tu_do_nghe_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Garage/obj_42_tu_do_nghe_skin3.png"
+              }
+            ],
+            "x": 0.5928,
+            "y": 0.5273,
+            "w": 0.1699
+          }
         }
-      ]
+      ],
+      "bg": {
+        "w": 1024,
+        "h": 1536,
+        "dirty": "r:Garage/bg_dirty.jpg",
+        "clean": "r:Garage/bg_clean.jpg"
+      }
     },
     {
       "code": "Bedroom",
@@ -558,10 +649,21 @@
           "src": "ocd",
           "level": "28",
           "art": {
-            "x": 0.5635,
-            "y": 0.2262,
-            "w": 0.2676,
-            "clean": "r:Bedroom/obj_24_may_dieu_hoa_clean.png"
+            "x": 0.3281,
+            "y": 0.1982,
+            "w": 0.2383,
+            "clean": "r:Bedroom/obj_24_may_dieu_hoa_clean.png",
+            "dirty": "r:Bedroom/obj_24_may_dieu_hoa_dirty.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Bedroom/obj_24_may_dieu_hoa_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bedroom/obj_24_may_dieu_hoa_skin3.png"
+              }
+            ]
           },
           "artId": 24
         },
@@ -571,9 +673,9 @@
           "src": "hc",
           "level": "L_Wardrobe_Bedroom",
           "art": {
-            "x": 0.1978,
-            "y": 0.402,
-            "w": 0.2939,
+            "x": 0.6626,
+            "y": 0.4225,
+            "w": 0.2627,
             "dirty": "r:Bedroom/obj_22_tu_quan_ao_dirty.png",
             "clean": "r:Bedroom/obj_22_tu_quan_ao_clean.png",
             "skinName": "Nguyên bản",
@@ -597,9 +699,9 @@
           "src": "hc",
           "level": "L_Carpet",
           "art": {
-            "x": 0.4897,
-            "y": 0.8258,
-            "w": 0.9482,
+            "x": 0.5552,
+            "y": 0.7266,
+            "w": 0.2666,
             "dirty": "r:Bedroom/obj_21_tham_dirty.png",
             "clean": "r:Bedroom/obj_21_tham_clean.png",
             "skinName": "Nguyên bản",
@@ -623,9 +725,9 @@
           "src": "hc",
           "level": "L_Bed_New",
           "art": {
-            "x": 0.541,
-            "y": 0.6087,
-            "w": 0.8633,
+            "x": 0.4097,
+            "y": 0.5124,
+            "w": 0.3779,
             "dirty": "r:Bedroom/obj_20_giuong_dirty.png",
             "clean": "r:Bedroom/obj_20_giuong_clean.png",
             "skinName": "Nguyên bản",
@@ -649,15 +751,19 @@
           "src": "ocd",
           "level": "8",
           "art": {
-            "x": 0.2168,
-            "y": 0.791,
-            "w": 0.1836,
+            "x": 0.6426,
+            "y": 0.7197,
+            "w": 0.1816,
             "dirty": "r:Bedroom/obj_23_gau_bong_dirty.png",
             "clean": "r:Bedroom/obj_23_gau_bong_clean.png",
             "skins": [
               {
                 "name": "Kiểu 2",
                 "pic": "r:Bedroom/obj_23_gau_bong_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Bedroom/obj_23_gau_bong_skin3.png"
               }
             ],
             "skinName": "Nguyên bản"
@@ -671,10 +777,10 @@
       "name": "Sân nhà",
       "story": "Yard",
       "bg": {
-        "w": 513,
-        "h": 1024,
-        "dirty": "h:bg_old__3c119ede",
-        "clean": "h:bg_new__bc73eb8e",
+        "w": 1024,
+        "h": 1536,
+        "dirty": "r:Yard/bg_dirty.jpg",
+        "clean": "r:Yard/bg_clean.jpg",
         "cleanWith": 33
       },
       "items": [
@@ -684,11 +790,21 @@
           "src": "ocd",
           "level": "9",
           "art": {
-            "x": 0.2,
-            "y": 0.22,
-            "w": 0.17,
-            "dirty": "o:855ac7f8edebb484.webp",
-            "clean": "o:ae271b80547040d4.webp"
+            "x": 0.8003,
+            "y": 0.1956,
+            "w": 0.1533,
+            "dirty": "r:Yard/obj_35_to_ong_dirty.png",
+            "clean": "r:Yard/obj_35_to_ong_clean.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Yard/obj_35_to_ong_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Yard/obj_35_to_ong_skin3.png"
+              }
+            ]
           },
           "artId": 35
         },
@@ -697,7 +813,24 @@
           "name": "Tháp nước",
           "src": "cpo",
           "level": "C_13",
-          "artId": 36
+          "artId": 36,
+          "art": {
+            "clean": "r:Yard/obj_36_thap_nuoc_clean.png",
+            "dirty": "r:Yard/obj_36_thap_nuoc_dirty.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Yard/obj_36_thap_nuoc_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Yard/obj_36_thap_nuoc_skin3.png"
+              }
+            ],
+            "x": 0.6787,
+            "y": 0.3118,
+            "w": 0.2051
+          }
         },
         {
           "id": 30,
@@ -705,11 +838,21 @@
           "src": "hc",
           "level": "L_Pool_Pool_New",
           "art": {
-            "x": 0.5,
-            "y": 0.58,
-            "w": 0.8,
-            "dirty": "h:pool_dirty__4b284ab3",
-            "clean": "h:pool_clean__836e2d89"
+            "x": 0.2896,
+            "y": 0.4115,
+            "w": 0.501,
+            "dirty": "r:Yard/obj_34_be_boi_dirty.png",
+            "clean": "r:Yard/obj_34_be_boi_clean.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Yard/obj_34_be_boi_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Yard/obj_34_be_boi_skin3.png"
+              }
+            ]
           },
           "artId": 34
         },
@@ -722,8 +865,8 @@
             "x": 0.45,
             "y": 0.8,
             "w": 0.5,
-            "dirty": "h:road__c2e55a96",
-            "clean": "h:road_2__b2a93daa",
+            "dirty": "r:Yard/obj_33_don_co_dirty.png",
+            "clean": "r:Yard/obj_33_don_co_clean.png",
             "pin": [
               0.55,
               0.45
@@ -732,11 +875,11 @@
             "skins": [
               {
                 "name": "Kiểu 2",
-                "pic": "h:road_3__247b590f"
+                "pic": "r:Yard/obj_33_don_co_skin2.png"
               },
               {
                 "name": "Kiểu 3",
-                "pic": "h:road_4__abd4b739"
+                "pic": "r:Yard/obj_33_don_co_skin3.png"
               }
             ]
           },
@@ -749,11 +892,21 @@
           "src": "ocd",
           "level": "10",
           "art": {
-            "x": 0.8,
-            "y": 0.84,
-            "w": 0.17,
-            "dirty": "o:afb49230d97dc084.webp",
-            "clean": "o:8c6ebde7d60e46c4.webp"
+            "x": 0.8477,
+            "y": 0.5967,
+            "w": 0.1699,
+            "dirty": "r:Yard/obj_37_mong_ngua_dirty.png",
+            "clean": "r:Yard/obj_37_mong_ngua_clean.png",
+            "skins": [
+              {
+                "name": "Kiểu 2",
+                "pic": "r:Yard/obj_37_mong_ngua_skin2.png"
+              },
+              {
+                "name": "Kiểu 3",
+                "pic": "r:Yard/obj_37_mong_ngua_skin3.png"
+              }
+            ]
           },
           "artId": 37
         }

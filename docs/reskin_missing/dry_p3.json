@@ -1,0 +1,3544 @@
+{
+ "imported": [
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_bg_01.png",
+   "to": "public/data/reskin/ocd/19e89da80829fda4.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    916,
+    1717
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_bg_02.png",
+   "to": "public/data/reskin/ocd/ee704682dc2e67a4.webp",
+   "keyed": false,
+   "size": [
+    1092,
+    2048
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_body_01.png",
+   "to": "public/data/reskin/ocd/c6d7ea97f1048834.webp",
+   "keyed": false,
+   "size": [
+    956,
+    788
+   ],
+   "from": [
+    1381,
+    1139
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_body_02.png",
+   "to": "public/data/reskin/ocd/cee03896b80bf694.webp",
+   "keyed": false,
+   "size": [
+    952,
+    779
+   ],
+   "from": [
+    1387,
+    1134
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_body_03.png",
+   "to": "public/data/reskin/ocd/5b7b9bc90325df34.webp",
+   "keyed": false,
+   "size": [
+    952,
+    779
+   ],
+   "from": [
+    1387,
+    1134
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_body_04.png",
+   "to": "public/data/reskin/ocd/ba4193d66e582004.webp",
+   "keyed": false,
+   "size": [
+    949,
+    777
+   ],
+   "from": [
+    1386,
+    1135
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_body_05.png",
+   "to": "public/data/reskin/ocd/f40c73366dfccca4.webp",
+   "keyed": false,
+   "size": [
+    949,
+    777
+   ],
+   "from": [
+    1386,
+    1135
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_body_06.png",
+   "to": "public/data/reskin/ocd/bdf040eef21941c4.webp",
+   "keyed": false,
+   "size": [
+    817,
+    832
+   ],
+   "from": [
+    817,
+    832
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_dirt_01.png",
+   "to": "public/data/reskin/ocd/2f7530d7b3f53374.webp",
+   "keyed": false,
+   "size": [
+    482,
+    663
+   ],
+   "from": [
+    1069,
+    1471
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_01.png",
+   "to": "public/data/reskin/ocd/c1d9396892a6d214.webp",
+   "keyed": false,
+   "size": [
+    698,
+    347
+   ],
+   "from": [
+    698,
+    347
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_02.png",
+   "to": "public/data/reskin/ocd/64cdef7982ed6914.webp",
+   "keyed": false,
+   "size": [
+    393,
+    398
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_03.png",
+   "to": "public/data/reskin/ocd/0ce822a55b4e08e4.webp",
+   "keyed": false,
+   "size": [
+    320,
+    257
+   ],
+   "from": [
+    1399,
+    1124
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_04.png",
+   "to": "public/data/reskin/ocd/992c8232f8a107d4.webp",
+   "keyed": false,
+   "size": [
+    220,
+    335
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_05.png",
+   "to": "public/data/reskin/ocd/a59815d04ed86b14.webp",
+   "keyed": false,
+   "size": [
+    256,
+    256
+   ],
+   "from": [
+    256,
+    256
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_06.png",
+   "to": "public/data/reskin/ocd/d31a96b64b416304.webp",
+   "keyed": false,
+   "size": [
+    183,
+    156
+   ],
+   "from": [
+    1358,
+    1158
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_07.png",
+   "to": "public/data/reskin/ocd/533628d92501f7e4.webp",
+   "keyed": false,
+   "size": [
+    233,
+    106
+   ],
+   "from": [
+    1860,
+    846
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_part_08.png",
+   "to": "public/data/reskin/ocd/f24458653193b714.webp",
+   "keyed": false,
+   "size": [
+    233,
+    106
+   ],
+   "from": [
+    1860,
+    846
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_01.png",
+   "to": "public/data/reskin/sprites/tu_03__b5e41ce9.webp",
+   "keyed": false,
+   "size": [
+    1057,
+    607
+   ],
+   "from": [
+    1655,
+    950
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_02.png",
+   "to": "public/data/reskin/sprites/tu_01__acb8f37a.webp",
+   "keyed": false,
+   "size": [
+    1057,
+    607
+   ],
+   "from": [
+    1655,
+    950
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_03.png",
+   "to": "public/data/reskin/sprites/tu_02__96009947.webp",
+   "keyed": false,
+   "size": [
+    1023,
+    585
+   ],
+   "from": [
+    1659,
+    948
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_04.png",
+   "to": "public/data/reskin/sprites/kitchen_cabinet_3__e546b252.webp",
+   "keyed": false,
+   "size": [
+    852,
+    500
+   ],
+   "from": [
+    1639,
+    960
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_05.png",
+   "to": "public/data/reskin/sprites/kitchen_cabinet_2__2760a590.webp",
+   "keyed": false,
+   "size": [
+    852,
+    484
+   ],
+   "from": [
+    1665,
+    945
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_06.png",
+   "to": "public/data/reskin/sprites/window__96073db2.webp",
+   "keyed": false,
+   "size": [
+    715,
+    423
+   ],
+   "from": [
+    1632,
+    964
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_dirt_01.png",
+   "to": "public/data/reskin/sprites/bag_of_trash__5011c2a0.webp",
+   "keyed": false,
+   "size": [
+    211,
+    256
+   ],
+   "from": [
+    1139,
+    1381
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_01.png",
+   "to": "public/data/reskin/sprites/xi_phông_01__cf560ed2.webp",
+   "keyed": false,
+   "size": [
+    510,
+    409
+   ],
+   "from": [
+    1401,
+    1123
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_02.png",
+   "to": "public/data/reskin/sprites/xi_phông_2__34cefcd6.webp",
+   "keyed": false,
+   "size": [
+    510,
+    409
+   ],
+   "from": [
+    1401,
+    1123
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_03.png",
+   "to": "public/data/reskin/sprites/cua_03__2650663a.webp",
+   "keyed": false,
+   "size": [
+    381,
+    514
+   ],
+   "from": [
+    1080,
+    1457
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_04.png",
+   "to": "public/data/reskin/sprites/cua_04__65f77cea.webp",
+   "keyed": false,
+   "size": [
+    377,
+    511
+   ],
+   "from": [
+    1077,
+    1460
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_05.png",
+   "to": "public/data/reskin/sprites/mang_ha_01__830ba472.webp",
+   "keyed": false,
+   "size": [
+    339,
+    394
+   ],
+   "from": [
+    1163,
+    1352
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_06.png",
+   "to": "public/data/reskin/sprites/cua_02__f6b07b3e.webp",
+   "keyed": false,
+   "size": [
+    219,
+    568
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_07.png",
+   "to": "public/data/reskin/sprites/ke_bep__c4050608.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    121
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_08.png",
+   "to": "public/data/reskin/sprites/mang_ha_04__ea85fb9f.webp",
+   "keyed": false,
+   "size": [
+    287,
+    431
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_09.png",
+   "to": "public/data/reskin/sprites/cua_01__97f929e0.webp",
+   "keyed": false,
+   "size": [
+    211,
+    566
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_10.png",
+   "to": "public/data/reskin/sprites/va_tu_01__479a7dfa.webp",
+   "keyed": false,
+   "size": [
+    274,
+    363
+   ],
+   "from": [
+    1089,
+    1444
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_11.png",
+   "to": "public/data/reskin/sprites/grabber__1598dfda.webp",
+   "keyed": false,
+   "size": [
+    142,
+    649
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_12.png",
+   "to": "public/data/reskin/sprites/vaccuum__07306c43.webp",
+   "keyed": false,
+   "size": [
+    184,
+    492
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_13.png",
+   "to": "public/data/reskin/sprites/vet_nut_01__abcbe6e0.webp",
+   "keyed": false,
+   "size": [
+    266,
+    336
+   ],
+   "from": [
+    1116,
+    1409
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_14.png",
+   "to": "public/data/reskin/sprites/keo__d3e34abf.webp",
+   "keyed": false,
+   "size": [
+    242,
+    299
+   ],
+   "from": [
+    1128,
+    1394
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_15.png",
+   "to": "public/data/reskin/sprites/va_tu_02__438a2a2c.webp",
+   "keyed": false,
+   "size": [
+    151,
+    419
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_16.png",
+   "to": "public/data/reskin/sprites/mang_ha_03__ee5fdaa1.webp",
+   "keyed": false,
+   "size": [
+    282,
+    211
+   ],
+   "from": [
+    1450,
+    1085
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_17.png",
+   "to": "public/data/reskin/sprites/san_03__172e9fe1.webp",
+   "keyed": false,
+   "size": [
+    741,
+    80
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_18.png",
+   "to": "public/data/reskin/sprites/san_04__a9b9a5a6.webp",
+   "keyed": false,
+   "size": [
+    743,
+    78
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_19.png",
+   "to": "public/data/reskin/sprites/vet_nut_02__8f17e59d.webp",
+   "keyed": false,
+   "size": [
+    141,
+    365
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_20.png",
+   "to": "public/data/reskin/sprites/keo_02__dd8961f0.webp",
+   "keyed": false,
+   "size": [
+    123,
+    315
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_21.png",
+   "to": "public/data/reskin/sprites/bon_rua_02__aac6a15a.webp",
+   "keyed": false,
+   "size": [
+    416,
+    87
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_22.png",
+   "to": "public/data/reskin/sprites/keo_04__83ffb347.webp",
+   "keyed": false,
+   "size": [
+    564,
+    63
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_23.png",
+   "to": "public/data/reskin/sprites/san_02__2540ddee.webp",
+   "keyed": false,
+   "size": [
+    739,
+    47
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_24.png",
+   "to": "public/data/reskin/sprites/lo_keo__e3f572bc.webp",
+   "keyed": false,
+   "size": [
+    256,
+    132
+   ],
+   "from": [
+    1746,
+    901
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_25.png",
+   "to": "public/data/reskin/sprites/xuong_ca__ea5a627e.webp",
+   "keyed": false,
+   "size": [
+    224,
+    130
+   ],
+   "from": [
+    1646,
+    956
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_part_26.png",
+   "to": "public/data/reskin/sprites/mang_ha_02__700393d5.webp",
+   "keyed": false,
+   "size": [
+    179,
+    162
+   ],
+   "from": [
+    1318,
+    1193
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/spine_insect.png",
+   "to": "public/data/reskin/spine/Insect_skel__Insect.webp",
+   "keyed": false,
+   "size": [
+    256,
+    92
+   ],
+   "from": [
+    256,
+    92
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_bg_01.png",
+   "to": "public/data/reskin/sprites/BG_lv16__b5439b3a.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_bg_02.png",
+   "to": "public/data/reskin/sprites/bg_4__c0c10866.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_01.png",
+   "to": "public/data/reskin/sprites/FoodMain_WireShelves__0963beb7.webp",
+   "keyed": false,
+   "size": [
+    634,
+    928
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_02.png",
+   "to": "public/data/reskin/sprites/tray_a__91f2ad9b.webp",
+   "keyed": false,
+   "size": [
+    602,
+    716
+   ],
+   "from": [
+    1149,
+    1368
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_03.png",
+   "to": "public/data/reskin/sprites/a_1__03714c1d.webp",
+   "keyed": false,
+   "size": [
+    376,
+    1024
+   ],
+   "from": [
+    752,
+    2048
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_04.png",
+   "to": "public/data/reskin/sprites/tray_d__f0595240.webp",
+   "keyed": false,
+   "size": [
+    386,
+    964
+   ],
+   "from": [
+    772,
+    1928
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_05.png",
+   "to": "public/data/reskin/sprites/3__888e21d7.webp",
+   "keyed": false,
+   "size": [
+    401,
+    796
+   ],
+   "from": [
+    889,
+    1768
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_06.png",
+   "to": "public/data/reskin/sprites/FoodFreezer_WireShelf__c3b7b58a.webp",
+   "keyed": false,
+   "size": [
+    634,
+    417
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_07.png",
+   "to": "public/data/reskin/sprites/Cursor__e450ead5.webp",
+   "keyed": false,
+   "size": [
+    512,
+    512
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_08.png",
+   "to": "public/data/reskin/sprites/4__b321362c.webp",
+   "keyed": false,
+   "size": [
+    446,
+    512
+   ],
+   "from": [
+    1170,
+    1344
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_09.png",
+   "to": "public/data/reskin/sprites/tray5__f96999e5.webp",
+   "keyed": false,
+   "size": [
+    617,
+    321
+   ],
+   "from": [
+    1740,
+    904
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_10.png",
+   "to": "public/data/reskin/sprites/tray1__aad40903.webp",
+   "keyed": false,
+   "size": [
+    608,
+    298
+   ],
+   "from": [
+    1792,
+    877
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_11.png",
+   "to": "public/data/reskin/sprites/tray4__242e84a6.webp",
+   "keyed": false,
+   "size": [
+    608,
+    298
+   ],
+   "from": [
+    1792,
+    878
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_13.png",
+   "to": "public/data/reskin/sprites/1__d5fd8df1.webp",
+   "keyed": false,
+   "size": [
+    512,
+    251
+   ],
+   "from": [
+    1791,
+    878
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_14.png",
+   "to": "public/data/reskin/sprites/Box_F__f47666f0.webp",
+   "keyed": false,
+   "size": [
+    600,
+    202
+   ],
+   "from": [
+    2164,
+    727
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_15.png",
+   "to": "public/data/reskin/sprites/2__0e62ab25.webp",
+   "keyed": false,
+   "size": [
+    325,
+    359
+   ],
+   "from": [
+    1300,
+    1436
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_16.png",
+   "to": "public/data/reskin/sprites/tray_b__97d8ee3d.webp",
+   "keyed": false,
+   "size": [
+    602,
+    190
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_17.png",
+   "to": "public/data/reskin/sprites/tray_c__076343af.webp",
+   "keyed": false,
+   "size": [
+    369,
+    305
+   ],
+   "from": [
+    1476,
+    1220
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_19.png",
+   "to": "public/data/reskin/sprites/tray3__7e928fba.webp",
+   "keyed": false,
+   "size": [
+    612,
+    90
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_20.png",
+   "to": "public/data/reskin/sprites/tray2__760eaf3f.webp",
+   "keyed": false,
+   "size": [
+    614,
+    76
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_21.png",
+   "to": "public/data/reskin/sprites/ice-copy-standard-scale-2_00x_2__c6499b38.webp",
+   "keyed": false,
+   "size": [
+    213,
+    219
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_22.png",
+   "to": "public/data/reskin/sprites/tray6__d796f9b5.webp",
+   "keyed": false,
+   "size": [
+    612,
+    76
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_23.png",
+   "to": "public/data/reskin/sprites/mouse_0__b71de792.webp",
+   "keyed": false,
+   "size": [
+    261,
+    147
+   ],
+   "from": [
+    1671,
+    941
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_24.png",
+   "to": "public/data/reskin/sprites/ice-copy-standard-scale-2_00x_1__01c7c50a.webp",
+   "keyed": false,
+   "size": [
+    174,
+    205
+   ],
+   "from": [
+    1156,
+    1361
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_25.png",
+   "to": "public/data/reskin/sprites/food4__259b5a90.webp",
+   "keyed": false,
+   "size": [
+    211,
+    141
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_26.png",
+   "to": "public/data/reskin/sprites/tray7__2d180191.webp",
+   "keyed": false,
+   "size": [
+    614,
+    42
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_27.png",
+   "to": "public/data/reskin/sprites/ice-copy-standard-scale-2_00x_7__4298ca25.webp",
+   "keyed": false,
+   "size": [
+    159,
+    158
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_28.png",
+   "to": "public/data/reskin/sprites/food6__1d8a0d83.webp",
+   "keyed": false,
+   "size": [
+    216,
+    109
+   ],
+   "from": [
+    1765,
+    891
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_29.png",
+   "to": "public/data/reskin/sprites/ice-copy-standard-scale-2_00x_4__e8e9fd9d.webp",
+   "keyed": false,
+   "size": [
+    156,
+    145
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_bg_01.png",
+   "to": "public/data/reskin/sprites/background__b1335318.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_body_01.png",
+   "to": "public/data/reskin/sprites/rusty_stove_body__9c73f981.webp",
+   "keyed": false,
+   "size": [
+    504,
+    812
+   ],
+   "from": [
+    988,
+    1592
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_body_02.png",
+   "to": "public/data/reskin/sprites/moo__e24fe56a.webp",
+   "keyed": false,
+   "size": [
+    512,
+    441
+   ],
+   "from": [
+    1351,
+    1164
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_body_03.png",
+   "to": "public/data/reskin/sprites/bep__62dc7436.webp",
+   "keyed": false,
+   "size": [
+    453,
+    376
+   ],
+   "from": [
+    1377,
+    1142
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_body_04.png",
+   "to": "public/data/reskin/sprites/bep_ban__79d37549.webp",
+   "keyed": false,
+   "size": [
+    453,
+    376
+   ],
+   "from": [
+    1377,
+    1142
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_body_05.png",
+   "to": "public/data/reskin/sprites/stove_body__28f57ba1.webp",
+   "keyed": false,
+   "size": [
+    318,
+    512
+   ],
+   "from": [
+    954,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_body_06.png",
+   "to": "public/data/reskin/sprites/dust_stove_body__8f2044ea.webp",
+   "keyed": false,
+   "size": [
+    318,
+    512
+   ],
+   "from": [
+    954,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_dirt_01.png",
+   "to": "public/data/reskin/sprites/reu_001__e0286151.webp",
+   "keyed": false,
+   "size": [
+    228,
+    252
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_dirt_02.png",
+   "to": "public/data/reskin/sprites/rusty_stove_top__6361a765.webp",
+   "keyed": false,
+   "size": [
+    504,
+    104
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_dirt_03.png",
+   "to": "public/data/reskin/sprites/reu_002__c1b10cf0.webp",
+   "keyed": false,
+   "size": [
+    164,
+    256
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_part_01.png",
+   "to": "public/data/reskin/sprites/cua_bep__cab484c3.webp",
+   "keyed": false,
+   "size": [
+    592,
+    124
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_part_02.png",
+   "to": "public/data/reskin/sprites/cua_bep_ban__98171991.webp",
+   "keyed": false,
+   "size": [
+    592,
+    124
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_part_03.png",
+   "to": "public/data/reskin/sprites/stove_top_dirty__d0752ff5.webp",
+   "keyed": false,
+   "size": [
+    504,
+    104
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_part_04.png",
+   "to": "public/data/reskin/sprites/stove_top__c40135c5.webp",
+   "keyed": false,
+   "size": [
+    512,
+    99
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_part_05.png",
+   "to": "public/data/reskin/sprites/cao_ban__51069138.webp",
+   "keyed": false,
+   "size": [
+    144,
+    252
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_part_06.png",
+   "to": "public/data/reskin/sprites/ceiling_broom__2214e4db.webp",
+   "keyed": false,
+   "size": [
+    109,
+    256
+   ],
+   "from": [
+    819,
+    1921
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_01.png",
+   "to": "public/data/reskin/sprites/background__0e660ee6.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_02.png",
+   "to": "public/data/reskin/sprites/bg_1__fc80c7e1.webp",
+   "keyed": false,
+   "size": [
+    582,
+    1024
+   ],
+   "from": [
+    945,
+    1663
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_03.png",
+   "to": "public/data/reskin/sprites/bg_2__4d809ef4.webp",
+   "keyed": false,
+   "size": [
+    582,
+    1024
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_01.png",
+   "to": "public/data/reskin/sprites/hood_vent__21b10735.webp",
+   "keyed": false,
+   "size": [
+    534,
+    874
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_02.png",
+   "to": "public/data/reskin/sprites/hood_vent_white__26d5a826.webp",
+   "keyed": false,
+   "size": [
+    534,
+    874
+   ],
+   "from": [
+    980,
+    1605
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_03.png",
+   "to": "public/data/reskin/sprites/hood_vent_2__a1491bc0.webp",
+   "keyed": false,
+   "size": [
+    534,
+    874
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_04.png",
+   "to": "public/data/reskin/sprites/vent_filter_3__1ba99add.webp",
+   "keyed": false,
+   "size": [
+    493,
+    553
+   ],
+   "from": [
+    1183,
+    1329
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_05.png",
+   "to": "public/data/reskin/sprites/vent_filter_2__592e387a.webp",
+   "keyed": false,
+   "size": [
+    501,
+    542
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_08.png",
+   "to": "public/data/reskin/sprites/baking_powder__2420ff51.webp",
+   "keyed": false,
+   "size": [
+    499,
+    541
+   ],
+   "from": [
+    1497,
+    1623
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_01.png",
+   "to": "public/data/reskin/sprites/soap__91300e5d.webp",
+   "keyed": false,
+   "size": [
+    534,
+    874
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_02.png",
+   "to": "public/data/reskin/sprites/hood_vent_soap__8dc079c6.webp",
+   "keyed": false,
+   "size": [
+    534,
+    874
+   ],
+   "from": [
+    980,
+    1605
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_03.png",
+   "to": "public/data/reskin/sprites/dirt__f25866c1.webp",
+   "keyed": false,
+   "size": [
+    534,
+    846
+   ],
+   "from": [
+    996,
+    1579
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_04.png",
+   "to": "public/data/reskin/sprites/vent_wet__37812d5a.webp",
+   "keyed": false,
+   "size": [
+    499,
+    542
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_part_01.png",
+   "to": "public/data/reskin/sprites/baking_soda__1d4b4138.webp",
+   "keyed": false,
+   "size": [
+    331,
+    313
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_part_02.png",
+   "to": "public/data/reskin/sprites/scraper__69f696d8.webp",
+   "keyed": false,
+   "size": [
+    307,
+    244
+   ],
+   "from": [
+    1407,
+    1118
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_part_03.png",
+   "to": "public/data/reskin/sprites/steel_scrubber_0__62f5234f.webp",
+   "keyed": false,
+   "size": [
+    235,
+    212
+   ],
+   "from": [
+    1320,
+    1191
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_part_04.png",
+   "to": "public/data/reskin/sprites/hair_dryer__c01d7a3e.webp",
+   "keyed": false,
+   "size": [
+    186,
+    248
+   ],
+   "from": [
+    1086,
+    1448
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_part_05.png",
+   "to": "public/data/reskin/sprites/bucket__db8341b9.webp",
+   "keyed": false,
+   "size": [
+    208,
+    208
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_bg_01.png",
+   "to": "public/data/reskin/sprites/bg__79c29f97.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_body_01.png",
+   "to": "public/data/reskin/sprites/1__118559b9.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_body_02.png",
+   "to": "public/data/reskin/sprites/3__8944a59c.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_body_03.png",
+   "to": "public/data/reskin/sprites/4__d81b4167.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_body_04.png",
+   "to": "public/data/reskin/sprites/5__429e07e3.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_body_05.png",
+   "to": "public/data/reskin/sprites/6__a86bf2a2.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_body_06.png",
+   "to": "public/data/reskin/sprites/7_1__52b78dfb.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_01.png",
+   "to": "public/data/reskin/sprites/ScratchSurface__f78808b9.webp",
+   "keyed": false,
+   "size": [
+    701,
+    378
+   ],
+   "from": [
+    701,
+    378
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_02.png",
+   "to": "public/data/reskin/sprites/layer-7_child_1__d206955c.webp",
+   "keyed": false,
+   "size": [
+    475,
+    281
+   ],
+   "from": [
+    1630,
+    965
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_03.png",
+   "to": "public/data/reskin/sprites/layer-1_child_2__2b99108c.webp",
+   "keyed": false,
+   "size": [
+    512,
+    259
+   ],
+   "from": [
+    1763,
+    892
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_04.png",
+   "to": "public/data/reskin/sprites/layer-6_child_1__ec87bb96.webp",
+   "keyed": false,
+   "size": [
+    444,
+    265
+   ],
+   "from": [
+    1624,
+    969
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_05.png",
+   "to": "public/data/reskin/sprites/7_2_1__38c628ee.webp",
+   "keyed": false,
+   "size": [
+    512,
+    122
+   ],
+   "from": [
+    1536,
+    366
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_06.png",
+   "to": "public/data/reskin/sprites/layer-1_child_1__c6fe31cd.webp",
+   "keyed": false,
+   "size": [
+    256,
+    195
+   ],
+   "from": [
+    1536,
+    1170
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_07.png",
+   "to": "public/data/reskin/sprites/layer-4_child_1__656fe67f.webp",
+   "keyed": false,
+   "size": [
+    219,
+    137
+   ],
+   "from": [
+    1586,
+    992
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_part_08.png",
+   "to": "public/data/reskin/sprites/layer-5_child_1__b6686b45.webp",
+   "keyed": false,
+   "size": [
+    120,
+    240
+   ],
+   "from": [
+    887,
+    1774
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_bg_01.png",
+   "to": "public/data/reskin/sprites/bg__3dfb6d02.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    1500
+   ],
+   "from": [
+    1089,
+    1444
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_body_01.png",
+   "to": "public/data/reskin/sprites/road__c2e55a96.webp",
+   "keyed": false,
+   "size": [
+    1003,
+    964
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_body_02.png",
+   "to": "public/data/reskin/sprites/road_2__b2a93daa.webp",
+   "keyed": false,
+   "size": [
+    931,
+    981
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_body_03.png",
+   "to": "public/data/reskin/sprites/road_3__247b590f.webp",
+   "keyed": false,
+   "size": [
+    793,
+    838
+   ],
+   "from": [
+    1220,
+    1289
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_body_04.png",
+   "to": "public/data/reskin/sprites/road_4__abd4b739.webp",
+   "keyed": false,
+   "size": [
+    793,
+    838
+   ],
+   "from": [
+    1220,
+    1289
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_body_05.png",
+   "to": "public/data/reskin/sprites/house__0b57d92a.webp",
+   "keyed": false,
+   "size": [
+    990,
+    531
+   ],
+   "from": [
+    1713,
+    918
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_dirt_01.png",
+   "to": "public/data/reskin/sprites/dirt_2__fff440cd.webp",
+   "keyed": false,
+   "size": [
+    369,
+    265
+   ],
+   "from": [
+    1480,
+    1063
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_dirt_02.png",
+   "to": "public/data/reskin/sprites/dirt__717947f1.webp",
+   "keyed": false,
+   "size": [
+    369,
+    265
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_dirt_03.png",
+   "to": "public/data/reskin/sprites/grass_tile_2__d01f3c0a.webp",
+   "keyed": false,
+   "size": [
+    299,
+    148
+   ],
+   "from": [
+    1783,
+    882
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_dirt_04.png",
+   "to": "public/data/reskin/sprites/grass_tile_3__e7afd89b.webp",
+   "keyed": false,
+   "size": [
+    264,
+    164
+   ],
+   "from": [
+    1588,
+    990
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_dirt_05.png",
+   "to": "public/data/reskin/sprites/grass_tile_1__e338a318.webp",
+   "keyed": false,
+   "size": [
+    286,
+    79
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_part_01.png",
+   "to": "public/data/reskin/sprites/branch__6cf1eb46.webp",
+   "keyed": false,
+   "size": [
+    504,
+    480
+   ],
+   "from": [
+    1285,
+    1224
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_part_02.png",
+   "to": "public/data/reskin/sprites/lawn_mower__8c218607.webp",
+   "keyed": false,
+   "size": [
+    312,
+    384
+   ],
+   "from": [
+    1131,
+    1391
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_part_03.png",
+   "to": "public/data/reskin/sprites/branch_3__f17c250a.webp",
+   "keyed": false,
+   "size": [
+    256,
+    233
+   ],
+   "from": [
+    1315,
+    1197
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_part_04.png",
+   "to": "public/data/reskin/sprites/branch_2__a49870ad.webp",
+   "keyed": false,
+   "size": [
+    192,
+    160
+   ],
+   "from": [
+    1374,
+    1145
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/spine_clump_of_grass.png",
+   "to": "public/data/reskin/spine/Clump_of_grass_skel__Clump_of_grass.webp",
+   "keyed": false,
+   "size": [
+    704,
+    284
+   ],
+   "from": [
+    704,
+    284
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/spine_wood.png",
+   "to": "public/data/reskin/spine/Wood_skel__Wood.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    443
+   ],
+   "from": [
+    1024,
+    443
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_bg_01.png",
+   "to": "public/data/reskin/sprites/pool_bg__b031997a.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    1500
+   ],
+   "from": [
+    1089,
+    1444
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_body_01.png",
+   "to": "public/data/reskin/sprites/pool_5__82a493f4.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    557
+   ],
+   "from": [
+    1788,
+    880
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_body_02.png",
+   "to": "public/data/reskin/sprites/pool_2__69ee8db2.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    556
+   ],
+   "from": [
+    1790,
+    879
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_body_03.png",
+   "to": "public/data/reskin/sprites/pool_3__01059ef9.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    556
+   ],
+   "from": [
+    1790,
+    879
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_body_04.png",
+   "to": "public/data/reskin/sprites/pool_4__15bdf64b.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    556
+   ],
+   "from": [
+    1790,
+    879
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_body_05.png",
+   "to": "public/data/reskin/sprites/pool_6__dfdf6f7b.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    547
+   ],
+   "from": [
+    1804,
+    872
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_body_06.png",
+   "to": "public/data/reskin/sprites/pool_1__5e3e3554.webp",
+   "keyed": false,
+   "size": [
+    1132,
+    545
+   ],
+   "from": [
+    1807,
+    870
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/spine_swimming_pool_b653fc8c.png",
+   "to": "public/data/reskin/spine/Swimming_pool_skel__b653fc8c__Swimming_pool.webp",
+   "keyed": false,
+   "size": [
+    1420,
+    1100
+   ],
+   "from": [
+    1420,
+    1100
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_bg_01.png",
+   "to": "public/data/reskin/ocd/26d85d36e9d5d794.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_01.png",
+   "to": "public/data/reskin/ocd/8936bf9c1ec3d254.webp",
+   "keyed": false,
+   "size": [
+    815,
+    818
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_02.png",
+   "to": "public/data/reskin/ocd/5acbfd07f8dc8ca4.webp",
+   "keyed": false,
+   "size": [
+    705,
+    770
+   ],
+   "from": [
+    1200,
+    1311
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_03.png",
+   "to": "public/data/reskin/ocd/20e3a882cbf55ff4.webp",
+   "keyed": false,
+   "size": [
+    667,
+    725
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_04.png",
+   "to": "public/data/reskin/ocd/e64912390aa7ea14.webp",
+   "keyed": false,
+   "size": [
+    659,
+    727
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_05.png",
+   "to": "public/data/reskin/ocd/9a6fd026a38c47d4.webp",
+   "keyed": false,
+   "size": [
+    648,
+    735
+   ],
+   "from": [
+    1178,
+    1335
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_06.png",
+   "to": "public/data/reskin/ocd/855ac7f8edebb484.webp",
+   "keyed": false,
+   "size": [
+    659,
+    710
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_07.png",
+   "to": "public/data/reskin/ocd/e65cfa79036842e4.webp",
+   "keyed": false,
+   "size": [
+    641,
+    710
+   ],
+   "from": [
+    1191,
+    1320
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_08.png",
+   "to": "public/data/reskin/ocd/b823ee5a0f884eb4.webp",
+   "keyed": false,
+   "size": [
+    637,
+    701
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_09.png",
+   "to": "public/data/reskin/ocd/1d17c3b1ccccc1b4.webp",
+   "keyed": false,
+   "size": [
+    637,
+    701
+   ],
+   "from": [
+    1195,
+    1316
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_10.png",
+   "to": "public/data/reskin/ocd/70ee935f436a4eb4.webp",
+   "keyed": false,
+   "size": [
+    637,
+    701
+   ],
+   "from": [
+    1195,
+    1316
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_body_11.png",
+   "to": "public/data/reskin/ocd/3f099273c77a8e04.webp",
+   "keyed": false,
+   "size": [
+    1204,
+    349
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_master.png",
+   "to": "public/data/reskin/ocd/ae271b80547040d4.webp",
+   "keyed": false,
+   "size": [
+    637,
+    701
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_01.png",
+   "to": "public/data/reskin/ocd/41b7647b299a2ac4.webp",
+   "keyed": false,
+   "size": [
+    352,
+    445
+   ],
+   "from": [
+    1115,
+    1410
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_02.png",
+   "to": "public/data/reskin/ocd/61acc3e727b07ae4.webp",
+   "keyed": false,
+   "size": [
+    366,
+    300
+   ],
+   "from": [
+    1385,
+    1136
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_03.png",
+   "to": "public/data/reskin/ocd/d16e4ed4283ed534.webp",
+   "keyed": false,
+   "size": [
+    225,
+    314
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_04.png",
+   "to": "public/data/reskin/ocd/2e2989e6e3804a24.webp",
+   "keyed": false,
+   "size": [
+    169,
+    322
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_05.png",
+   "to": "public/data/reskin/ocd/27699c41912cb684.webp",
+   "keyed": false,
+   "size": [
+    240,
+    192
+   ],
+   "from": [
+    1440,
+    1152
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_06.png",
+   "to": "public/data/reskin/ocd/2570a4c9e3147b94.webp",
+   "keyed": false,
+   "size": [
+    280,
+    157
+   ],
+   "from": [
+    1675,
+    939
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_07.png",
+   "to": "public/data/reskin/ocd/f23777ed191550a4.webp",
+   "keyed": false,
+   "size": [
+    155,
+    241
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_08.png",
+   "to": "public/data/reskin/ocd/a2bdbe2300bcff14.webp",
+   "keyed": false,
+   "size": [
+    151,
+    183
+   ],
+   "from": [
+    1139,
+    1381
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o31_to_ong/o31_to_ong_part_09.png",
+   "to": "public/data/reskin/ocd/2419750bb026f414.webp",
+   "keyed": false,
+   "size": [
+    194,
+    116
+   ],
+   "from": [
+    1622,
+    970
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_dirt_01.png",
+   "to": "public/data/reskin/sprites/water__6c67a141.webp",
+   "keyed": false,
+   "size": [
+    566,
+    152
+   ],
+   "from": [
+    1698,
+    456
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_dirt_02.png",
+   "to": "public/data/reskin/sprites/electric_brush_hair__54b6bf61.webp",
+   "keyed": false,
+   "size": [
+    227,
+    224
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_01.png",
+   "to": "public/data/reskin/sprites/tree__1a4ac7ca.webp",
+   "keyed": false,
+   "size": [
+    795,
+    1264
+   ],
+   "from": [
+    995,
+    1581
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_02.png",
+   "to": "public/data/reskin/sprites/Layer_3__886b18f4.webp",
+   "keyed": false,
+   "size": [
+    916,
+    653
+   ],
+   "from": [
+    1486,
+    1058
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_03.png",
+   "to": "public/data/reskin/sprites/b__07e31bb5.webp",
+   "keyed": false,
+   "size": [
+    547,
+    828
+   ],
+   "from": [
+    1019,
+    1543
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_04.png",
+   "to": "public/data/reskin/sprites/tree_piece_3__d9490844.webp",
+   "keyed": false,
+   "size": [
+    399,
+    368
+   ],
+   "from": [
+    1596,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_05.png",
+   "to": "public/data/reskin/sprites/tree_piece_7__85f86c3b.webp",
+   "keyed": false,
+   "size": [
+    314,
+    389
+   ],
+   "from": [
+    1127,
+    1396
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_06.png",
+   "to": "public/data/reskin/sprites/tree_piece_6__08e77af0.webp",
+   "keyed": false,
+   "size": [
+    299,
+    298
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_07.png",
+   "to": "public/data/reskin/sprites/tree_piece_10__403faefc.webp",
+   "keyed": false,
+   "size": [
+    288,
+    256
+   ],
+   "from": [
+    1330,
+    1182
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_08.png",
+   "to": "public/data/reskin/sprites/tree_piece_2__f3c9409d.webp",
+   "keyed": false,
+   "size": [
+    268,
+    261
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_09.png",
+   "to": "public/data/reskin/sprites/tree_piece_5__63c1e8df.webp",
+   "keyed": false,
+   "size": [
+    246,
+    271
+   ],
+   "from": [
+    1195,
+    1316
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_10.png",
+   "to": "public/data/reskin/sprites/tree_piece_4__bd067dfa.webp",
+   "keyed": false,
+   "size": [
+    209,
+    306
+   ],
+   "from": [
+    1045,
+    1530
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_11.png",
+   "to": "public/data/reskin/sprites/tree_piece_14__fe5a3598.webp",
+   "keyed": false,
+   "size": [
+    213,
+    279
+   ],
+   "from": [
+    1096,
+    1435
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_12.png",
+   "to": "public/data/reskin/sprites/tree_piece_9__35cec888.webp",
+   "keyed": false,
+   "size": [
+    173,
+    328
+   ],
+   "from": [
+    865,
+    1640
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_13.png",
+   "to": "public/data/reskin/sprites/tree_piece_12__38070b0c.webp",
+   "keyed": false,
+   "size": [
+    172,
+    310
+   ],
+   "from": [
+    860,
+    1550
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_14.png",
+   "to": "public/data/reskin/sprites/tree_piece_11__bfa51851.webp",
+   "keyed": false,
+   "size": [
+    199,
+    266
+   ],
+   "from": [
+    1085,
+    1450
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_15.png",
+   "to": "public/data/reskin/sprites/tree_piece_8__94b6860f.webp",
+   "keyed": false,
+   "size": [
+    196,
+    239
+   ],
+   "from": [
+    1136,
+    1385
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_16.png",
+   "to": "public/data/reskin/sprites/tree_piece_1__9f9d8aa9.webp",
+   "keyed": false,
+   "size": [
+    203,
+    224
+   ],
+   "from": [
+    1194,
+    1317
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_17.png",
+   "to": "public/data/reskin/sprites/tree_piece_0__d2fe0484.webp",
+   "keyed": false,
+   "size": [
+    140,
+    310
+   ],
+   "from": [
+    700,
+    1550
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_part_18.png",
+   "to": "public/data/reskin/sprites/tree_piece_13__0396e1c6.webp",
+   "keyed": false,
+   "size": [
+    222,
+    154
+   ],
+   "from": [
+    1506,
+    1045
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_bg_01.png",
+   "to": "public/data/reskin/ocd/ed4177cf37d072b4.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_bg_02.png",
+   "to": "public/data/reskin/ocd/da77249da1b336b4.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_body_01.png",
+   "to": "public/data/reskin/ocd/c1b9558f5299fcb4.webp",
+   "keyed": false,
+   "size": [
+    1057,
+    2021
+   ],
+   "from": [
+    907,
+    1734
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_body_02.png",
+   "to": "public/data/reskin/ocd/13c1f6428c26a274.webp",
+   "keyed": false,
+   "size": [
+    1279,
+    1308
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_body_03.png",
+   "to": "public/data/reskin/ocd/03c3e314ec110824.webp",
+   "keyed": false,
+   "size": [
+    755,
+    1613
+   ],
+   "from": [
+    858,
+    1833
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_body_04.png",
+   "to": "public/data/reskin/ocd/5c14a63bbc8e85d4.webp",
+   "keyed": false,
+   "size": [
+    755,
+    1613
+   ],
+   "from": [
+    858,
+    1833
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_body_05.png",
+   "to": "public/data/reskin/ocd/eaabd013b0b80264.webp",
+   "keyed": false,
+   "size": [
+    898,
+    1190
+   ],
+   "from": [
+    1089,
+    1444
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_master.png",
+   "to": "public/data/reskin/ocd/4c995d4fb36084e4.webp",
+   "keyed": false,
+   "size": [
+    755,
+    1613
+   ],
+   "from": [
+    858,
+    1833
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_01.png",
+   "to": "public/data/reskin/ocd/afb49230d97dc084.webp",
+   "keyed": false,
+   "size": [
+    810,
+    764
+   ],
+   "from": [
+    1292,
+    1217
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_02.png",
+   "to": "public/data/reskin/ocd/de610a9164d0c3d4.webp",
+   "keyed": false,
+   "size": [
+    721,
+    746
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_03.png",
+   "to": "public/data/reskin/ocd/9abe15be453e81a4.webp",
+   "keyed": false,
+   "size": [
+    691,
+    777
+   ],
+   "from": [
+    1182,
+    1330
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_04.png",
+   "to": "public/data/reskin/ocd/4eef9e7180e72284.webp",
+   "keyed": false,
+   "size": [
+    670,
+    772
+   ],
+   "from": [
+    1168,
+    1347
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_05.png",
+   "to": "public/data/reskin/ocd/8c6ebde7d60e46c4.webp",
+   "keyed": false,
+   "size": [
+    719,
+    719
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_06.png",
+   "to": "public/data/reskin/ocd/f33c2374112035b4.webp",
+   "keyed": false,
+   "size": [
+    679,
+    748
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_07.png",
+   "to": "public/data/reskin/ocd/93ad3ed1cbb78c94.webp",
+   "keyed": false,
+   "size": [
+    741,
+    661
+   ],
+   "from": [
+    1328,
+    1184
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_08.png",
+   "to": "public/data/reskin/ocd/add7ccfcc772f534.webp",
+   "keyed": false,
+   "size": [
+    668,
+    693
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_09.png",
+   "to": "public/data/reskin/ocd/1334ad7cc82ea5c4.webp",
+   "keyed": false,
+   "size": [
+    721,
+    383
+   ],
+   "from": [
+    1722,
+    913
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_10.png",
+   "to": "public/data/reskin/ocd/729cebe93f186aa4.webp",
+   "keyed": false,
+   "size": [
+    406,
+    530
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_11.png",
+   "to": "public/data/reskin/ocd/a1f62334d92bb9e4.webp",
+   "keyed": false,
+   "size": [
+    355,
+    417
+   ],
+   "from": [
+    1157,
+    1359
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_12.png",
+   "to": "public/data/reskin/ocd/1de0d0b4af3e9954.webp",
+   "keyed": false,
+   "size": [
+    332,
+    360
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_13.png",
+   "to": "public/data/reskin/ocd/f54ee7650fd6ad54.webp",
+   "keyed": false,
+   "size": [
+    270,
+    345
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_14.png",
+   "to": "public/data/reskin/ocd/7991575571005ab4.webp",
+   "keyed": false,
+   "size": [
+    242,
+    380
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_15.png",
+   "to": "public/data/reskin/ocd/b8cbec65aca347a4.webp",
+   "keyed": false,
+   "size": [
+    415,
+    219
+   ],
+   "from": [
+    1726,
+    911
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_16.png",
+   "to": "public/data/reskin/ocd/932f0ce8b71e5054.webp",
+   "keyed": false,
+   "size": [
+    291,
+    295
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_17.png",
+   "to": "public/data/reskin/ocd/290f1f7b8640bf84.webp",
+   "keyed": false,
+   "size": [
+    303,
+    270
+   ],
+   "from": [
+    1328,
+    1184
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_18.png",
+   "to": "public/data/reskin/ocd/5d096f0738faec14.webp",
+   "keyed": false,
+   "size": [
+    281,
+    282
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_19.png",
+   "to": "public/data/reskin/ocd/25bd4f78783d5304.webp",
+   "keyed": false,
+   "size": [
+    220,
+    329
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_20.png",
+   "to": "public/data/reskin/ocd/78358a9e275af9f4.webp",
+   "keyed": false,
+   "size": [
+    441,
+    163
+   ],
+   "from": [
+    2062,
+    763
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_21.png",
+   "to": "public/data/reskin/ocd/ae5f27da37148364.webp",
+   "keyed": false,
+   "size": [
+    269,
+    259
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_22.png",
+   "to": "public/data/reskin/ocd/cb74a1c5888d9454.webp",
+   "keyed": false,
+   "size": [
+    301,
+    230
+   ],
+   "from": [
+    1435,
+    1096
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_23.png",
+   "to": "public/data/reskin/ocd/aa97c26b51120e94.webp",
+   "keyed": false,
+   "size": [
+    288,
+    223
+   ],
+   "from": [
+    1425,
+    1104
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_24.png",
+   "to": "public/data/reskin/ocd/7de67d57661bf254.webp",
+   "keyed": false,
+   "size": [
+    377,
+    167
+   ],
+   "from": [
+    1884,
+    835
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_25.png",
+   "to": "public/data/reskin/ocd/c72210b01a1aea44.webp",
+   "keyed": false,
+   "size": [
+    196,
+    317
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_26.png",
+   "to": "public/data/reskin/ocd/3cd2b2da1bfb6344.webp",
+   "keyed": false,
+   "size": [
+    195,
+    304
+   ],
+   "from": [
+    1005,
+    1566
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_27.png",
+   "to": "public/data/reskin/ocd/1e7c8e16025740a4.webp",
+   "keyed": false,
+   "size": [
+    195,
+    299
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_28.png",
+   "to": "public/data/reskin/ocd/8da71ab12cf5a4f4.webp",
+   "keyed": false,
+   "size": [
+    256,
+    224
+   ],
+   "from": [
+    1341,
+    1173
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_29.png",
+   "to": "public/data/reskin/ocd/994bd55f88a73044.webp",
+   "keyed": false,
+   "size": [
+    224,
+    253
+   ],
+   "from": [
+    1180,
+    1333
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_30.png",
+   "to": "public/data/reskin/ocd/a22b9e2863c8ff14.webp",
+   "keyed": false,
+   "size": [
+    201,
+    280
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_31.png",
+   "to": "public/data/reskin/ocd/f332f9493df64e34.webp",
+   "keyed": false,
+   "size": [
+    313,
+    177
+   ],
+   "from": [
+    1668,
+    943
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_32.png",
+   "to": "public/data/reskin/ocd/125453cda9aa7644.webp",
+   "keyed": false,
+   "size": [
+    166,
+    331
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_33.png",
+   "to": "public/data/reskin/ocd/d7e3f5546cccda84.webp",
+   "keyed": false,
+   "size": [
+    251,
+    213
+   ],
+   "from": [
+    1362,
+    1155
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_34.png",
+   "to": "public/data/reskin/ocd/85b7d262ba56db94.webp",
+   "keyed": false,
+   "size": [
+    272,
+    193
+   ],
+   "from": [
+    1489,
+    1056
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_35.png",
+   "to": "public/data/reskin/ocd/23ab50eab127fe94.webp",
+   "keyed": false,
+   "size": [
+    269,
+    195
+   ],
+   "from": [
+    1473,
+    1068
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_36.png",
+   "to": "public/data/reskin/ocd/c7be47c006e398d4.webp",
+   "keyed": false,
+   "size": [
+    297,
+    176
+   ],
+   "from": [
+    1629,
+    965
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_37.png",
+   "to": "public/data/reskin/ocd/af8fb03a20e37144.webp",
+   "keyed": false,
+   "size": [
+    173,
+    300
+   ],
+   "from": [
+    952,
+    1652
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_38.png",
+   "to": "public/data/reskin/ocd/81cf830e160bf144.webp",
+   "keyed": false,
+   "size": [
+    235,
+    215
+   ],
+   "from": [
+    1311,
+    1200
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_39.png",
+   "to": "public/data/reskin/ocd/0012026c594d1a04.webp",
+   "keyed": false,
+   "size": [
+    146,
+    334
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_40.png",
+   "to": "public/data/reskin/ocd/2811faea3c18b414.webp",
+   "keyed": false,
+   "size": [
+    187,
+    248
+   ],
+   "from": [
+    1089,
+    1444
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_41.png",
+   "to": "public/data/reskin/ocd/1a1a90cdcab5b144.webp",
+   "keyed": false,
+   "size": [
+    295,
+    157
+   ],
+   "from": [
+    1719,
+    915
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_42.png",
+   "to": "public/data/reskin/ocd/2048c6c0f0c06a04.webp",
+   "keyed": false,
+   "size": [
+    147,
+    314
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_43.png",
+   "to": "public/data/reskin/ocd/1047658463ab5044.webp",
+   "keyed": false,
+   "size": [
+    167,
+    269
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_44.png",
+   "to": "public/data/reskin/ocd/2a74600ea1cae6a4.webp",
+   "keyed": false,
+   "size": [
+    231,
+    194
+   ],
+   "from": [
+    1368,
+    1149
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_45.png",
+   "to": "public/data/reskin/ocd/57d94301bdcc7044.webp",
+   "keyed": false,
+   "size": [
+    325,
+    134
+   ],
+   "from": [
+    1953,
+    805
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_46.png",
+   "to": "public/data/reskin/ocd/1afe7a3665c97ec4.webp",
+   "keyed": false,
+   "size": [
+    166,
+    256
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_47.png",
+   "to": "public/data/reskin/ocd/9b57e8507fbba724.webp",
+   "keyed": false,
+   "size": [
+    148,
+    286
+   ],
+   "from": [
+    902,
+    1743
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_48.png",
+   "to": "public/data/reskin/ocd/e6f5ccdba9a30d04.webp",
+   "keyed": false,
+   "size": [
+    227,
+    182
+   ],
+   "from": [
+    1401,
+    1123
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_49.png",
+   "to": "public/data/reskin/ocd/eb33c22d75045114.webp",
+   "keyed": false,
+   "size": [
+    307,
+    127
+   ],
+   "from": [
+    1950,
+    807
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_50.png",
+   "to": "public/data/reskin/ocd/a2c03849e5a16914.webp",
+   "keyed": false,
+   "size": [
+    293,
+    119
+   ],
+   "from": [
+    1967,
+    799
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_51.png",
+   "to": "public/data/reskin/ocd/e3745bb9ba688114.webp",
+   "keyed": false,
+   "size": [
+    158,
+    206
+   ],
+   "from": [
+    1098,
+    1432
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_52.png",
+   "to": "public/data/reskin/ocd/ff185623d45b5354.webp",
+   "keyed": false,
+   "size": [
+    99,
+    309
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_53.png",
+   "to": "public/data/reskin/ocd/0b8be92914e37df4.webp",
+   "keyed": false,
+   "size": [
+    122,
+    241
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_54.png",
+   "to": "public/data/reskin/ocd/75a807c0dda83214.webp",
+   "keyed": false,
+   "size": [
+    101,
+    279
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_55.png",
+   "to": "public/data/reskin/ocd/b0cd8a71305b2704.webp",
+   "keyed": false,
+   "size": [
+    99,
+    274
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_56.png",
+   "to": "public/data/reskin/ocd/77e281b1fa310f74.webp",
+   "keyed": false,
+   "size": [
+    101,
+    258
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Yard/o33_mong_ngua/o33_mong_ngua_part_57.png",
+   "to": "public/data/reskin/ocd/1127f34935ca86d4.webp",
+   "keyed": false,
+   "size": [
+    319,
+    78
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_bg_03.png",
+   "why": "no transparent background (covers 1.00, original 0.73)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o07_bon_rua_bat/o07_bon_rua_bat_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_01.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.28)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_02.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.27)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_03.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.45)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_04.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.39)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_05.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.41)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_06.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.61)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_07.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.59)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_08.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.60)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_09.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.47)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_10.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.60)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_body_11.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.60)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_master.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.59)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_12.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.85)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o09_tu_lanh/o09_tu_lanh_part_18.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.59)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o10_bep_ga/o10_bep_ga_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_06.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.49)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_07.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.49)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_05.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.84)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Kitchen/o12_lo_vi_song/o12_lo_vi_song_master.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.14)"
+  },
+  {
+   "file": "public/reskin/Yard/o29_don_co/o29_don_co_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Yard/o30_be_boi/o30_be_boi_part_01.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.57)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_01.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.11)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_02.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.11)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_03.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.11)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_04.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.28)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_05.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.27)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_06.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.27)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_07.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.27)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_08.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.27)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_body_09.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.27)"
+  },
+  {
+   "file": "public/reskin/Yard/o32_thap_nuoc/o32_thap_nuoc_master.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.11)"
+  }
+ ],
+ "rooms": []
+}

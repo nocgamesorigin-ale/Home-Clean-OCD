@@ -4,13 +4,23 @@ const BASE = import.meta.env.BASE_URL + 'data/audio/';
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
 const buffers = new Map<string, Promise<AudioBuffer | null>>();
-let muted = false;
+let muted = false; // silent for a moment (a room replaying its saved picks)
+/** The player's sound setting, shared with the OCD copy (public/ocd/js/core.js). */
+const SOUND_KEY = 'sound.off';
+let soundOff = (() => {
+  try {
+    return localStorage.getItem(SOUND_KEY) === '1';
+  } catch {
+    return false;
+  }
+})();
+const gainNow = () => (muted || soundOff ? 0 : 1);
 
 function ensureCtx(): void {
   if (!ctx) {
     ctx = new AudioContext({ latencyHint: 'interactive' });
     master = ctx.createGain();
-    master.gain.value = muted ? 0 : 1;
+    master.gain.value = gainNow();
     master.connect(ctx.destination);
   }
 }
@@ -40,7 +50,23 @@ export function stopLoops(fade = 0.2): void {
 
 export function setMuted(m: boolean): void {
   muted = m;
-  if (master) master.gain.value = m ? 0 : 1;
+  if (master) master.gain.value = gainNow();
+}
+
+export function isSoundOn(): boolean {
+  return !soundOff;
+}
+
+/** The player's setting (🔊 button): kept between visits. */
+export function setSoundOn(on: boolean): void {
+  soundOff = !on;
+  try {
+    localStorage.setItem(SOUND_KEY, on ? '0' : '1');
+  } catch {
+    /* private mode: this visit only */
+  }
+  if (!on) stopLoops(0.05);
+  if (master) master.gain.value = gainNow();
 }
 
 function load(name: string): Promise<AudioBuffer | null> {

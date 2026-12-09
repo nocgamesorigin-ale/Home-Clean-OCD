@@ -3,7 +3,7 @@
 // the step's tool (erase the dirt layer, or paint a layer in: foam), the next skin showing under
 // it; a step with a handler is an action (drag the trash to the bin, plug the wires...). Each step
 // has its own camera framing (a mesh's bounds), its tool slides in from below and out when done.
-import { Assets, Point, type Application, type Texture } from 'pixi.js';
+import { Assets, Point, Rectangle, Texture, type Application } from 'pixi.js';
 import { play, stopLoops, type Voice } from './audio';
 import { Fx, HandHint } from './fx';
 import { buildEmitters, withChildren, type Emitter } from './particles';
@@ -43,7 +43,15 @@ interface Step {
   stepCompletionThreshold: number;
   brushSize: number;
   cameraFitMesh: Ref | null;
+  /** (new living room levels) the camera view the step is played in: a group of the level shown
+   * alone, switched to with a zoom and a crossfade */
+  view?: Ref | null;
+  /** (new living room levels) pictures of the view put away when the step begins */
+  hideObjectsOnBegin?: Ref[];
 }
+/** Look-only motions of the new living room levels (components named Nr*): fish swimming,
+ * plants swaying, rubbish floating, bubbles rising in water, drops falling from a carried item. */
+type Ambient = { g: GO; c: CompData; t: number; acc: number; base: { x: number; y: number; r: number; sx: number } | null };
 
 type Drag =
   | { kind: 'tool'; go: GO; last: Point }
@@ -91,6 +99,10 @@ export class CpoLevel {
   private hintAt = 0;
   private auto: (() => void) | null = null;
   private cam = { x: 0, y: 0, size: 6.5 };
+  private curView: GO | null = null;
+  private readonly amb: Ambient[] = [];
+  /** water pictures whose level is moving */
+  private readonly cutting = new Set<GO>();
 
   constructor(
     readonly scene: Scene,
@@ -139,6 +151,7 @@ export class CpoLevel {
     for (const g of scene.gos) if (/^(Limit|limit|Square|Quad)/.test(g.name) && g.sprite) g.sprite.visible = false;
     scene.camSize = num(this.ctrl.referenceOrthoSize, 6.5);
     this.cam.size = scene.camSize;
+    for (const g of scene.gos) for (const c of g.comps()) if (/^Nr(Swim|Sway|Bob|Bubbles|Drip)$/.test(c.t)) this.amb.push({ g, c, t: Math.random() * 10, acc: 0, base: null });
   }
 
   // ---- time -----------------------------------------------------------------------------------
@@ -169,6 +182,7 @@ export class CpoLevel {
     this.look.marks = new Set([...this.marked, ...this.items.map((i) => i.go), ...this.taps.flatMap((t) => (t.go ? [t.go] : []))]);
     this.look.update(dt);
     this.fx.update(dt);
+    this.ambient(dt);
     // camera eases to the step's framing
     const s = this.scene;
     const k = Math.min(1, dt * 4);
@@ -483,12 +497,16 @@ export class CpoLevel {
     // the first framing at once
     this.frame(this.steps[0]?.cameraFitMesh);
     Object.assign(this.scene, { camX: this.cam.x, camY: this.cam.y, camSize: this.cam.size });
+    this.curView = this.go(this.steps[0]?.view) ?? null;
     for (let i = 0; i < this.steps.length; i++) {
       const st = this.steps[i];
       const t0 = this.time;
       this.stepIndex = i;
       this.stepProgress = 0;
       this.onStep?.(this.stepNames[i], i, this.steps.length);
+      const view = this.go(st.view);
+      if (view && view !== this.curView) await this.switchView(view);
+      for (const g of this.gos(st.hideObjectsOnBegin)) g.setActive(false);
       for (const g of this.gos(st.activeObjectsOnBegin)) g.setActive(true);
       this.hideCoveringSkins(st);
       this.frame(st.cameraFitMesh);
@@ -528,7 +546,8 @@ export class CpoLevel {
     const key = (g: GO) => Math.max(g.sortKey, ...this.sprites(g).map((s) => s.sortKey));
     const floor = Math.min(...[...mine].map(key));
     const all = new Set(this.steps.flatMap((s) => [...this.gos(s.overlaySkins), ...this.gos(s.revealSkins)]));
-    for (const g of all) if (!mine.has(g) && g.selfActive && key(g) > floor) g.setActive(false);
+    // (a level in views: only the pictures of the view on screen)
+    for (const g of all) if (!mine.has(g) && g.selfActive && key(g) > floor && (!st.view || g.activeInHierarchy)) g.setActive(false);
   }
 
   /** A plain step: the step's tool scrubs the overlay skin away (mode 0) or paints it in (mode 1). */
@@ -714,6 +733,19 @@ export class CpoLevel {
           for (const r of [x.dragRoot, x.dragCollider]) for (let a = this.go(r); a && a.parent; a = a.parent) if (!a.selfActive) a.setActive(true);
         if (!its.length) break;
         await this.pullItems(its, Math.max(0.35, num(h.maxMoveDistance, 0.6) * num(h.reachThreshold, 0.9)));
+        return;
+      }
+      case 'TapSwapStepHandler': {
+        const from = this.go(h.from as Ref);
+        const to = this.go(h.to as Ref);
+        if (!from || !to) break;
+        await this.tapSwap(from, to, h);
+        return;
+      }
+      case 'WaterLevelStepHandler': {
+        const water = this.go(h.water as Ref);
+        if (!water?.sprite) break;
+        await this.waterLevel(h, water, tool);
         return;
       }
       case 'DrainWaterStepHandler': {
@@ -1469,6 +1501,184 @@ export class CpoLevel {
     await finished;
     this.clear();
     await this.dropTool(tool);
+  }
+
+  /** Another camera view of the object (new living room levels): the camera moves in on the old
+   * view as it fades, the new one fades in close up and the camera settles back. */
+  private async switchView(to: GO): Promise<void> {
+    const from = this.curView;
+    this.curView = to;
+    if (!from) {
+      to.setActive(true);
+      return;
+    }
+    const s = this.scene;
+    const s0 = this.cam.size;
+    play('Swoosh', { volume: 0.5 });
+    await this.tween(0.3, (k) => {
+      s.camSize = this.cam.size = s0 * (1 - 0.2 * k * k);
+      from.view.alpha = 1 - 0.3 * k;
+    });
+    to.setActive(true);
+    to.view.alpha = 0;
+    await this.tween(0.22, (k) => {
+      from.view.alpha = 0.7 * (1 - k);
+      to.view.alpha = k;
+    });
+    from.setActive(false);
+    from.view.alpha = 1;
+    to.view.alpha = 1;
+    this.cam.size = s0;
+    await this.sleep(0.3);
+  }
+
+  /** Tap to open a door / lid: the closed picture gives way to the open one with a small jolt and a puff. */
+  private async tapSwap(from: GO, to: GO, h: CompData): Promise<void> {
+    const { finished, done } = this.wait();
+    from.setActive(true);
+    const b = this.boundsOf(from);
+    const at = () => new Point(b.x + b.w / 2, b.y + b.h / 2);
+    this.taps.push({ at, r: Math.max(1.2, Math.min(b.w, b.h) * 0.45), fn: () => done(), go: from });
+    this.hintGoal = () => [at(), null];
+    this.auto = () => done();
+    await finished;
+    this.clear();
+    play(typeof h.sound === 'string' ? h.sound : 'Wood_Door', { volume: 0.8 });
+    const sx = from.view.scale.x;
+    await this.tween(0.12, (k) => (from.view.scale.x = sx * (1 - 0.05 * k)));
+    to.setActive(true);
+    to.view.alpha = 0;
+    const c = at();
+    this.fx.burst(h.puff === 'smoke' ? 'smoke' : 'dust', c.x, c.y, 12, Math.min(b.w, b.h) * 0.3);
+    await this.tween(0.28, (k) => {
+      to.view.alpha = k;
+      from.view.alpha = 1 - k;
+      from.view.scale.x = sx * (0.95 + 0.05 * k);
+    });
+    from.setActive(false);
+    from.view.alpha = 1;
+    from.view.scale.x = sx;
+    this.stepProgress = 1;
+  }
+
+  /** Water going down (a siphon held in the tank) or rising (the hose held over it): the water
+   * picture shown below a level line that moves between range[0] and range[1] (shares of the
+   * picture's height from its top). Without a tool a tap starts it. */
+  private async waterLevel(h: CompData, water: GO, tool: GO | undefined): Promise<void> {
+    const { finished, done } = this.wait();
+    const up = h.dir === 'up';
+    const [top, bot] = (h.range as number[] | undefined) ?? [0, 1];
+    const dur = Math.max(0.5, num(h.duration, 2.5));
+    const sp = water.sprite!;
+    const tex = sp.texture;
+    const ax = sp.anchor.x;
+    const ay = sp.anchor.y;
+    const fr = tex.frame;
+    water.setActive(true);
+    this.cutting.add(water);
+    let k = 0;
+    let shown = -1;
+    const level = () => (up ? bot - (bot - top) * k : top + (bot - top) * k);
+    // the water picture cut at the level line (its top rows left out, the rest kept in place)
+    const draw = () => {
+      const cut = Math.round(fr.height * level());
+      if (cut === shown) return;
+      shown = cut;
+      if (cut >= fr.height) {
+        sp.visible = false;
+        return;
+      }
+      sp.visible = true;
+      sp.texture = new Texture({ source: tex.source, frame: new Rectangle(fr.x, fr.y + cut, fr.width, fr.height - cut) });
+      sp.anchor.set(ax, (ay * fr.height - cut) / (fr.height - cut));
+    };
+    draw();
+    const b = this.boundsOf(water);
+    const yAt = (f: number) => b.y + b.h - b.h * f;
+    const mid = () => new Point(b.x + b.w / 2, yAt((top + bot) / 2));
+    const sound = up ? 'Water_Pouring' : 'Water_Drainage_Loop';
+    let last = this.time;
+    const advance = (dt: number) => {
+      k = Math.min(1, k + dt / dur);
+      this.stepProgress = k;
+      draw();
+      this.scrubAt = this.time;
+      if (!this.scrubVoice) this.scrubVoice = play(sound, { loop: true, volume: 0.6 });
+      if (Math.random() < dt * 14) this.fx.burst('bubble', b.x + b.w * (0.15 + Math.random() * 0.7), yAt(level()) - Math.random() * 0.8, 1, 0.1);
+      if (k >= 1) done();
+    };
+    if (tool) {
+      await this.useTool(tool);
+      this.onScrub = () => true;
+      this.every((dt) => {
+        if (k >= 1) return true;
+        const p = this.tip();
+        const over = this.drag?.kind === 'tool' && p.x > b.x && p.x < b.x + b.w && p.y > yAt(bot) - 0.4 && p.y < yAt(top) + (up ? 4 : 0.6);
+        if (over) advance(Math.min(0.05, this.time - last));
+        last = this.time;
+        return false;
+      });
+      this.hintGoal = () => [this.tip(), mid()];
+    } else {
+      this.taps.push({ at: mid, r: Math.max(1, b.w * 0.4), fn: () => {
+        this.taps = [];
+        this.every((dt) => (advance(dt), k >= 1));
+      }, go: water });
+      this.hintGoal = () => (this.taps[0] ? [mid(), null] : null);
+    }
+    this.auto = () => advance(dur);
+    await finished;
+    this.clear();
+    play(up ? 'Water_Tap_End' : 'Water_Drainage_End', { volume: 0.6 });
+    sp.texture = tex;
+    sp.anchor.set(ax, ay);
+    sp.visible = true;
+    this.cutting.delete(water);
+    if (!up) water.setActive(false);
+    await this.dropTool(tool);
+  }
+
+  /** The Nr* look-only motions, every frame (on the picture only: dragging and colliders untouched). */
+  private ambient(dt: number): void {
+    for (const a of this.amb) {
+      const { g, c } = a;
+      const sp = g.sprite;
+      if (!sp) continue;
+      if (c.t === 'NrDrip') {
+        if (this.drag?.kind === 'item' && this.drag.go === g && (a.acc += dt * 7) >= 1) {
+          a.acc = 0;
+          const p = g.worldPos();
+          this.fx.burst('drop', p.x + (Math.random() - 0.5) * 0.4, p.y - 0.3, 1, 0.1);
+        }
+        continue;
+      }
+      if (!g.activeInHierarchy) continue;
+      a.t += dt;
+      const b = (a.base ??= { x: sp.x, y: sp.y, r: sp.rotation, sx: sp.scale.x });
+      const v = num(c.speed, 1);
+      if (c.t === 'NrSwim') {
+        const r = num(c.range, 0.5);
+        const ph = a.t * v;
+        sp.x = b.x + Math.sin(ph) * r;
+        sp.y = b.y + Math.sin(ph * 2.3) * r * 0.12;
+        const ahead = Math.cos(ph) > 0 === !!c.facesRight;
+        sp.scale.x = Math.abs(b.sx) * (ahead ? Math.sign(b.sx) || 1 : -(Math.sign(b.sx) || 1));
+      } else if (c.t === 'NrSway') sp.rotation = b.r + Math.sin(a.t * v) * ((num(c.deg, 4) * Math.PI) / 180);
+      else if (c.t === 'NrBob') {
+        sp.y = b.y + Math.sin(a.t * v) * num(c.amp, 0.06);
+        sp.rotation = b.r + Math.sin(a.t * v * 0.7) * 0.05;
+      } else if (c.t === 'NrBubbles' && sp.visible && !this.cutting.has(g)) {
+        // (not while its level moves: the bubbles there follow the level line)
+        a.acc += dt * num(c.rate, 3);
+        if (a.acc < 1) continue;
+        a.acc = 0;
+        const bb = this.boundsOf(g);
+        const ar = (c.area as number[] | undefined) ?? [0.1, 0.1, 0.9, 0.9];
+        const x = bb.x + bb.w * (ar[0] + Math.random() * (ar[2] - ar[0]));
+        const y = bb.y + bb.h - bb.h * (ar[3] - Math.random() * 0.2 * (ar[3] - ar[1]));
+        this.fx.burst('bubble', x, y, 1, 0.05);
+      }
+    }
   }
 
   /** A saw worked back and forth over the cut (time while moving inside the zone): the piece drops. */

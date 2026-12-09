@@ -337,6 +337,7 @@ async function boot() {
   const cv = UI.el('cv'); R.init(cv); FX.init(cv);
   layout(); window.addEventListener('resize', layout);
   setupInput(cv);
+  await RESKIN.ready;
   [G.sprites, G.spines, G.so, G.audioMap] = await Promise.all([getJSON(A + 'sprites.json'), getJSON(A + 'spines.json'), getJSON(A + 'so.json'), getJSON(A + 'audio.json')]);
   Game.order = (G.so.order || []).map(String);
   const q = new URLSearchParams(location.search);
@@ -351,6 +352,7 @@ async function boot() {
   UI.el('btnNext').onclick = () => { Audio2.play('ButtonClick'); if (PL.active) location.href = PL.roomUrl(true); else startLevel(Game.idx + 1); };
   UI.el('btnReplay').onclick = () => { Audio2.play('ButtonClick'); startLevel(Game.idx); };
   UI.el('btnSound').onclick = () => { Audio2.init(); Audio2.setMuted(!G.muted); UI.el('btnSound').classList.toggle('off', G.muted); };
+  UI.el('btnSound').classList.toggle('off', G.muted);
   UI.el('tapstart').onclick = () => { Audio2.init(); Audio2.startBgm(); UI.el('tapstart').classList.remove('show'); };
   requestAnimationFrame(loop);
   startLevel(start);

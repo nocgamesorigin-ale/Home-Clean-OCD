@@ -503,13 +503,13 @@
     "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_master.png"
    ],
    "original_size": [
-    1023,
-    585
+    852,
+    500
    ],
    "preferred_size": "1536x1024",
    "any_size_ok": true,
    "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_body_03_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o08_tu_bep_ben_duoi_master.png (my NEW design of the base kitchen cabinet). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: copy the STATE of IMAGE 1 exactly (clean, half-cleaned, foamy, wet, broken or dirty — as you see it). If IMAGE 1 shows any dirt, rust, moss, stains, damage or rubbish: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick grease, black mould, water-swollen peeling wood, sticky stains, insects, cobwebs. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). If IMAGE 1 is clean, keep it perfectly clean and shiny. VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 1023×585 px (aspect 1.75); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 1023×585); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.75 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_body_03_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o08_tu_bep_ben_duoi_master.png (my NEW design of the base kitchen cabinet). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick grease, black mould, water-swollen peeling wood, sticky stains, insects, cobwebs. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 852×500 px (aspect 1.70); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 852×500); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.70 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
    "status": "todo"
   },
   {
@@ -527,13 +527,13 @@
     "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_master.png"
    ],
    "original_size": [
-    852,
-    500
+    715,
+    423
    ],
    "preferred_size": "1536x1024",
    "any_size_ok": true,
    "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_body_04_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o08_tu_bep_ben_duoi_master.png (my NEW design of the base kitchen cabinet). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick grease, black mould, water-swollen peeling wood, sticky stains, insects, cobwebs. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 852×500 px (aspect 1.70); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 852×500); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.70 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_body_04_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o08_tu_bep_ben_duoi_master.png (my NEW design of the base kitchen cabinet). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: copy the STATE of IMAGE 1 exactly (clean, half-cleaned, foamy, wet, broken or dirty — as you see it). If IMAGE 1 shows any dirt, rust, moss, stains, damage or rubbish: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick grease, black mould, water-swollen peeling wood, sticky stains, insects, cobwebs. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). If IMAGE 1 is clean, keep it perfectly clean and shiny. VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 715×423 px (aspect 1.69); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 715×423); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.69 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
    "status": "todo"
   },
   {
@@ -541,23 +541,20 @@
    "phase": 2,
    "kind": "image",
    "what": "08 Tủ bếp bên dưới",
-   "role": "Thân đồ vật (giai đoạn)",
-   "output": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_05.png",
+   "role": "Nền trong màn",
+   "output": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_bg_01.png",
    "inputs": [
-    "docs/reskin_refs/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_05_ref.webp",
-    "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_master.png"
+    "docs/reskin_refs/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_bg_01_ref.webp"
    ],
-   "depends_on": [
-    "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_master.png"
-   ],
+   "depends_on": [],
    "original_size": [
-    852,
-    484
+    1023,
+    585
    ],
    "preferred_size": "1536x1024",
    "any_size_ok": true,
-   "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_body_05_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o08_tu_bep_ben_duoi_master.png (my NEW design of the base kitchen cabinet). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick grease, black mould, water-swollen peeling wood, sticky stains, insects, cobwebs. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 852×484 px (aspect 1.76); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 852×484); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.76 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "background": "opaque",
+   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_bg_01_ref.webp: the original backdrop drawn behind the base kitchen cabinet inside the level. Create a NEW backdrop for the same place: same camera, perspective, horizon line and floor / wall layout, the same empty area where the object stands (nothing may stand there), but different materials, colours, wall decoration and props at the edges. Keep it calm and slightly blurred so the object stays the focus. Fill the whole canvas (no transparency here). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 1023×585 px (aspect 1.75); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 1023×585); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.75 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
    "status": "todo"
   },
   {
@@ -565,23 +562,20 @@
    "phase": 2,
    "kind": "image",
    "what": "08 Tủ bếp bên dưới",
-   "role": "Thân đồ vật (giai đoạn)",
-   "output": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_06.png",
+   "role": "Nền trong màn",
+   "output": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_bg_02.png",
    "inputs": [
-    "docs/reskin_refs/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_06_ref.webp",
-    "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_master.png"
+    "docs/reskin_refs/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_bg_02_ref.webp"
    ],
-   "depends_on": [
-    "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_master.png"
-   ],
+   "depends_on": [],
    "original_size": [
-    715,
-    423
+    852,
+    484
    ],
    "preferred_size": "1536x1024",
    "any_size_ok": true,
-   "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_body_06_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o08_tu_bep_ben_duoi_master.png (my NEW design of the base kitchen cabinet). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: copy the STATE of IMAGE 1 exactly (clean, half-cleaned, foamy, wet, broken or dirty — as you see it). If IMAGE 1 shows any dirt, rust, moss, stains, damage or rubbish: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick grease, black mould, water-swollen peeling wood, sticky stains, insects, cobwebs. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). If IMAGE 1 is clean, keep it perfectly clean and shiny. VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 715×423 px (aspect 1.69); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 715×423); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.69 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "background": "opaque",
+   "prompt": "I attach IMAGE 1 = o08_tu_bep_ben_duoi_bg_02_ref.webp: the original backdrop drawn behind the base kitchen cabinet inside the level. Create a NEW backdrop for the same place: same camera, perspective, horizon line and floor / wall layout, the same empty area where the object stands (nothing may stand there), but different materials, colours, wall decoration and props at the edges. Keep it calm and slightly blurred so the object stays the focus. Fill the whole canvas (no transparency here). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1536×1024 (landscape) — the supported size closest to the original 852×484 px (aspect 1.76); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 852×484); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is wider than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 1.76 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the top and bottom; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
    "status": "todo"
   },
   {
@@ -1142,113 +1136,17 @@
     "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
    ],
    "original_size": [
-    493,
-    553
+    499,
+    541
    ],
    "preferred_size": "1024x1024",
    "any_size_ok": true,
    "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_body_04_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o11_may_hut_mui_master.png (my NEW design of the range hood). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick dripping grease, dust clumps, soot, cobwebs, dead insects. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 493×553 px (aspect 0.89); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 493×553); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is narrower than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 0.89 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the left and right; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_body_04_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o11_may_hut_mui_master.png (my NEW design of the range hood). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick dripping grease, dust clumps, soot, cobwebs, dead insects. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×541 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×541); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
    "status": "todo"
   },
   {
    "seq": 51,
-   "phase": 2,
-   "kind": "image",
-   "what": "11 Máy hút mùi",
-   "role": "Thân đồ vật (giai đoạn)",
-   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_05.png",
-   "inputs": [
-    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_05_ref.webp",
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "depends_on": [
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "original_size": [
-    501,
-    542
-   ],
-   "preferred_size": "1024x1024",
-   "any_size_ok": true,
-   "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_body_05_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o11_may_hut_mui_master.png (my NEW design of the range hood). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick dripping grease, dust clumps, soot, cobwebs, dead insects. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 501×542 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 501×542); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
-   "status": "todo"
-  },
-  {
-   "seq": 52,
-   "phase": 2,
-   "kind": "image",
-   "what": "11 Máy hút mùi",
-   "role": "Thân đồ vật (giai đoạn)",
-   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_06.png",
-   "inputs": [
-    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_06_ref.webp",
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "depends_on": [
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "original_size": [
-    499,
-    542
-   ],
-   "preferred_size": "1024x1024",
-   "any_size_ok": true,
-   "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_body_06_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o11_may_hut_mui_master.png (my NEW design of the range hood). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick dripping grease, dust clumps, soot, cobwebs, dead insects. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×542 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×542); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
-   "status": "todo"
-  },
-  {
-   "seq": 53,
-   "phase": 2,
-   "kind": "image",
-   "what": "11 Máy hút mùi",
-   "role": "Thân đồ vật (giai đoạn)",
-   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_07.png",
-   "inputs": [
-    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_07_ref.webp",
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "depends_on": [
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "original_size": [
-    499,
-    541
-   ],
-   "preferred_size": "1024x1024",
-   "any_size_ok": true,
-   "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_body_07_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o11_may_hut_mui_master.png (my NEW design of the range hood). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick dripping grease, dust clumps, soot, cobwebs, dead insects. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×541 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×541); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
-   "status": "todo"
-  },
-  {
-   "seq": 54,
-   "phase": 2,
-   "kind": "image",
-   "what": "11 Máy hút mùi",
-   "role": "Thân đồ vật (giai đoạn)",
-   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_08.png",
-   "inputs": [
-    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_08_ref.webp",
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "depends_on": [
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "original_size": [
-    499,
-    541
-   ],
-   "preferred_size": "1024x1024",
-   "any_size_ok": true,
-   "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_body_08_ref.webp (the original picture: composition, size and state to copy) and IMAGE 2 = o11_may_hut_mui_master.png (my NEW design of the range hood). Redraw IMAGE 1 using the NEW design of IMAGE 2 — same shape, colours, materials and decorations as IMAGE 2 — but with exactly the composition of IMAGE 1: same position on the canvas, same size, same angle and perspective, same parts open / closed / removed as in IMAGE 1. STATE: it shows the object DIRTY: make it EXTREMELY dirty — far dirtier than IMAGE 1: thick dripping grease, dust clumps, soot, cobwebs, dead insects. The dirt must cover 80–90% of the visible surfaces in thick, layered, high-contrast grime (dark brown, black, greenish and rust tones), with drips, streaks, splatters, crusts and cracks, so cleaning it feels very satisfying. Keep it readable and game-friendly (no blood, no gore). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×541 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×541); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
-   "status": "todo"
-  },
-  {
-   "seq": 55,
    "phase": 2,
    "kind": "image",
    "what": "11 Máy hút mùi",
@@ -1269,7 +1167,7 @@
    "status": "todo"
   },
   {
-   "seq": 56,
+   "seq": 52,
    "phase": 2,
    "kind": "image",
    "what": "11 Máy hút mùi",
@@ -1290,7 +1188,7 @@
    "status": "todo"
   },
   {
-   "seq": 57,
+   "seq": 53,
    "phase": 2,
    "kind": "image",
    "what": "11 Máy hút mùi",
@@ -1311,7 +1209,112 @@
    "status": "todo"
   },
   {
+   "seq": 54,
+   "phase": 2,
+   "kind": "image",
+   "what": "11 Máy hút mùi",
+   "role": "Nền trong màn",
+   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_04.png",
+   "inputs": [
+    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_04_ref.webp"
+   ],
+   "depends_on": [],
+   "original_size": [
+    493,
+    553
+   ],
+   "preferred_size": "1024x1024",
+   "any_size_ok": true,
+   "background": "opaque",
+   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_bg_04_ref.webp: the original backdrop drawn behind the range hood inside the level. Create a NEW backdrop for the same place: same camera, perspective, horizon line and floor / wall layout, the same empty area where the object stands (nothing may stand there), but different materials, colours, wall decoration and props at the edges. Keep it calm and slightly blurred so the object stays the focus. Fill the whole canvas (no transparency here). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 493×553 px (aspect 0.89); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 493×553); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The original is narrower than this size: do NOT stretch or squash the drawing to fill it — keep its true proportions, draw the original 0.89 frame in the centre and leave the extra space empty (transparent / magenta) evenly on the left and right; Claude cuts it back to the original frame. The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "status": "todo"
+  },
+  {
+   "seq": 55,
+   "phase": 2,
+   "kind": "image",
+   "what": "11 Máy hút mùi",
+   "role": "Nền trong màn",
+   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_05.png",
+   "inputs": [
+    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_05_ref.webp"
+   ],
+   "depends_on": [],
+   "original_size": [
+    501,
+    542
+   ],
+   "preferred_size": "1024x1024",
+   "any_size_ok": true,
+   "background": "opaque",
+   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_bg_05_ref.webp: the original backdrop drawn behind the range hood inside the level. Create a NEW backdrop for the same place: same camera, perspective, horizon line and floor / wall layout, the same empty area where the object stands (nothing may stand there), but different materials, colours, wall decoration and props at the edges. Keep it calm and slightly blurred so the object stays the focus. Fill the whole canvas (no transparency here). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 501×542 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 501×542); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "status": "todo"
+  },
+  {
+   "seq": 56,
+   "phase": 2,
+   "kind": "image",
+   "what": "11 Máy hút mùi",
+   "role": "Nền trong màn",
+   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_06.png",
+   "inputs": [
+    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_06_ref.webp"
+   ],
+   "depends_on": [],
+   "original_size": [
+    499,
+    542
+   ],
+   "preferred_size": "1024x1024",
+   "any_size_ok": true,
+   "background": "opaque",
+   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_bg_06_ref.webp: the original backdrop drawn behind the range hood inside the level. Create a NEW backdrop for the same place: same camera, perspective, horizon line and floor / wall layout, the same empty area where the object stands (nothing may stand there), but different materials, colours, wall decoration and props at the edges. Keep it calm and slightly blurred so the object stays the focus. Fill the whole canvas (no transparency here). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×542 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×542); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "status": "todo"
+  },
+  {
+   "seq": 57,
+   "phase": 2,
+   "kind": "image",
+   "what": "11 Máy hút mùi",
+   "role": "Nền trong màn",
+   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_07.png",
+   "inputs": [
+    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_07_ref.webp"
+   ],
+   "depends_on": [],
+   "original_size": [
+    499,
+    542
+   ],
+   "preferred_size": "1024x1024",
+   "any_size_ok": true,
+   "background": "opaque",
+   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_bg_07_ref.webp: the original backdrop drawn behind the range hood inside the level. Create a NEW backdrop for the same place: same camera, perspective, horizon line and floor / wall layout, the same empty area where the object stands (nothing may stand there), but different materials, colours, wall decoration and props at the edges. Keep it calm and slightly blurred so the object stays the focus. Fill the whole canvas (no transparency here). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×542 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×542); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "status": "todo"
+  },
+  {
    "seq": 58,
+   "phase": 2,
+   "kind": "image",
+   "what": "11 Máy hút mùi",
+   "role": "Nền trong màn",
+   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_08.png",
+   "inputs": [
+    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_08_ref.webp"
+   ],
+   "depends_on": [],
+   "original_size": [
+    499,
+    541
+   ],
+   "preferred_size": "1024x1024",
+   "any_size_ok": true,
+   "background": "opaque",
+   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_bg_08_ref.webp: the original backdrop drawn behind the range hood inside the level. Create a NEW backdrop for the same place: same camera, perspective, horizon line and floor / wall layout, the same empty area where the object stands (nothing may stand there), but different materials, colours, wall decoration and props at the edges. Keep it calm and slightly blurred so the object stays the focus. Fill the whole canvas (no transparency here). VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×541 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×541); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "status": "todo"
+  },
+  {
+   "seq": 59,
    "phase": 2,
    "kind": "image",
    "what": "12 Lò vi sóng",
@@ -1335,7 +1338,7 @@
    "status": "todo"
   },
   {
-   "seq": 59,
+   "seq": 60,
    "phase": 2,
    "kind": "image",
    "what": "12 Lò vi sóng",
@@ -1359,7 +1362,7 @@
    "status": "todo"
   },
   {
-   "seq": 60,
+   "seq": 61,
    "phase": 2,
    "kind": "image",
    "what": "12 Lò vi sóng",
@@ -1383,7 +1386,7 @@
    "status": "todo"
   },
   {
-   "seq": 61,
+   "seq": 62,
    "phase": 2,
    "kind": "image",
    "what": "12 Lò vi sóng",
@@ -1407,7 +1410,7 @@
    "status": "todo"
   },
   {
-   "seq": 62,
+   "seq": 63,
    "phase": 2,
    "kind": "image",
    "what": "12 Lò vi sóng",
@@ -1431,7 +1434,7 @@
    "status": "todo"
   },
   {
-   "seq": 63,
+   "seq": 64,
    "phase": 2,
    "kind": "image",
    "what": "12 Lò vi sóng",
@@ -1455,7 +1458,7 @@
    "status": "todo"
   },
   {
-   "seq": 64,
+   "seq": 65,
    "phase": 2,
    "kind": "image",
    "what": "12 Lò vi sóng",
@@ -1476,7 +1479,7 @@
    "status": "todo"
   },
   {
-   "seq": 65,
+   "seq": 66,
    "phase": 2,
    "kind": "image",
    "what": "29 Dọn cỏ",
@@ -1500,7 +1503,7 @@
    "status": "todo"
   },
   {
-   "seq": 66,
+   "seq": 67,
    "phase": 2,
    "kind": "image",
    "what": "29 Dọn cỏ",
@@ -1524,7 +1527,7 @@
    "status": "todo"
   },
   {
-   "seq": 67,
+   "seq": 68,
    "phase": 2,
    "kind": "image",
    "what": "29 Dọn cỏ",
@@ -1548,7 +1551,7 @@
    "status": "todo"
   },
   {
-   "seq": 68,
+   "seq": 69,
    "phase": 2,
    "kind": "image",
    "what": "29 Dọn cỏ",
@@ -1572,7 +1575,7 @@
    "status": "todo"
   },
   {
-   "seq": 69,
+   "seq": 70,
    "phase": 2,
    "kind": "image",
    "what": "29 Dọn cỏ",
@@ -1596,7 +1599,7 @@
    "status": "todo"
   },
   {
-   "seq": 70,
+   "seq": 71,
    "phase": 2,
    "kind": "image",
    "what": "29 Dọn cỏ",
@@ -1617,7 +1620,7 @@
    "status": "todo"
   },
   {
-   "seq": 71,
+   "seq": 72,
    "phase": 2,
    "kind": "image",
    "what": "30 Bể bơi",
@@ -1641,7 +1644,7 @@
    "status": "todo"
   },
   {
-   "seq": 72,
+   "seq": 73,
    "phase": 2,
    "kind": "image",
    "what": "30 Bể bơi",
@@ -1665,7 +1668,7 @@
    "status": "todo"
   },
   {
-   "seq": 73,
+   "seq": 74,
    "phase": 2,
    "kind": "image",
    "what": "30 Bể bơi",
@@ -1689,7 +1692,7 @@
    "status": "todo"
   },
   {
-   "seq": 74,
+   "seq": 75,
    "phase": 2,
    "kind": "image",
    "what": "30 Bể bơi",
@@ -1713,7 +1716,7 @@
    "status": "todo"
   },
   {
-   "seq": 75,
+   "seq": 76,
    "phase": 2,
    "kind": "image",
    "what": "30 Bể bơi",
@@ -1737,7 +1740,7 @@
    "status": "todo"
   },
   {
-   "seq": 76,
+   "seq": 77,
    "phase": 2,
    "kind": "image",
    "what": "30 Bể bơi",
@@ -1761,7 +1764,7 @@
    "status": "todo"
   },
   {
-   "seq": 77,
+   "seq": 78,
    "phase": 2,
    "kind": "image",
    "what": "30 Bể bơi",
@@ -1782,7 +1785,7 @@
    "status": "todo"
   },
   {
-   "seq": 78,
+   "seq": 79,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1806,7 +1809,7 @@
    "status": "todo"
   },
   {
-   "seq": 79,
+   "seq": 80,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1830,7 +1833,7 @@
    "status": "todo"
   },
   {
-   "seq": 80,
+   "seq": 81,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1854,7 +1857,7 @@
    "status": "todo"
   },
   {
-   "seq": 81,
+   "seq": 82,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1878,7 +1881,7 @@
    "status": "todo"
   },
   {
-   "seq": 82,
+   "seq": 83,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1902,7 +1905,7 @@
    "status": "todo"
   },
   {
-   "seq": 83,
+   "seq": 84,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1926,7 +1929,7 @@
    "status": "todo"
   },
   {
-   "seq": 84,
+   "seq": 85,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1950,7 +1953,7 @@
    "status": "todo"
   },
   {
-   "seq": 85,
+   "seq": 86,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1974,7 +1977,7 @@
    "status": "todo"
   },
   {
-   "seq": 86,
+   "seq": 87,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -1998,7 +2001,7 @@
    "status": "todo"
   },
   {
-   "seq": 87,
+   "seq": 88,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -2022,7 +2025,7 @@
    "status": "todo"
   },
   {
-   "seq": 88,
+   "seq": 89,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -2046,7 +2049,7 @@
    "status": "todo"
   },
   {
-   "seq": 89,
+   "seq": 90,
    "phase": 2,
    "kind": "image",
    "what": "31 Tổ ong",
@@ -2067,7 +2070,7 @@
    "status": "todo"
   },
   {
-   "seq": 90,
+   "seq": 91,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2091,7 +2094,7 @@
    "status": "todo"
   },
   {
-   "seq": 91,
+   "seq": 92,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2115,7 +2118,7 @@
    "status": "todo"
   },
   {
-   "seq": 92,
+   "seq": 93,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2139,7 +2142,7 @@
    "status": "todo"
   },
   {
-   "seq": 93,
+   "seq": 94,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2163,7 +2166,7 @@
    "status": "todo"
   },
   {
-   "seq": 94,
+   "seq": 95,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2187,7 +2190,7 @@
    "status": "todo"
   },
   {
-   "seq": 95,
+   "seq": 96,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2211,7 +2214,7 @@
    "status": "todo"
   },
   {
-   "seq": 96,
+   "seq": 97,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2235,7 +2238,7 @@
    "status": "todo"
   },
   {
-   "seq": 97,
+   "seq": 98,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2259,7 +2262,7 @@
    "status": "todo"
   },
   {
-   "seq": 98,
+   "seq": 99,
    "phase": 2,
    "kind": "image",
    "what": "32 Tháp nước",
@@ -2283,7 +2286,7 @@
    "status": "todo"
   },
   {
-   "seq": 99,
+   "seq": 100,
    "phase": 2,
    "kind": "image",
    "what": "33 Móng ngựa",
@@ -2307,7 +2310,7 @@
    "status": "todo"
   },
   {
-   "seq": 100,
+   "seq": 101,
    "phase": 2,
    "kind": "image",
    "what": "33 Móng ngựa",
@@ -2331,7 +2334,7 @@
    "status": "todo"
   },
   {
-   "seq": 101,
+   "seq": 102,
    "phase": 2,
    "kind": "image",
    "what": "33 Móng ngựa",
@@ -2355,7 +2358,7 @@
    "status": "todo"
   },
   {
-   "seq": 102,
+   "seq": 103,
    "phase": 2,
    "kind": "image",
    "what": "33 Móng ngựa",
@@ -2379,7 +2382,7 @@
    "status": "todo"
   },
   {
-   "seq": 103,
+   "seq": 104,
    "phase": 2,
    "kind": "image",
    "what": "33 Móng ngựa",
@@ -2403,7 +2406,7 @@
    "status": "todo"
   },
   {
-   "seq": 104,
+   "seq": 105,
    "phase": 2,
    "kind": "image",
    "what": "33 Móng ngựa",
@@ -2424,7 +2427,7 @@
    "status": "todo"
   },
   {
-   "seq": 105,
+   "seq": 106,
    "phase": 2,
    "kind": "image",
    "what": "33 Móng ngựa",
@@ -2445,7 +2448,7 @@
    "status": "todo"
   },
   {
-   "seq": 106,
+   "seq": 107,
    "phase": 3,
    "kind": "image",
    "what": "07 Bồn rửa bát",
@@ -2469,7 +2472,7 @@
    "status": "todo"
   },
   {
-   "seq": 107,
+   "seq": 108,
    "phase": 3,
    "kind": "image",
    "what": "07 Bồn rửa bát",
@@ -2493,7 +2496,7 @@
    "status": "todo"
   },
   {
-   "seq": 108,
+   "seq": 109,
    "phase": 3,
    "kind": "image",
    "what": "08 Tủ bếp bên dưới",
@@ -2517,7 +2520,7 @@
    "status": "todo"
   },
   {
-   "seq": 109,
+   "seq": 110,
    "phase": 3,
    "kind": "image",
    "what": "08 Tủ bếp bên dưới",
@@ -2541,7 +2544,7 @@
    "status": "todo"
   },
   {
-   "seq": 110,
+   "seq": 111,
    "phase": 3,
    "kind": "image",
    "what": "08 Tủ bếp bên dưới",
@@ -2565,7 +2568,7 @@
    "status": "todo"
   },
   {
-   "seq": 111,
+   "seq": 112,
    "phase": 3,
    "kind": "image",
    "what": "08 Tủ bếp bên dưới",
@@ -2589,7 +2592,7 @@
    "status": "todo"
   },
   {
-   "seq": 112,
+   "seq": 113,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2613,7 +2616,7 @@
    "status": "todo"
   },
   {
-   "seq": 113,
+   "seq": 114,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2637,7 +2640,7 @@
    "status": "todo"
   },
   {
-   "seq": 114,
+   "seq": 115,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2661,7 +2664,7 @@
    "status": "todo"
   },
   {
-   "seq": 115,
+   "seq": 116,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2685,7 +2688,7 @@
    "status": "todo"
   },
   {
-   "seq": 116,
+   "seq": 117,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2709,7 +2712,7 @@
    "status": "todo"
   },
   {
-   "seq": 117,
+   "seq": 118,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2733,7 +2736,7 @@
    "status": "todo"
   },
   {
-   "seq": 118,
+   "seq": 119,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2757,7 +2760,7 @@
    "status": "todo"
   },
   {
-   "seq": 119,
+   "seq": 120,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2781,7 +2784,7 @@
    "status": "todo"
   },
   {
-   "seq": 120,
+   "seq": 121,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2805,7 +2808,7 @@
    "status": "todo"
   },
   {
-   "seq": 121,
+   "seq": 122,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2829,7 +2832,7 @@
    "status": "todo"
   },
   {
-   "seq": 122,
+   "seq": 123,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2853,7 +2856,7 @@
    "status": "todo"
   },
   {
-   "seq": 123,
+   "seq": 124,
    "phase": 3,
    "kind": "image",
    "what": "09 Tủ lạnh",
@@ -2877,7 +2880,7 @@
    "status": "todo"
   },
   {
-   "seq": 124,
+   "seq": 125,
    "phase": 3,
    "kind": "image",
    "what": "11 Máy hút mùi",
@@ -2901,7 +2904,7 @@
    "status": "todo"
   },
   {
-   "seq": 125,
+   "seq": 126,
    "phase": 3,
    "kind": "image",
    "what": "11 Máy hút mùi",
@@ -2925,7 +2928,7 @@
    "status": "todo"
   },
   {
-   "seq": 126,
+   "seq": 127,
    "phase": 3,
    "kind": "image",
    "what": "11 Máy hút mùi",
@@ -2949,7 +2952,7 @@
    "status": "todo"
   },
   {
-   "seq": 127,
+   "seq": 128,
    "phase": 3,
    "kind": "image",
    "what": "11 Máy hút mùi",
@@ -2963,37 +2966,13 @@
     "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
    ],
    "original_size": [
-    499,
-    542
-   ],
-   "preferred_size": "1024x1024",
-   "any_size_ok": true,
-   "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_dirt_04_ref.webp: an original DIRT / TRASH layer (\"vent_wet\") that the game draws on top of the range hood (the player cleans it away), and IMAGE 2 = o11_may_hut_mui_master.png (the new design of the range hood, for colours and context only). Draw a NEW version of this layer: the same kind of dirt or trash, covering EXACTLY the same region with the same outline, size and position on the canvas (it must still line up with the object), transparent everywhere else. Make it look different from IMAGE 1 (new blotch shapes, new textures, new rubbish items or insects of the same kind) and MUCH dirtier: thicker, more layered, darker, wetter-looking and more disgusting-but-game-friendly — thick dripping grease, dust clumps, soot, cobwebs, dead insects. If it is foam, make rich white foam with bubbles; if it is water, murky dirty water; if it is an insect or rubbish item, a redesigned insect / item of the same size and pose. VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 499×542 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 499×542); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
-   "status": "todo"
-  },
-  {
-   "seq": 128,
-   "phase": 3,
-   "kind": "image",
-   "what": "11 Máy hút mùi",
-   "role": "Lớp bẩn / rác / côn trùng",
-   "output": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_05.png",
-   "inputs": [
-    "docs/reskin_refs/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_05_ref.webp",
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "depends_on": [
-    "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_master.png"
-   ],
-   "original_size": [
     472,
     512
    ],
    "preferred_size": "1024x1024",
    "any_size_ok": true,
    "background": "transparent",
-   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_dirt_05_ref.webp: an original DIRT / TRASH layer (\"vent_soap\") that the game draws on top of the range hood (the player cleans it away), and IMAGE 2 = o11_may_hut_mui_master.png (the new design of the range hood, for colours and context only). Draw a NEW version of this layer: the same kind of dirt or trash, covering EXACTLY the same region with the same outline, size and position on the canvas (it must still line up with the object), transparent everywhere else. Make it look different from IMAGE 1 (new blotch shapes, new textures, new rubbish items or insects of the same kind) and MUCH dirtier: thicker, more layered, darker, wetter-looking and more disgusting-but-game-friendly — thick dripping grease, dust clumps, soot, cobwebs, dead insects. If it is foam, make rich white foam with bubbles; if it is water, murky dirty water; if it is an insect or rubbish item, a redesigned insect / item of the same size and pose. VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 472×512 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 472×512); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
+   "prompt": "I attach IMAGE 1 = o11_may_hut_mui_dirt_04_ref.webp: an original DIRT / TRASH layer (\"vent_soap\") that the game draws on top of the range hood (the player cleans it away), and IMAGE 2 = o11_may_hut_mui_master.png (the new design of the range hood, for colours and context only). Draw a NEW version of this layer: the same kind of dirt or trash, covering EXACTLY the same region with the same outline, size and position on the canvas (it must still line up with the object), transparent everywhere else. Make it look different from IMAGE 1 (new blotch shapes, new textures, new rubbish items or insects of the same kind) and MUCH dirtier: thicker, more layered, darker, wetter-looking and more disgusting-but-game-friendly — thick dripping grease, dust clumps, soot, cobwebs, dead insects. If it is foam, make rich white foam with bubbles; if it is water, murky dirty water; if it is an insect or rubbish item, a redesigned insect / item of the same size and pose. VIEW LOCK (most important — the picture is dropped into the game exactly where the original was, so any change of angle makes it look wrong and breaks the feel): keep EXACTLY the viewing angle of IMAGE 1 — same camera height and tilt (front view, three-quarter view or top-down, as in IMAGE 1), same rotation and facing direction of the object, same perspective and vanishing direction, same foreshortening and depth, the SAME visible sides (never show a side that is hidden in IMAGE 1, never hide one that is visible), the same open / closed state of doors and lids, the same ground-contact line, the same light direction (soft key light from the upper left) and the shadow on the same side. Overlaid on IMAGE 1 at 50% opacity, the outer outline, the main edges, openings and every part the player touches must line up within about 3% of the canvas. Do not straighten, rotate, tilt, mirror, zoom, re-centre or re-frame it, and do not switch to a flatter or more dramatic angle. The new design changes the surface style and small shape details only — never the angle, the pose or the placement. SIZE: generate at 1024×1024 (square) — the supported size closest to the original 472×512 px (aspect 0.92); if your tool cannot use that size, use the LARGEST size it offers with the same orientation, never smaller than 1024 px on the long side. A slightly different pixel size is fine (Claude rescales it to 472×512); what matters is the aspect ratio and the SAME composition as IMAGE 1 (same relative position, size and margins of the drawing on the canvas). The anchor point of the sprite is at 50% from the left and 50% from the top of the canvas: the part of the drawing that sits on that point in the original must sit on the same point in yours. BACKGROUND: transparent (PNG with alpha) everywhere outside the drawing. If transparency is not possible, use a perfectly FLAT solid magenta (#FF00FF) background instead — one even colour, no gradient, texture, vignette or shadow — and do not use that magenta anywhere inside the drawing (Claude removes it). No floor, no wall, no ground shadow, no frame, nothing cut off at the edges. Art style: semi-realistic casual mobile cleaning / home-makeover game art (like the attached original), soft global illumination, light from the upper left, gentle ambient occlusion, crisp clean edges with no black outline, rich natural colours, high detail, painterly 3D-render finish. No text, no logo, no watermark, no people, no UI.",
    "status": "todo"
   },
   {

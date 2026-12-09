@@ -3,7 +3,7 @@
 import { Application, Assets, Container, Graphics, Text, type Texture } from 'pixi.js';
 import { openCheat } from './cheat';
 import { emit, levelChanged, registerLevels } from './gamekit';
-import { preloadAudio, unlockAudio } from './engine/audio';
+import { isSoundOn, preloadAudio, setSoundOn, unlockAudio } from './engine/audio';
 import { Runtime } from './engine/runtime';
 import { CpoLevel } from './engine/cpo';
 import { Scene } from './engine/scene';
@@ -91,7 +91,26 @@ function cheatButton(onClick: () => void): void {
   document.body.appendChild(b);
 }
 
+/** Top-right, beside ⌂: turns every sound of the game on / off (saved). */
+function soundButton(): void {
+  const b = document.createElement('button');
+  b.className = 'sound-btn';
+  const show = () => {
+    const on = isSoundOn();
+    b.textContent = on ? '🔊' : '🔇';
+    b.setAttribute('aria-label', on ? 'Tắt âm thanh' : 'Bật âm thanh');
+    b.classList.toggle('off', !on);
+  };
+  b.addEventListener('click', () => {
+    setSoundOn(!isSoundOn());
+    show();
+  });
+  show();
+  document.body.appendChild(b);
+}
+
 async function boot(): Promise<void> {
+  soundButton();
   // iOS: no pinch / double-tap zoom, no long-press callout inside the game
   document.addEventListener('gesturestart', (e) => e.preventDefault());
   document.addEventListener('contextmenu', (e) => e.preventDefault());

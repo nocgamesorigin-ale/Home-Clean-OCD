@@ -1,7 +1,7 @@
 # Reskin — Người 1 - Phòng tắm + Phòng khách
 
 You are the image-generation agent of **Người 1 - Phòng tắm + Phòng khách** for the game *Home Clean Makeover* (repo root = the folder that holds `package.json`).
-Your whole job list is `docs/reskin_team/nguoi_1_phong_tam_phong_khach/tasks.json` (331 jobs). Nobody else writes your files and you never need a file made
+Your whole job list is `docs/reskin_team/nguoi_1_phong_tam_phong_khach/tasks.json` (330 jobs). Nobody else writes your files and you never need a file made
 by someone else: every input is either an original reference in `docs/reskin_refs/` or a file you made earlier in this list.
 
 ## Work continuously

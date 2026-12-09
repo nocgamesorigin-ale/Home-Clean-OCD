@@ -1,0 +1,3445 @@
+{
+ "imported": [
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_bg_01.png",
+   "to": "public/data/reskin/sprites/background__6846e49e.webp",
+   "keyed": false,
+   "size": [
+    683,
+    1024
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_body_01.png",
+   "to": "public/data/reskin/sprites/xa_phong_bon_tam__28e80bd0.webp",
+   "keyed": false,
+   "size": [
+    807,
+    1015
+   ],
+   "from": [
+    1119,
+    1406
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_body_02.png",
+   "to": "public/data/reskin/sprites/bon_tam_ban__96770422.webp",
+   "keyed": false,
+   "size": [
+    808,
+    1007
+   ],
+   "from": [
+    1123,
+    1401
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_body_03.png",
+   "to": "public/data/reskin/sprites/bon_tam_sach__8df8a9e0.webp",
+   "keyed": false,
+   "size": [
+    902,
+    791
+   ],
+   "from": [
+    1340,
+    1174
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_dirt_01.png",
+   "to": "public/data/reskin/sprites/dust__376143c3.webp",
+   "keyed": false,
+   "size": [
+    512,
+    291
+   ],
+   "from": [
+    1663,
+    945
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_01.png",
+   "to": "public/data/reskin/sprites/xi_mang__99acf131.webp",
+   "keyed": true,
+   "size": [
+    442,
+    391
+   ],
+   "from": [
+    1334,
+    1179
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_02.png",
+   "to": "public/data/reskin/sprites/bottom_dirty__4cf66710.webp",
+   "keyed": false,
+   "size": [
+    807,
+    211
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_03.png",
+   "to": "public/data/reskin/sprites/lo_thung__05d3f85c.webp",
+   "keyed": true,
+   "size": [
+    431,
+    378
+   ],
+   "from": [
+    1339,
+    1175
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_04.png",
+   "to": "public/data/reskin/sprites/cay_kho_01__e8c8768f.webp",
+   "keyed": true,
+   "size": [
+    438,
+    215
+   ],
+   "from": [
+    1790,
+    879
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_05.png",
+   "to": "public/data/reskin/sprites/cay_kho_02__bea154b9.webp",
+   "keyed": true,
+   "size": [
+    323,
+    237
+   ],
+   "from": [
+    1464,
+    1074
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_06.png",
+   "to": "public/data/reskin/sprites/voi_nuoc_sach_c__542482e9.webp",
+   "keyed": false,
+   "size": [
+    195,
+    252
+   ],
+   "from": [
+    1103,
+    1426
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_07.png",
+   "to": "public/data/reskin/sprites/nam_03__da1cdc5e.webp",
+   "keyed": true,
+   "size": [
+    158,
+    288
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_08.png",
+   "to": "public/data/reskin/sprites/mang_ha_01__891fac41.webp",
+   "keyed": true,
+   "size": [
+    128,
+    354
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_09.png",
+   "to": "public/data/reskin/sprites/Layer_870__67f83298.webp",
+   "keyed": true,
+   "size": [
+    212,
+    212
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_10.png",
+   "to": "public/data/reskin/sprites/Layer_874__47968116.webp",
+   "keyed": true,
+   "size": [
+    224,
+    192
+   ],
+   "from": [
+    1355,
+    1161
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_11.png",
+   "to": "public/data/reskin/sprites/voi_nuoc_sach_a__0745028e.webp",
+   "keyed": true,
+   "size": [
+    199,
+    206
+   ],
+   "from": [
+    1233,
+    1276
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_12.png",
+   "to": "public/data/reskin/sprites/voi_nuoc_sach_b__05fa50a9.webp",
+   "keyed": true,
+   "size": [
+    215,
+    182
+   ],
+   "from": [
+    1363,
+    1154
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_13.png",
+   "to": "public/data/reskin/sprites/nam_01__0e9905c5.webp",
+   "keyed": true,
+   "size": [
+    169,
+    216
+   ],
+   "from": [
+    1109,
+    1418
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_14.png",
+   "to": "public/data/reskin/sprites/mang_ha_04__a4c4d8d8.webp",
+   "keyed": true,
+   "size": [
+    147,
+    221
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_15.png",
+   "to": "public/data/reskin/sprites/song_nuoc_1__f3eb3b23.webp",
+   "keyed": true,
+   "size": [
+    280,
+    113
+   ],
+   "from": [
+    1974,
+    797
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_16.png",
+   "to": "public/data/reskin/sprites/mang_ha_03__88de10c9.webp",
+   "keyed": true,
+   "size": [
+    204,
+    135
+   ],
+   "from": [
+    1541,
+    1020
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_17.png",
+   "to": "public/data/reskin/sprites/nam_02__545c7efb.webp",
+   "keyed": true,
+   "size": [
+    126,
+    198
+   ],
+   "from": [
+    1001,
+    1572
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_part_18.png",
+   "to": "public/data/reskin/sprites/mang_ha_02__ea700f73.webp",
+   "keyed": true,
+   "size": [
+    172,
+    145
+   ],
+   "from": [
+    1366,
+    1151
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/spine_dirty_water_48f0184c.png",
+   "to": "public/data/reskin/spine/Dirty_Water_skel__48f0184c__Dirty_Water.webp",
+   "keyed": false,
+   "size": [
+    968,
+    628
+   ],
+   "from": [
+    968,
+    628
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/spine_full_clean_water.png",
+   "to": "public/data/reskin/spine/Full_Clean_Water_skel__Full_Clean_Water.webp",
+   "keyed": false,
+   "size": [
+    588,
+    628
+   ],
+   "from": [
+    588,
+    628
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_bg_01.png",
+   "to": "public/data/reskin/sprites/background__795546f9.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_01.png",
+   "to": "public/data/reskin/sprites/Layer_67__7ab9c7a1.webp",
+   "keyed": false,
+   "size": [
+    968,
+    766
+   ],
+   "from": [
+    1410,
+    1115
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_02.png",
+   "to": "public/data/reskin/sprites/Layer_73__9d8f3b7e.webp",
+   "keyed": false,
+   "size": [
+    944,
+    766
+   ],
+   "from": [
+    1393,
+    1129
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_03.png",
+   "to": "public/data/reskin/sprites/Layer_69__d3e005e7.webp",
+   "keyed": false,
+   "size": [
+    999,
+    705
+   ],
+   "from": [
+    1493,
+    1053
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_04.png",
+   "to": "public/data/reskin/sprites/Layer_77__merged___76c5ac98.webp",
+   "keyed": false,
+   "size": [
+    968,
+    682
+   ],
+   "from": [
+    1494,
+    1053
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_05.png",
+   "to": "public/data/reskin/sprites/Layer_17__9cbcd6b0.webp",
+   "keyed": false,
+   "size": [
+    590,
+    1053
+   ],
+   "from": [
+    590,
+    1053
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_06.png",
+   "to": "public/data/reskin/sprites/clean__0a159187.webp",
+   "keyed": false,
+   "size": [
+    494,
+    1000
+   ],
+   "from": [
+    881,
+    1786
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_07.png",
+   "to": "public/data/reskin/sprites/Layer_80__96d07c82.webp",
+   "keyed": false,
+   "size": [
+    494,
+    1000
+   ],
+   "from": [
+    881,
+    1786
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_08.png",
+   "to": "public/data/reskin/sprites/Layer_79__045b9f7d.webp",
+   "keyed": false,
+   "size": [
+    494,
+    1000
+   ],
+   "from": [
+    881,
+    1786
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_09.png",
+   "to": "public/data/reskin/sprites/Layer_77__69fb50ef.webp",
+   "keyed": false,
+   "size": [
+    494,
+    1000
+   ],
+   "from": [
+    881,
+    1786
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_10.png",
+   "to": "public/data/reskin/sprites/Layer_70__131fcb34.webp",
+   "keyed": false,
+   "size": [
+    968,
+    381
+   ],
+   "from": [
+    1999,
+    787
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_body_11.png",
+   "to": "public/data/reskin/sprites/filter_machine__e66ea3b2.webp",
+   "keyed": false,
+   "size": [
+    597,
+    443
+   ],
+   "from": [
+    1457,
+    1080
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_dirt_01.png",
+   "to": "public/data/reskin/sprites/Dirty_toilet__ed6dfea1.webp",
+   "keyed": true,
+   "size": [
+    494,
+    1000
+   ],
+   "from": [
+    881,
+    1784
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_01.png",
+   "to": "public/data/reskin/sprites/Layer_59__5597d859.webp",
+   "keyed": true,
+   "size": [
+    505,
+    491
+   ],
+   "from": [
+    1272,
+    1237
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_02.png",
+   "to": "public/data/reskin/sprites/Layer_58__e3dd11a0.webp",
+   "keyed": true,
+   "size": [
+    449,
+    460
+   ],
+   "from": [
+    1239,
+    1269
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_03.png",
+   "to": "public/data/reskin/sprites/Layer_57__cad5e5aa.webp",
+   "keyed": true,
+   "size": [
+    465,
+    431
+   ],
+   "from": [
+    1303,
+    1207
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_04.png",
+   "to": "public/data/reskin/sprites/Layer_60__d69e8d22.webp",
+   "keyed": true,
+   "size": [
+    442,
+    443
+   ],
+   "from": [
+    1217,
+    1293
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_05.png",
+   "to": "public/data/reskin/sprites/Layer_49__c5cd2b14.webp",
+   "keyed": true,
+   "size": [
+    449,
+    427
+   ],
+   "from": [
+    1286,
+    1223
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_06.png",
+   "to": "public/data/reskin/sprites/Layer_63__d7549db2.webp",
+   "keyed": true,
+   "size": [
+    426,
+    432
+   ],
+   "from": [
+    1241,
+    1268
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_07.png",
+   "to": "public/data/reskin/sprites/Layer_62__b86de4d1.webp",
+   "keyed": true,
+   "size": [
+    426,
+    432
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_08.png",
+   "to": "public/data/reskin/sprites/Layer_29__d596565a.webp",
+   "keyed": true,
+   "size": [
+    393,
+    446
+   ],
+   "from": [
+    1177,
+    1336
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_09.png",
+   "to": "public/data/reskin/sprites/Layer_50__ec7e2dc0.webp",
+   "keyed": true,
+   "size": [
+    435,
+    393
+   ],
+   "from": [
+    1319,
+    1192
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_10.png",
+   "to": "public/data/reskin/sprites/Layer_55__e060c8b1.webp",
+   "keyed": true,
+   "size": [
+    433,
+    393
+   ],
+   "from": [
+    1316,
+    1195
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_11.png",
+   "to": "public/data/reskin/sprites/Layer_63__merged___8ec8df1c.webp",
+   "keyed": false,
+   "size": [
+    577,
+    255
+   ],
+   "from": [
+    577,
+    255
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_12.png",
+   "to": "public/data/reskin/sprites/Layer_48__d129f228.webp",
+   "keyed": false,
+   "size": [
+    279,
+    242
+   ],
+   "from": [
+    1347,
+    1168
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_13.png",
+   "to": "public/data/reskin/sprites/Layer_44__dac6f555.webp",
+   "keyed": true,
+   "size": [
+    272,
+    246
+   ],
+   "from": [
+    1319,
+    1193
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_14.png",
+   "to": "public/data/reskin/sprites/Layer_25__b7bb59ba.webp",
+   "keyed": true,
+   "size": [
+    218,
+    302
+   ],
+   "from": [
+    1065,
+    1476
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_15.png",
+   "to": "public/data/reskin/sprites/Layer_47__21f1989f.webp",
+   "keyed": false,
+   "size": [
+    270,
+    239
+   ],
+   "from": [
+    1333,
+    1180
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_16.png",
+   "to": "public/data/reskin/sprites/Layer_40__00e8cf04.webp",
+   "keyed": false,
+   "size": [
+    284,
+    207
+   ],
+   "from": [
+    1469,
+    1071
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_17.png",
+   "to": "public/data/reskin/sprites/Layer_38__1b6e7359.webp",
+   "keyed": true,
+   "size": [
+    264,
+    199
+   ],
+   "from": [
+    1444,
+    1089
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_18.png",
+   "to": "public/data/reskin/sprites/Layer_37__2b842ab8.webp",
+   "keyed": true,
+   "size": [
+    252,
+    201
+   ],
+   "from": [
+    1404,
+    1120
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_19.png",
+   "to": "public/data/reskin/sprites/Layer_21__7b581390.webp",
+   "keyed": true,
+   "size": [
+    227,
+    191
+   ],
+   "from": [
+    1367,
+    1150
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_20.png",
+   "to": "public/data/reskin/sprites/Layer_28__df295d48.webp",
+   "keyed": true,
+   "size": [
+    229,
+    187
+   ],
+   "from": [
+    1388,
+    1133
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_21.png",
+   "to": "public/data/reskin/sprites/Layer_27__e5587278.webp",
+   "keyed": true,
+   "size": [
+    175,
+    213
+   ],
+   "from": [
+    1137,
+    1383
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_22.png",
+   "to": "public/data/reskin/sprites/dua__dc890b4f.webp",
+   "keyed": true,
+   "size": [
+    52,
+    600
+   ],
+   "from": [
+    1168,
+    1347
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_23.png",
+   "to": "public/data/reskin/sprites/Layer_32__6be312c9.webp",
+   "keyed": true,
+   "size": [
+    215,
+    143
+   ],
+   "from": [
+    1538,
+    1023
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_part_24.png",
+   "to": "public/data/reskin/sprites/Layer_30__710aa50f.webp",
+   "keyed": false,
+   "size": [
+    127,
+    199
+   ],
+   "from": [
+    1002,
+    1570
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/spine_botfly.png",
+   "to": "public/data/reskin/spine/Botfly_skel__Botfly.webp",
+   "keyed": false,
+   "size": [
+    42,
+    64
+   ],
+   "from": [
+    42,
+    64
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/spine_dirty_algae_water.png",
+   "to": "public/data/reskin/spine/Dirty_Algae_Water_skel__Dirty_Algae_Water.webp",
+   "keyed": false,
+   "size": [
+    708,
+    200
+   ],
+   "from": [
+    708,
+    200
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/spine_snail.png",
+   "to": "public/data/reskin/spine/Snail_skel__Snail.webp",
+   "keyed": false,
+   "size": [
+    1276,
+    192
+   ],
+   "from": [
+    1276,
+    192
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_bg_01.png",
+   "to": "public/data/reskin/ocd/90d172bb5795f0e4.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_body_01.png",
+   "to": "public/data/reskin/ocd/92ffbd376e9bad84.webp",
+   "keyed": false,
+   "size": [
+    635,
+    1303
+   ],
+   "from": [
+    876,
+    1796
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_body_02.png",
+   "to": "public/data/reskin/ocd/8bd974041a324694.webp",
+   "keyed": false,
+   "size": [
+    635,
+    1303
+   ],
+   "from": [
+    875,
+    1797
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_body_03.png",
+   "to": "public/data/reskin/ocd/e0c0f7e663fa6994.webp",
+   "keyed": true,
+   "size": [
+    606,
+    1306
+   ],
+   "from": [
+    854,
+    1842
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_body_04.png",
+   "to": "public/data/reskin/ocd/cbd87b38f1b951e4.webp",
+   "keyed": false,
+   "size": [
+    602,
+    1301
+   ],
+   "from": [
+    853,
+    1844
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_dirt_01.png",
+   "to": "public/data/reskin/ocd/01512640ec997aa4.webp",
+   "keyed": false,
+   "size": [
+    248,
+    199
+   ],
+   "from": [
+    1400,
+    1123
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_dirt_02.png",
+   "to": "public/data/reskin/ocd/3100258ba34f0c44.webp",
+   "keyed": true,
+   "size": [
+    281,
+    163
+   ],
+   "from": [
+    1647,
+    955
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_dirt_03.png",
+   "to": "public/data/reskin/ocd/04d5a9a228e6a344.webp",
+   "keyed": false,
+   "size": [
+    192,
+    212
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_dirt_04.png",
+   "to": "public/data/reskin/ocd/9286ef5516d025d4.webp",
+   "keyed": false,
+   "size": [
+    398,
+    82
+   ],
+   "from": [
+    2160,
+    728
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_dirt_05.png",
+   "to": "public/data/reskin/ocd/6bac0b989528c354.webp",
+   "keyed": false,
+   "size": [
+    188,
+    173
+   ],
+   "from": [
+    1308,
+    1203
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_dirt_06.png",
+   "to": "public/data/reskin/ocd/52fa316cfeeb90c4.webp",
+   "keyed": false,
+   "size": [
+    215,
+    133
+   ],
+   "from": [
+    1594,
+    986
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_master.png",
+   "to": "public/data/reskin/ocd/81951169c8224724.webp",
+   "keyed": false,
+   "size": [
+    602,
+    1305
+   ],
+   "from": [
+    852,
+    1847
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_part_01.png",
+   "to": "public/data/reskin/ocd/80ceafa4d6385c44.webp",
+   "keyed": false,
+   "size": [
+    745,
+    1333
+   ],
+   "from": [
+    938,
+    1677
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_bg_01.png",
+   "to": "public/data/reskin/sprites/bg_01__ded4571d.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_bg_02.png",
+   "to": "public/data/reskin/sprites/bg_02__388427de.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_bg_03.png",
+   "to": "public/data/reskin/sprites/bg_03__ae49ccc0.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_bg_04.png",
+   "to": "public/data/reskin/sprites/bg_04__41e9aa4b.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_01.png",
+   "to": "public/data/reskin/sprites/mat_na_02__d7cbe239.webp",
+   "keyed": false,
+   "size": [
+    630,
+    641
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_02.png",
+   "to": "public/data/reskin/sprites/engine_03__e8fe5e2a.webp",
+   "keyed": false,
+   "size": [
+    620,
+    629
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_03.png",
+   "to": "public/data/reskin/sprites/mat_na_03__4878a292.webp",
+   "keyed": false,
+   "size": [
+    620,
+    601
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_04.png",
+   "to": "public/data/reskin/sprites/mat_na_01__ac44d0d6.webp",
+   "keyed": false,
+   "size": [
+    605,
+    596
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_05.png",
+   "to": "public/data/reskin/sprites/mat_na_06__f76d6340.webp",
+   "keyed": true,
+   "size": [
+    605,
+    587
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_06.png",
+   "to": "public/data/reskin/sprites/mat_na_04__5b51b70a.webp",
+   "keyed": false,
+   "size": [
+    605,
+    587
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_07.png",
+   "to": "public/data/reskin/sprites/khung__cd87fe08.webp",
+   "keyed": true,
+   "size": [
+    605,
+    587
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_08.png",
+   "to": "public/data/reskin/sprites/khung_quat__94a63761.webp",
+   "keyed": true,
+   "size": [
+    602,
+    586
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_09.png",
+   "to": "public/data/reskin/sprites/engine_02__bdef26a1.webp",
+   "keyed": false,
+   "size": [
+    590,
+    593
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_10.png",
+   "to": "public/data/reskin/sprites/engine_01__ccd4b996.webp",
+   "keyed": false,
+   "size": [
+    590,
+    593
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_11.png",
+   "to": "public/data/reskin/sprites/engine_04__b1c599d5.webp",
+   "keyed": true,
+   "size": [
+    590,
+    593
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_12.png",
+   "to": "public/data/reskin/sprites/giot_nuoc_01__0d23fe32.webp",
+   "keyed": false,
+   "size": [
+    543,
+    529
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_13.png",
+   "to": "public/data/reskin/sprites/quat_01__62bfb5ab.webp",
+   "keyed": true,
+   "size": [
+    451,
+    457
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_14.png",
+   "to": "public/data/reskin/sprites/quat_02__2f9c1583.webp",
+   "keyed": true,
+   "size": [
+    428,
+    434
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_15.png",
+   "to": "public/data/reskin/sprites/quat_04__c442fc5a.webp",
+   "keyed": false,
+   "size": [
+    401,
+    409
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_16.png",
+   "to": "public/data/reskin/sprites/quat_03__7a083ede.webp",
+   "keyed": false,
+   "size": [
+    401,
+    409
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_dirt_01.png",
+   "to": "public/data/reskin/sprites/reu_01__f7a4989f.webp",
+   "keyed": false,
+   "size": [
+    314,
+    360
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_dirt_02.png",
+   "to": "public/data/reskin/sprites/reu_02__cb84a334.webp",
+   "keyed": false,
+   "size": [
+    234,
+    245
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_dirt_03.png",
+   "to": "public/data/reskin/sprites/reu_03__b70646d6.webp",
+   "keyed": false,
+   "size": [
+    229,
+    210
+   ],
+   "from": [
+    1310,
+    1201
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_master.png",
+   "to": "public/data/reskin/sprites/mat_na_05__ec4472ba.webp",
+   "keyed": false,
+   "size": [
+    605,
+    596
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_part_01.png",
+   "to": "public/data/reskin/sprites/mini_vacuum_cleaner__004ffdd9.webp",
+   "keyed": true,
+   "size": [
+    251,
+    397
+   ],
+   "from": [
+    997,
+    1577
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_part_02.png",
+   "to": "public/data/reskin/sprites/Layer_2143__67066a8c.webp",
+   "keyed": false,
+   "size": [
+    239,
+    243
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_part_03.png",
+   "to": "public/data/reskin/sprites/keo__ec755f25.webp",
+   "keyed": true,
+   "size": [
+    218,
+    138
+   ],
+   "from": [
+    1576,
+    998
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_part_04.png",
+   "to": "public/data/reskin/sprites/lo_thung__596c1965.webp",
+   "keyed": false,
+   "size": [
+    221,
+    134
+   ],
+   "from": [
+    1610,
+    977
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_part_05.png",
+   "to": "public/data/reskin/sprites/mieng_va__6d4ab607.webp",
+   "keyed": false,
+   "size": [
+    221,
+    134
+   ],
+   "from": [
+    1610,
+    977
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/spine_fan_completed.png",
+   "to": "public/data/reskin/spine/Fan_completed_skel__Fan_completed.webp",
+   "keyed": false,
+   "size": [
+    253,
+    256
+   ],
+   "from": [
+    253,
+    256
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/spine_spider_web.png",
+   "to": "public/data/reskin/spine/Spider_web_skel__Spider_web.webp",
+   "keyed": false,
+   "size": [
+    512,
+    361
+   ],
+   "from": [
+    512,
+    361
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_bg_01.png",
+   "to": "public/data/reskin/sprites/bg-step-11-13__36c98348.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_bg_02.png",
+   "to": "public/data/reskin/sprites/fix-bg-3-8__417ab660.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_bg_03.png",
+   "to": "public/data/reskin/sprites/bg-step-3-8__ce19ce40.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_dirt_01.png",
+   "to": "public/data/reskin/sprites/water_1_child_1__33294eee.webp",
+   "keyed": true,
+   "size": [
+    799,
+    187
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_dirt_02.png",
+   "to": "public/data/reskin/sprites/trash_1_1_child_1__114ad86a.webp",
+   "keyed": true,
+   "size": [
+    346,
+    250
+   ],
+   "from": [
+    1475,
+    1066
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_dirt_03.png",
+   "to": "public/data/reskin/sprites/trash_1_3_child_1__b150b32c.webp",
+   "keyed": true,
+   "size": [
+    120,
+    256
+   ],
+   "from": [
+    859,
+    1832
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_dirt_04.png",
+   "to": "public/data/reskin/sprites/trash_1_9_child_1__0a375eb0.webp",
+   "keyed": false,
+   "size": [
+    256,
+    120
+   ],
+   "from": [
+    1832,
+    859
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_dirt_05.png",
+   "to": "public/data/reskin/sprites/icon-trash-1_9_child_1__dfc491e8.webp",
+   "keyed": false,
+   "size": [
+    248,
+    107
+   ],
+   "from": [
+    1909,
+    824
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_dirt_06.png",
+   "to": "public/data/reskin/sprites/trash_1_10_child_1__9ce59027.webp",
+   "keyed": true,
+   "size": [
+    195,
+    129
+   ],
+   "from": [
+    1542,
+    1020
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_01.png",
+   "to": "public/data/reskin/sprites/1_1_child_1_child_1_child_1__0be6d65b.webp",
+   "keyed": true,
+   "size": [
+    1079,
+    933
+   ],
+   "from": [
+    1349,
+    1166
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_02.png",
+   "to": "public/data/reskin/sprites/8_child_1__93afb0d6.webp",
+   "keyed": true,
+   "size": [
+    982,
+    1011
+   ],
+   "from": [
+    1236,
+    1273
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_03.png",
+   "to": "public/data/reskin/sprites/6_child_1__ea900c4f.webp",
+   "keyed": true,
+   "size": [
+    984,
+    998
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_04.png",
+   "to": "public/data/reskin/sprites/3_child_1__7b6edd5e.webp",
+   "keyed": true,
+   "size": [
+    978,
+    1001
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_05.png",
+   "to": "public/data/reskin/sprites/4_child_1__cfd078c6.webp",
+   "keyed": true,
+   "size": [
+    978,
+    1001
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_06.png",
+   "to": "public/data/reskin/sprites/5_child_1__729eee91.webp",
+   "keyed": true,
+   "size": [
+    978,
+    989
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_07.png",
+   "to": "public/data/reskin/sprites/7_child_1__9e7ea5b3.webp",
+   "keyed": true,
+   "size": [
+    977,
+    987
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_08.png",
+   "to": "public/data/reskin/sprites/1_1_child_1_child_1_child_2__29772f23.webp",
+   "keyed": true,
+   "size": [
+    659,
+    803
+   ],
+   "from": [
+    1136,
+    1385
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_09.png",
+   "to": "public/data/reskin/sprites/12_child_1__2b7d1dd7.webp",
+   "keyed": true,
+   "size": [
+    653,
+    794
+   ],
+   "from": [
+    1137,
+    1383
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_10.png",
+   "to": "public/data/reskin/sprites/11_child_1__9dfaf6d0.webp",
+   "keyed": true,
+   "size": [
+    652,
+    795
+   ],
+   "from": [
+    1135,
+    1386
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_11.png",
+   "to": "public/data/reskin/sprites/13_child_1__8fbf6931.webp",
+   "keyed": true,
+   "size": [
+    652,
+    791
+   ],
+   "from": [
+    1139,
+    1381
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_12.png",
+   "to": "public/data/reskin/sprites/10_1_0__762c12d7.webp",
+   "keyed": false,
+   "size": [
+    643,
+    782
+   ],
+   "from": [
+    1136,
+    1384
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_13.png",
+   "to": "public/data/reskin/sprites/xitnuoc__ecff10ee.webp",
+   "keyed": true,
+   "size": [
+    354,
+    1024
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_14.png",
+   "to": "public/data/reskin/sprites/2_3_child_1__2cd73b79.webp",
+   "keyed": true,
+   "size": [
+    692,
+    520
+   ],
+   "from": [
+    1447,
+    1087
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_15.png",
+   "to": "public/data/reskin/sprites/voixit__114c3676.webp",
+   "keyed": false,
+   "size": [
+    261,
+    1024
+   ],
+   "from": [
+    725,
+    2170
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_16.png",
+   "to": "public/data/reskin/sprites/1_2_child_1__061dd33b.webp",
+   "keyed": true,
+   "size": [
+    1024,
+    238
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_17.png",
+   "to": "public/data/reskin/sprites/3_1__4f12944e.webp",
+   "keyed": true,
+   "size": [
+    829,
+    271
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_18.png",
+   "to": "public/data/reskin/sprites/icon1_2_child_1__8a81fbf5.webp",
+   "keyed": true,
+   "size": [
+    346,
+    250
+   ],
+   "from": [
+    1475,
+    1066
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_19.png",
+   "to": "public/data/reskin/sprites/f1__b7a30fe6.webp",
+   "keyed": true,
+   "size": [
+    65,
+    1024
+   ],
+   "from": [
+    725,
+    2170
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_20.png",
+   "to": "public/data/reskin/sprites/Square__555f1938.webp",
+   "keyed": false,
+   "size": [
+    256,
+    256
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_part_21.png",
+   "to": "public/data/reskin/sprites/2_2_child_1__1f8893e7.webp",
+   "keyed": false,
+   "size": [
+    157,
+    150
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_10.png",
+   "to": "public/data/reskin/sprites/Layer_4__28cda99d.webp",
+   "keyed": true,
+   "size": [
+    735,
+    911
+   ],
+   "from": [
+    1127,
+    1396
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_11.png",
+   "to": "public/data/reskin/sprites/Layer_2__2843e620.webp",
+   "keyed": true,
+   "size": [
+    731,
+    908
+   ],
+   "from": [
+    1125,
+    1398
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_12.png",
+   "to": "public/data/reskin/sprites/2-1__b1f29252.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_13.png",
+   "to": "public/data/reskin/sprites/4-1__b4d5fab4.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_14.png",
+   "to": "public/data/reskin/sprites/4-2__cde69f4c.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_15.png",
+   "to": "public/data/reskin/sprites/5-1__63f02a29.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_16.png",
+   "to": "public/data/reskin/sprites/5-2__93829a19.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_17.png",
+   "to": "public/data/reskin/sprites/6-1__445482dd.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_18.png",
+   "to": "public/data/reskin/sprites/6-2__b612e30e.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_19.png",
+   "to": "public/data/reskin/sprites/7-1__43691ed8.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_20.png",
+   "to": "public/data/reskin/sprites/7-2__a78c5d90.webp",
+   "keyed": true,
+   "size": [
+    666,
+    917
+   ],
+   "from": [
+    1068,
+    1472
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_21.png",
+   "to": "public/data/reskin/sprites/Layer_3__03286037.webp",
+   "keyed": true,
+   "size": [
+    660,
+    681
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_22.png",
+   "to": "public/data/reskin/sprites/door__72b12e5d.webp",
+   "keyed": true,
+   "size": [
+    512,
+    512
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_23.png",
+   "to": "public/data/reskin/sprites/5_1__ef3fcc04.webp",
+   "keyed": false,
+   "size": [
+    663,
+    239
+   ],
+   "from": [
+    2089,
+    753
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_24.png",
+   "to": "public/data/reskin/sprites/trousers__e2eb33be.webp",
+   "keyed": true,
+   "size": [
+    416,
+    270
+   ],
+   "from": [
+    1557,
+    1010
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_25.png",
+   "to": "public/data/reskin/sprites/circle__2dfe127b.webp",
+   "keyed": false,
+   "size": [
+    232,
+    232
+   ],
+   "from": [
+    232,
+    232
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_26.png",
+   "to": "public/data/reskin/sprites/shirt__8670dfff.webp",
+   "keyed": false,
+   "size": [
+    253,
+    147
+   ],
+   "from": [
+    1645,
+    956
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_27.png",
+   "to": "public/data/reskin/sprites/Hand__4ed42ee2.webp",
+   "keyed": false,
+   "size": [
+    170,
+    173
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_bg_01.png",
+   "to": "public/data/reskin/ocd/d33e69ce14b54064.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    916,
+    1717
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_body_01.png",
+   "to": "public/data/reskin/ocd/2bf9a934a2865164.webp",
+   "keyed": false,
+   "size": [
+    907,
+    1291
+   ],
+   "from": [
+    1051,
+    1496
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_body_02.png",
+   "to": "public/data/reskin/ocd/73d1299de2a6ca54.webp",
+   "keyed": false,
+   "size": [
+    907,
+    1291
+   ],
+   "from": [
+    1051,
+    1496
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_body_03.png",
+   "to": "public/data/reskin/ocd/8a19361594f2c534.webp",
+   "keyed": false,
+   "size": [
+    907,
+    1291
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_body_04.png",
+   "to": "public/data/reskin/ocd/c84ba9dec4dc0e34.webp",
+   "keyed": false,
+   "size": [
+    907,
+    1291
+   ],
+   "from": [
+    1051,
+    1496
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_body_05.png",
+   "to": "public/data/reskin/ocd/5af6f7685bcf4034.webp",
+   "keyed": true,
+   "size": [
+    907,
+    1291
+   ],
+   "from": [
+    1051,
+    1496
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_body_06.png",
+   "to": "public/data/reskin/ocd/32e1b6bdaddcd794.webp",
+   "keyed": false,
+   "size": [
+    907,
+    1291
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_dirt_01.png",
+   "to": "public/data/reskin/ocd/2fc424ff93429ba4.webp",
+   "keyed": true,
+   "size": [
+    1079,
+    1553
+   ],
+   "from": [
+    1046,
+    1504
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_part_01.png",
+   "to": "public/data/reskin/ocd/cc7303851b1e6b64.webp",
+   "keyed": false,
+   "size": [
+    256,
+    256
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_01.png",
+   "to": "public/data/reskin/sprites/Layer_2__2fcbe145.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_dirt_01.png",
+   "to": "public/data/reskin/sprites/reu__245b32d3.webp",
+   "keyed": true,
+   "size": [
+    584,
+    325
+   ],
+   "from": [
+    1682,
+    935
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_dirt_02.png",
+   "to": "public/data/reskin/sprites/rach__d47081a2.webp",
+   "keyed": true,
+   "size": [
+    477,
+    115
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_01.png",
+   "to": "public/data/reskin/sprites/Layer_3__432656da.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    391
+   ],
+   "from": [
+    2030,
+    775
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_02.png",
+   "to": "public/data/reskin/sprites/shadow__679e2ded.webp",
+   "keyed": false,
+   "size": [
+    774,
+    423
+   ],
+   "from": [
+    1697,
+    927
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_03.png",
+   "to": "public/data/reskin/sprites/ghe_04__d6472a4f.webp",
+   "keyed": true,
+   "size": [
+    709,
+    447
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_04.png",
+   "to": "public/data/reskin/sprites/ghe_03__4711fb81.webp",
+   "keyed": true,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_05.png",
+   "to": "public/data/reskin/sprites/ghe_08__dc41cb60.webp",
+   "keyed": true,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_06.png",
+   "to": "public/data/reskin/sprites/ghe_09__0b985eba.webp",
+   "keyed": true,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1572,
+    1001
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_07.png",
+   "to": "public/data/reskin/sprites/ghe_12__27b9383b.webp",
+   "keyed": false,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1572,
+    1001
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_08.png",
+   "to": "public/data/reskin/sprites/ghe_05__c21c81d4.webp",
+   "keyed": true,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_09.png",
+   "to": "public/data/reskin/sprites/ghe_10__72b57478.webp",
+   "keyed": true,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1572,
+    1001
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_10.png",
+   "to": "public/data/reskin/sprites/ghe_15__2be84f73.webp",
+   "keyed": true,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_11.png",
+   "to": "public/data/reskin/sprites/ghe_11__f3d8593c.webp",
+   "keyed": true,
+   "size": [
+    701,
+    447
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_12.png",
+   "to": "public/data/reskin/sprites/ghe_14__bee5312b.webp",
+   "keyed": true,
+   "size": [
+    727,
+    387
+   ],
+   "from": [
+    1719,
+    915
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_13.png",
+   "to": "public/data/reskin/sprites/ghe_13__dad8b09b.webp",
+   "keyed": true,
+   "size": [
+    690,
+    395
+   ],
+   "from": [
+    1657,
+    949
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_14.png",
+   "to": "public/data/reskin/sprites/ghe_01__96d2d047.webp",
+   "keyed": true,
+   "size": [
+    706,
+    379
+   ],
+   "from": [
+    1712,
+    919
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_15.png",
+   "to": "public/data/reskin/sprites/ghe_03-2__5132e4aa.webp",
+   "keyed": true,
+   "size": [
+    690,
+    369
+   ],
+   "from": [
+    1716,
+    917
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_16.png",
+   "to": "public/data/reskin/sprites/ghe_02__8704bbd6.webp",
+   "keyed": true,
+   "size": [
+    690,
+    368
+   ],
+   "from": [
+    1717,
+    916
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_17.png",
+   "to": "public/data/reskin/sprites/ghe_06__50da6bbe.webp",
+   "keyed": true,
+   "size": [
+    576,
+    198
+   ],
+   "from": [
+    2138,
+    735
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_18.png",
+   "to": "public/data/reskin/sprites/keo__6c981423.webp",
+   "keyed": true,
+   "size": [
+    462,
+    111
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/spine_tear.png",
+   "to": "public/data/reskin/spine/Tear_skel__Tear.webp",
+   "keyed": false,
+   "size": [
+    463,
+    128
+   ],
+   "from": [
+    463,
+    128
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_bg_01.png",
+   "to": "public/data/reskin/sprites/bg__24664f9a.webp",
+   "keyed": false,
+   "size": [
+    852,
+    1500
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_body_01.png",
+   "to": "public/data/reskin/sprites/table_dirty__163e9eb9.webp",
+   "keyed": false,
+   "size": [
+    512,
+    386
+   ],
+   "from": [
+    1444,
+    1089
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_body_02.png",
+   "to": "public/data/reskin/sprites/table_3__7748c4a8.webp",
+   "keyed": false,
+   "size": [
+    512,
+    285
+   ],
+   "from": [
+    1681,
+    936
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_body_03.png",
+   "to": "public/data/reskin/sprites/table_dirty_2__f0dc9c52.webp",
+   "keyed": false,
+   "size": [
+    512,
+    279
+   ],
+   "from": [
+    1699,
+    926
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_body_04.png",
+   "to": "public/data/reskin/sprites/table_dirty_1__f4890040.webp",
+   "keyed": false,
+   "size": [
+    512,
+    274
+   ],
+   "from": [
+    1714,
+    918
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_body_05.png",
+   "to": "public/data/reskin/sprites/table_clean__097ccbbe.webp",
+   "keyed": false,
+   "size": [
+    512,
+    274
+   ],
+   "from": [
+    1714,
+    918
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_body_06.png",
+   "to": "public/data/reskin/sprites/table_2__45133f29.webp",
+   "keyed": false,
+   "size": [
+    512,
+    262
+   ],
+   "from": [
+    1753,
+    897
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_part_01.png",
+   "to": "public/data/reskin/sprites/fruit_tray__9d3ab0ec.webp",
+   "keyed": true,
+   "size": [
+    256,
+    135
+   ],
+   "from": [
+    1727,
+    911
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/spine_flower_vase.png",
+   "to": "public/data/reskin/spine/Flower_Vase_skel__Flower_Vase.webp",
+   "keyed": false,
+   "size": [
+    164,
+    184
+   ],
+   "from": [
+    164,
+    184
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_bg_01.png",
+   "to": "public/data/reskin/sprites/bg_clean__48c6dfd9.webp",
+   "keyed": false,
+   "size": [
+    640,
+    1136
+   ],
+   "from": [
+    941,
+    1671
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_bg_02.png",
+   "to": "public/data/reskin/sprites/bg_2__a0f95f08.webp",
+   "keyed": false,
+   "size": [
+    582,
+    1024
+   ],
+   "from": [
+    946,
+    1663
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_body_01.png",
+   "to": "public/data/reskin/sprites/door_2__8da6c34c.webp",
+   "keyed": false,
+   "size": [
+    640,
+    888
+   ],
+   "from": [
+    1065,
+    1477
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_body_02.png",
+   "to": "public/data/reskin/sprites/cut_wall__a6c64eaa.webp",
+   "keyed": false,
+   "size": [
+    582,
+    803
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_body_03.png",
+   "to": "public/data/reskin/sprites/window_1__ab481ff7.webp",
+   "keyed": false,
+   "size": [
+    556,
+    794
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_body_04.png",
+   "to": "public/data/reskin/sprites/door_3__7d767a1e.webp",
+   "keyed": false,
+   "size": [
+    528,
+    772
+   ],
+   "from": [
+    1037,
+    1517
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_body_05.png",
+   "to": "public/data/reskin/sprites/soap_bubble_body__58e711c0.webp",
+   "keyed": false,
+   "size": [
+    512,
+    474
+   ],
+   "from": [
+    1303,
+    1207
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_body_06.png",
+   "to": "public/data/reskin/sprites/curtain_1__4872b9c5.webp",
+   "keyed": false,
+   "size": [
+    450,
+    512
+   ],
+   "from": [
+    1176,
+    1338
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_body_07.png",
+   "to": "public/data/reskin/sprites/curtain_2__34e6ec61.webp",
+   "keyed": true,
+   "size": [
+    416,
+    512
+   ],
+   "from": [
+    1131,
+    1391
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_dirt_01.png",
+   "to": "public/data/reskin/sprites/dirty_window__3c53b4e1.webp",
+   "keyed": true,
+   "size": [
+    500,
+    816
+   ],
+   "from": [
+    982,
+    1602
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_dirt_02.png",
+   "to": "public/data/reskin/sprites/trashcan_B__df6e33a5.webp",
+   "keyed": true,
+   "size": [
+    197,
+    233
+   ],
+   "from": [
+    1153,
+    1364
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_dirt_03.png",
+   "to": "public/data/reskin/sprites/trashcan_F__f59d00d7.webp",
+   "keyed": true,
+   "size": [
+    197,
+    217
+   ],
+   "from": [
+    1195,
+    1316
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_01.png",
+   "to": "public/data/reskin/sprites/curtain_3__f513844f.webp",
+   "keyed": true,
+   "size": [
+    362,
+    512
+   ],
+   "from": [
+    1055,
+    1491
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_04.png",
+   "to": "public/data/reskin/sprites/glass__232ad78f.webp",
+   "keyed": false,
+   "size": [
+    343,
+    512
+   ],
+   "from": [
+    1026,
+    1533
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_05.png",
+   "to": "public/data/reskin/sprites/stan__7ad3c2cf.webp",
+   "keyed": false,
+   "size": [
+    282,
+    512
+   ],
+   "from": [
+    931,
+    1690
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_06.png",
+   "to": "public/data/reskin/sprites/glasscleaningroller__093f0e3f.webp",
+   "keyed": true,
+   "size": [
+    245,
+    256
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_07.png",
+   "to": "public/data/reskin/sprites/tree__09530f49.webp",
+   "keyed": false,
+   "size": [
+    244,
+    180
+   ],
+   "from": [
+    1460,
+    1077
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_08.png",
+   "to": "public/data/reskin/sprites/peel_tool__96210d1f.webp",
+   "keyed": true,
+   "size": [
+    117,
+    256
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_09.png",
+   "to": "public/data/reskin/sprites/faucet_fire_extinguisher__fbbb50cf.webp",
+   "keyed": true,
+   "size": [
+    111,
+    256
+   ],
+   "from": [
+    826,
+    1905
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_10.png",
+   "to": "public/data/reskin/sprites/rag__c59bcba0.webp",
+   "keyed": true,
+   "size": [
+    216,
+    128
+   ],
+   "from": [
+    1629,
+    965
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/spine_bee.png",
+   "to": "public/data/reskin/spine/Bee_skel__Bee.webp",
+   "keyed": false,
+   "size": [
+    103,
+    128
+   ],
+   "from": [
+    103,
+    128
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/spine_gum_residue.png",
+   "to": "public/data/reskin/spine/Gum_residue_skel__Gum_residue.webp",
+   "keyed": false,
+   "size": [
+    256,
+    71
+   ],
+   "from": [
+    256,
+    71
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_bg_01.png",
+   "to": "public/data/reskin/sprites/bg_001__7f27e8f4.webp",
+   "keyed": false,
+   "size": [
+    582,
+    1024
+   ],
+   "from": [
+    945,
+    1663
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_01.png",
+   "to": "public/data/reskin/sprites/tv_007__feb508b5.webp",
+   "keyed": false,
+   "size": [
+    626,
+    836
+   ],
+   "from": [
+    1085,
+    1450
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_02.png",
+   "to": "public/data/reskin/sprites/ban__97624242.webp",
+   "keyed": true,
+   "size": [
+    920,
+    485
+   ],
+   "from": [
+    1728,
+    910
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_03.png",
+   "to": "public/data/reskin/sprites/tv_008__9b42be0d.webp",
+   "keyed": false,
+   "size": [
+    523,
+    782
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_04.png",
+   "to": "public/data/reskin/sprites/tv_0001__5fd3c8c0.webp",
+   "keyed": false,
+   "size": [
+    588,
+    500
+   ],
+   "from": [
+    1360,
+    1156
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_05.png",
+   "to": "public/data/reskin/sprites/tv_0002__84581f60.webp",
+   "keyed": false,
+   "size": [
+    588,
+    500
+   ],
+   "from": [
+    1360,
+    1156
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_06.png",
+   "to": "public/data/reskin/sprites/tv_005__2ef4b0a4.webp",
+   "keyed": false,
+   "size": [
+    588,
+    496
+   ],
+   "from": [
+    1366,
+    1151
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_07.png",
+   "to": "public/data/reskin/sprites/tv_006__dea02851.webp",
+   "keyed": false,
+   "size": [
+    588,
+    496
+   ],
+   "from": [
+    1366,
+    1151
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_08.png",
+   "to": "public/data/reskin/sprites/tv_0003__5078777a.webp",
+   "keyed": false,
+   "size": [
+    588,
+    480
+   ],
+   "from": [
+    1389,
+    1132
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_body_09.png",
+   "to": "public/data/reskin/sprites/tv_0004__109845d9.webp",
+   "keyed": false,
+   "size": [
+    476,
+    464
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_part_01.png",
+   "to": "public/data/reskin/sprites/screen_003__1e7d087c.webp",
+   "keyed": true,
+   "size": [
+    456,
+    388
+   ],
+   "from": [
+    1359,
+    1157
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_part_02.png",
+   "to": "public/data/reskin/sprites/tv_bg__8fa72e9d.webp",
+   "keyed": true,
+   "size": [
+    256,
+    198
+   ],
+   "from": [
+    1426,
+    1103
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/spine_cockroach.png",
+   "to": "public/data/reskin/spine/Cockroach_skel__Cockroach.webp",
+   "keyed": false,
+   "size": [
+    128,
+    107
+   ],
+   "from": [
+    128,
+    107
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/spine_smash_insects.png",
+   "to": "public/data/reskin/spine/Smash_insects_skel__Smash_insects.webp",
+   "keyed": false,
+   "size": [
+    148,
+    412
+   ],
+   "from": [
+    148,
+    412
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_bg_01.png",
+   "to": "public/data/reskin/sprites/Background__28bd955c.webp",
+   "keyed": false,
+   "size": [
+    1214,
+    2048
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_body_01.png",
+   "to": "public/data/reskin/sprites/Body_Foam__45fb6434.webp",
+   "keyed": false,
+   "size": [
+    1027,
+    1004
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_body_02.png",
+   "to": "public/data/reskin/sprites/Body_DirtAsh__f998f62e.webp",
+   "keyed": false,
+   "size": [
+    1021,
+    1008
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_body_03.png",
+   "to": "public/data/reskin/sprites/Body_Scrubbed__30c95067.webp",
+   "keyed": false,
+   "size": [
+    1022,
+    1003
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_body_04.png",
+   "to": "public/data/reskin/sprites/Body_Wet__9e3f88c3.webp",
+   "keyed": false,
+   "size": [
+    1019,
+    1003
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_body_05.png",
+   "to": "public/data/reskin/sprites/Body_NoMoss__b63794d9.webp",
+   "keyed": false,
+   "size": [
+    1016,
+    1002
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_body_06.png",
+   "to": "public/data/reskin/sprites/Body_Dry__cb6139f4.webp",
+   "keyed": false,
+   "size": [
+    1017,
+    1001
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_master.png",
+   "to": "public/data/reskin/sprites/Body_Vacuumed__33e2e177.webp",
+   "keyed": false,
+   "size": [
+    1023,
+    1009
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_01.png",
+   "to": "public/data/reskin/sprites/New_Garland__fee297c7.webp",
+   "keyed": true,
+   "size": [
+    773,
+    346
+   ],
+   "from": [
+    1875,
+    839
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_03.png",
+   "to": "public/data/reskin/sprites/Old_Garland__fd442ab8.webp",
+   "keyed": true,
+   "size": [
+    778,
+    340
+   ],
+   "from": [
+    1897,
+    829
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_04.png",
+   "to": "public/data/reskin/sprites/Cursor__e56f6f98.webp",
+   "keyed": false,
+   "size": [
+    512,
+    512
+   ],
+   "from": [
+    512,
+    512
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_05.png",
+   "to": "public/data/reskin/sprites/Fire_Glow__1e26b09a.webp",
+   "keyed": false,
+   "size": [
+    577,
+    403
+   ],
+   "from": [
+    1501,
+    1048
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_06.png",
+   "to": "public/data/reskin/sprites/Logs_Burnt__f83f764b.webp",
+   "keyed": true,
+   "size": [
+    544,
+    208
+   ],
+   "from": [
+    2030,
+    775
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_07.png",
+   "to": "public/data/reskin/sprites/Fire__696167c4.webp",
+   "keyed": false,
+   "size": [
+    250,
+    308
+   ],
+   "from": [
+    1130,
+    1392
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_08.png",
+   "to": "public/data/reskin/sprites/Square__b328937d.webp",
+   "keyed": false,
+   "size": [
+    256,
+    256
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_09.png",
+   "to": "public/data/reskin/sprites/Old_Lantern__69572f72.webp",
+   "keyed": true,
+   "size": [
+    198,
+    310
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_10.png",
+   "to": "public/data/reskin/sprites/Logs_Fresh__1e1d7fb1.webp",
+   "keyed": false,
+   "size": [
+    365,
+    163
+   ],
+   "from": [
+    1876,
+    838
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_12.png",
+   "to": "public/data/reskin/sprites/New_Lantern__bf59fafe.webp",
+   "keyed": true,
+   "size": [
+    187,
+    308
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_14.png",
+   "to": "public/data/reskin/sprites/Match__9b88e11c.webp",
+   "keyed": true,
+   "size": [
+    175,
+    178
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_15.png",
+   "to": "public/data/reskin/sprites/Matchbox__ca573a15.webp",
+   "keyed": true,
+   "size": [
+    204,
+    151
+   ],
+   "from": [
+    1448,
+    1086
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_16.png",
+   "to": "public/data/reskin/sprites/Hand__d436d2c0.webp",
+   "keyed": false,
+   "size": [
+    170,
+    173
+   ],
+   "from": [
+    1243,
+    1265
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_master.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.30)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o14_bon_cau/o14_bon_cau_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_bg_02.png",
+   "why": "no transparent background (covers 1.00, original 0.66)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o15_bon_tieu/o15_bon_tieu_part_02.png",
+   "why": "no transparent background (covers 1.00, original 0.76)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o17_bon_rua_mat/o17_bon_rua_mat_master.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.31)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_body_01.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.18)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_body_02.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.15)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_master.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.18)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_01.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.69)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_02.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.69)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_03.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.71)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_04.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.70)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_05.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.69)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_06.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.70)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_07.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.72)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_08.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.72)"
+  },
+  {
+   "file": "public/reskin/Bathroom/o18_may_giat/o18_may_giat_part_09.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.82)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o01_tham_2/o01_tham_2_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o03_ban_tra/o03_ban_tra_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_02.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.81)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o04_cua_so/o04_cua_so_part_03.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.81)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o05_tivi/o05_tivi_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_02.png",
+   "why": "no transparent background (covers 1.00, original 0.48)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_11.png",
+   "why": "no transparent background (covers 1.00, original 0.73)"
+  },
+  {
+   "file": "public/reskin/LivingRoom/o06_lo_suoi/o06_lo_suoi_part_13.png",
+   "why": "no transparent background (covers 1.00, original 0.68)"
+  }
+ ],
+ "rooms": [
+  "public/rooms/Bathroom/bg_clean.png",
+  "public/rooms/Bathroom/bg_dirty.png",
+  "public/rooms/Bathroom/layout_ref.png",
+  "public/rooms/Bathroom/obj_14_bon_tam_clean.png",
+  "public/rooms/Bathroom/obj_14_bon_tam_dirty.png",
+  "public/rooms/Bathroom/obj_14_bon_tam_skin2.png",
+  "public/rooms/Bathroom/obj_14_bon_tam_skin3.png",
+  "public/rooms/Bathroom/obj_15_bon_cau_clean.png",
+  "public/rooms/Bathroom/obj_15_bon_cau_dirty.png",
+  "public/rooms/Bathroom/obj_15_bon_cau_skin2.png",
+  "public/rooms/Bathroom/obj_15_bon_cau_skin3.png",
+  "public/rooms/Bathroom/obj_16_bon_tieu_clean.png",
+  "public/rooms/Bathroom/obj_16_bon_tieu_dirty.png",
+  "public/rooms/Bathroom/obj_16_bon_tieu_skin2.png",
+  "public/rooms/Bathroom/obj_16_bon_tieu_skin3.png",
+  "public/rooms/Bathroom/obj_17_quat_gio_clean.png",
+  "public/rooms/Bathroom/obj_17_quat_gio_dirty.png",
+  "public/rooms/Bathroom/obj_17_quat_gio_skin2.png",
+  "public/rooms/Bathroom/obj_17_quat_gio_skin3.png",
+  "public/rooms/Bathroom/obj_18_bon_rua_mat_clean.png",
+  "public/rooms/Bathroom/obj_18_bon_rua_mat_dirty.png",
+  "public/rooms/Bathroom/obj_18_bon_rua_mat_skin2.png",
+  "public/rooms/Bathroom/obj_18_bon_rua_mat_skin3.png",
+  "public/rooms/Bathroom/obj_19_may_giat_clean.png",
+  "public/rooms/Bathroom/obj_19_may_giat_dirty.png",
+  "public/rooms/Bathroom/obj_19_may_giat_skin2.png",
+  "public/rooms/Bathroom/obj_19_may_giat_skin3.png"
+ ]
+}

@@ -7,6 +7,7 @@ import { Assets, Container, Graphics, Point, Sprite, Texture, type Application }
 import { play, setMuted, unlockAudio } from './engine/audio';
 import { Runtime } from './engine/runtime';
 import { Scene, type GO } from './engine/scene';
+import { reskinReady, spriteSrc } from './engine/reskin';
 import { isRef, type CompData, type LevelData, type Ref, type SpriteMeta } from './engine/types';
 import { isOpen, progress, ROOM_VI, showStory, storyImage, type Chapter } from './home';
 
@@ -137,9 +138,10 @@ const KEYWORD_ICON: [RegExp, string][] = [
   [/tree|bush/i, 'icon_bush__ceacd8f2'],
 ];
 
-const spriteUrl = (key: string) => `${DATA}sprites/${key}.webp`;
+const spriteUrl = (key: string) => spriteSrc(key);
 
 export async function showRoom(a: RoomArgs): Promise<void> {
+  await reskinReady;
   const { app, ch } = a;
   const done = progress.done();
   const fresh = a.fresh && done.has(a.fresh) && ch.levels.some((l) => l.file === a.fresh) ? a.fresh : null;

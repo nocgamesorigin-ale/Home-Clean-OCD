@@ -272,6 +272,9 @@ def spine_pages(sk):
     return res
 
 
+OPAQUE = json.load(open(os.path.join(ROOT, 'docs', 'reskin', 'opaque.json'))) if os.path.exists(os.path.join(ROOT, 'docs', 'reskin', 'opaque.json')) else {}
+# object id -> the key (prefix) of its clean picture, where the automatic choice took a backdrop or a small part
+MASTER_BASE = {2: 'ghe_08__', 13: 'bon_tam_sach__8df8a9', 21: 'body_service_clean', 24: 'giuong_15__', 25: 'Layer_17__', 26: 'wardrobe_clean_close'}
 DIRT = re.compile(r'nuoc_ban|vet_ban|_bui|^bui|^rac|_rac|reu|^bun|mang_nhen|dirt|dust|mud|stain|moss|rust|grease|foam|bubble|soap|water|wet|web|cobweb|spider|leaf|leaves|lá|grass|trash|garbage|rubbish|sticker|glue|tape|algae|mold|mould|slime|^ash|_ash\b|soot|^hair\b|_hair\b|crumb|splash|bẩn|insect|cockroach|roach|bee\b|fly|snail|newspaper|newspaper|ice_', re.I)
 BG = re.compile(r'(^|[-_ ])bg|background|garage_empty|^floor|^wall|^sky|^ground', re.I)
 CLEANISH = re.compile(r'clean|new|final|done|after|complete|sach|fixed|repair', re.I)
@@ -444,9 +447,13 @@ def main():
             if s['tool'] and not tool_kind(str(s['tool'])) and not tool_kind(s['name']) and PARTLIKE.search(s['name']):
                 s['tool'] = None
         tools = [s for s in sprites if s['tool'] and s['w'] * s['h'] >= 64 * 64]
-        biggest = max([s['w'] * s['h'] for s in objs if not BG.search(s['name'])] or [1])
+        # a big picture with no transparency at all is the wall + floor behind the object (Home Clean /
+        # Cleaning-OCD); Clean Perfect stage pictures are whole scenes, so they stay the object
+        def backdrop(x):
+            return it.get('src') != 'cpo' and OPAQUE.get(x['src'], 0) >= 0.99 and x['w'] * x['h'] >= 500 * 500
+        biggest = max([s['w'] * s['h'] for s in objs if not BG.search(s['name']) and not backdrop(s)] or [1])
         for s in objs:
-            if BG.search(s['name']) and s['w'] * s['h'] >= biggest * 0.8:
+            if (BG.search(s['name']) and s['w'] * s['h'] >= biggest * 0.8) or backdrop(s):
                 s['role'] = 'bg'
             elif DIRT.search(s['name']) and not re.search(r'main|body|step', s['name'], re.I) and not re.search(r'.+dirty', s['name'], re.I):
                 # (table_dirty, vent_dirty… are dirty pictures of the object itself, not a layer over it)
@@ -467,6 +474,15 @@ def main():
         base = (sorted([s for s in bodies if s['state'] == 'clean'], key=lambda s: -s['w'] * s['h']) or sorted(bodies, key=lambda s: -s['w'] * s['h']) or
                 sorted(objs, key=lambda s: -s['w'] * s['h']))
         base = base[0] if base else None
+        # the clean picture of the object, picked by eye where the guess is wrong
+        pick = MASTER_BASE.get(oid)
+        if pick:
+            hit = next((x for x in objs if x['key'].startswith(pick)), None)
+            if hit:
+                base = hit
+                hit['state'] = 'clean'
+                if hit['role'] == 'bg':
+                    hit['role'] = 'body'
         n = collections.Counter()
         master_file = f'{oslug}_master.png'
         order = {'master': 0, 'body': 1, 'part': 2, 'dirt': 3, 'bg': 4}

@@ -1,7 +1,7 @@
 # Reskin — Người 2 - Gara + Phòng ngủ
 
 You are the image-generation agent of **Người 2 - Gara + Phòng ngủ** for the game *Home Clean Makeover* (repo root = the folder that holds `package.json`).
-Your whole job list is `docs/reskin_team/nguoi_2_gara_phong_ngu/tasks.json` (341 jobs). Nobody else writes your files and you never need a file made
+Your whole job list is `docs/reskin_team/nguoi_2_gara_phong_ngu/tasks.json` (338 jobs). Nobody else writes your files and you never need a file made
 by someone else: every input is either an original reference in `docs/reskin_refs/` or a file you made earlier in this list.
 
 ## Work continuously

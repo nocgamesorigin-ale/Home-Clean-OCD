@@ -1,0 +1,2973 @@
+{
+ "imported": [
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_bg_01.png",
+   "to": "public/data/reskin/sprites/bg__f04e10c5.webp",
+   "keyed": false,
+   "size": [
+    1024,
+    1536
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_01.png",
+   "to": "public/data/reskin/sprites/giuong_15__9829e552.webp",
+   "keyed": false,
+   "size": [
+    836,
+    769
+   ],
+   "from": [
+    1308,
+    1202
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_02.png",
+   "to": "public/data/reskin/sprites/giuong_14__16a3cf7f.webp",
+   "keyed": false,
+   "size": [
+    807,
+    785
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_03.png",
+   "to": "public/data/reskin/sprites/giuong_16__91f7c753.webp",
+   "keyed": false,
+   "size": [
+    812,
+    765
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_04.png",
+   "to": "public/data/reskin/sprites/giuong_08__845e02dd.webp",
+   "keyed": false,
+   "size": [
+    704,
+    790
+   ],
+   "from": [
+    1183,
+    1329
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_05.png",
+   "to": "public/data/reskin/sprites/giuong_10__fadaed8a.webp",
+   "keyed": false,
+   "size": [
+    704,
+    787
+   ],
+   "from": [
+    1186,
+    1326
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_06.png",
+   "to": "public/data/reskin/sprites/giuong_03__f76f7874.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_07.png",
+   "to": "public/data/reskin/sprites/giuong_07__600975d6.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_08.png",
+   "to": "public/data/reskin/sprites/giuong_02__a8b88b3b.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_09.png",
+   "to": "public/data/reskin/sprites/giuong_11__7d0411ec.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_10.png",
+   "to": "public/data/reskin/sprites/giuong_06__721fb659.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_11.png",
+   "to": "public/data/reskin/sprites/giuong_04__368f18da.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_12.png",
+   "to": "public/data/reskin/sprites/giuong_05__7ba29930.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_13.png",
+   "to": "public/data/reskin/sprites/giuong_12__9cc45c8f.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1188,
+    1324
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_14.png",
+   "to": "public/data/reskin/sprites/giuong_13__07b13808.webp",
+   "keyed": false,
+   "size": [
+    704,
+    785
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_part_01.png",
+   "to": "public/data/reskin/sprites/nem__847ad22a.webp",
+   "keyed": false,
+   "size": [
+    637,
+    264
+   ],
+   "from": [
+    1949,
+    807
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_part_02.png",
+   "to": "public/data/reskin/sprites/nem_2__bad40963.webp",
+   "keyed": false,
+   "size": [
+    637,
+    264
+   ],
+   "from": [
+    1949,
+    807
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_01.png",
+   "to": "public/data/reskin/sprites/Layer_32__847d6ac1.webp",
+   "keyed": false,
+   "size": [
+    700,
+    713
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_02.png",
+   "to": "public/data/reskin/sprites/Layer_34__5b05b3b5.webp",
+   "keyed": false,
+   "size": [
+    662,
+    692
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_05.png",
+   "to": "public/data/reskin/sprites/Layer_15__831629c6.webp",
+   "keyed": false,
+   "size": [
+    768,
+    471
+   ],
+   "from": [
+    1602,
+    982
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_06.png",
+   "to": "public/data/reskin/sprites/Layer_21__80b1c385.webp",
+   "keyed": false,
+   "size": [
+    768,
+    471
+   ],
+   "from": [
+    1602,
+    982
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_07.png",
+   "to": "public/data/reskin/sprites/Layer_11__3cb0d3d4.webp",
+   "keyed": false,
+   "size": [
+    768,
+    471
+   ],
+   "from": [
+    1602,
+    982
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_08.png",
+   "to": "public/data/reskin/sprites/Layer_31__783265ff.webp",
+   "keyed": false,
+   "size": [
+    768,
+    471
+   ],
+   "from": [
+    1602,
+    982
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_09.png",
+   "to": "public/data/reskin/sprites/Layer_30__7c75ea42.webp",
+   "keyed": false,
+   "size": [
+    768,
+    471
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_10.png",
+   "to": "public/data/reskin/sprites/Layer_14__be543f7b.webp",
+   "keyed": false,
+   "size": [
+    768,
+    471
+   ],
+   "from": [
+    1602,
+    982
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_bg_01.png",
+   "to": "public/data/reskin/sprites/key_hole_bg_clean__4f582aed.webp",
+   "keyed": false,
+   "size": [
+    1066,
+    1382
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_dirt_01.png",
+   "to": "public/data/reskin/sprites/spider_web__8a37d7b8.webp",
+   "keyed": false,
+   "size": [
+    255,
+    184
+   ],
+   "from": [
+    1476,
+    1065
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_dirt_02.png",
+   "to": "public/data/reskin/sprites/spider_web_2__b10b2553.webp",
+   "keyed": false,
+   "size": [
+    220,
+    200
+   ],
+   "from": [
+    1315,
+    1196
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_01.png",
+   "to": "public/data/reskin/sprites/wardrobe_clean_close__706cf4fc.webp",
+   "keyed": false,
+   "size": [
+    594,
+    891
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_02.png",
+   "to": "public/data/reskin/sprites/wardrobe_clean__16435ca4.webp",
+   "keyed": false,
+   "size": [
+    594,
+    891
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_03.png",
+   "to": "public/data/reskin/sprites/back_wardrobe_clean__5e393cce.webp",
+   "keyed": false,
+   "size": [
+    594,
+    891
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_05.png",
+   "to": "public/data/reskin/sprites/back_wardrobe_spray__61fff0d8.webp",
+   "keyed": false,
+   "size": [
+    594,
+    891
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_06.png",
+   "to": "public/data/reskin/sprites/option_2__6ac916cf.webp",
+   "keyed": false,
+   "size": [
+    587,
+    875
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_09.png",
+   "to": "public/data/reskin/sprites/option_1__f222e3d7.webp",
+   "keyed": false,
+   "size": [
+    546,
+    891
+   ],
+   "from": [
+    981,
+    1602
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_10.png",
+   "to": "public/data/reskin/sprites/Layer_29__afbf4fda.webp",
+   "keyed": false,
+   "size": [
+    478,
+    1004
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_11.png",
+   "to": "public/data/reskin/sprites/option_3__9b7fd0e8.webp",
+   "keyed": false,
+   "size": [
+    526,
+    880
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_15.png",
+   "to": "public/data/reskin/sprites/Layer_41__a23ab4df.webp",
+   "keyed": false,
+   "size": [
+    418,
+    1016
+   ],
+   "from": [
+    804,
+    1956
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_16.png",
+   "to": "public/data/reskin/sprites/Layer_22__6fb7d088.webp",
+   "keyed": false,
+   "size": [
+    415,
+    1021
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_17.png",
+   "to": "public/data/reskin/sprites/Layer_46__5754a38c.webp",
+   "keyed": false,
+   "size": [
+    415,
+    1019
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_18.png",
+   "to": "public/data/reskin/sprites/Layer_37__1f8b7f75.webp",
+   "keyed": false,
+   "size": [
+    416,
+    1016
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_19.png",
+   "to": "public/data/reskin/sprites/Layer_50__153ead7a.webp",
+   "keyed": false,
+   "size": [
+    416,
+    1016
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_20.png",
+   "to": "public/data/reskin/sprites/Layer_15__a0ab1a55.webp",
+   "keyed": false,
+   "size": [
+    416,
+    1016
+   ],
+   "from": [
+    802,
+    1961
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_21.png",
+   "to": "public/data/reskin/sprites/Layer_38__cf93c911.webp",
+   "keyed": false,
+   "size": [
+    416,
+    1016
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_22.png",
+   "to": "public/data/reskin/sprites/Layer_17__2bd3b998.webp",
+   "keyed": false,
+   "size": [
+    416,
+    1016
+   ],
+   "from": [
+    802,
+    1960
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_23.png",
+   "to": "public/data/reskin/sprites/Layer_21__34c1ccf8.webp",
+   "keyed": false,
+   "size": [
+    415,
+    1017
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_25.png",
+   "to": "public/data/reskin/sprites/r_door_dirty__022094e0.webp",
+   "keyed": false,
+   "size": [
+    301,
+    724
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_26.png",
+   "to": "public/data/reskin/sprites/r_door_wood_alcohol__ff889d8d.webp",
+   "keyed": false,
+   "size": [
+    301,
+    724
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_27.png",
+   "to": "public/data/reskin/sprites/l_door_dirty__466ced1f.webp",
+   "keyed": false,
+   "size": [
+    301,
+    723
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_28.png",
+   "to": "public/data/reskin/sprites/l_door_wood_alcohol__98f72144.webp",
+   "keyed": false,
+   "size": [
+    301,
+    723
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_38.png",
+   "to": "public/data/reskin/sprites/Layer_7__181edc81.webp",
+   "keyed": false,
+   "size": [
+    335,
+    580
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_39.png",
+   "to": "public/data/reskin/sprites/Layer_5__d47054b3.webp",
+   "keyed": false,
+   "size": [
+    181,
+    751
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_40.png",
+   "to": "public/data/reskin/sprites/Layer_6__8320fa4b.webp",
+   "keyed": false,
+   "size": [
+    181,
+    749
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_41.png",
+   "to": "public/data/reskin/sprites/door_clean__fc6fd631.webp",
+   "keyed": false,
+   "size": [
+    101,
+    801
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_42.png",
+   "to": "public/data/reskin/sprites/Layer_25__a3136b59.webp",
+   "keyed": false,
+   "size": [
+    83,
+    583
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_bg_01.png",
+   "to": "public/data/reskin/ocd/114da3c14dbb2a44.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_bg_02.png",
+   "to": "public/data/reskin/ocd/08d2e4c3277fb6e4.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_01.png",
+   "to": "public/data/reskin/ocd/1de87002188ca4a4.webp",
+   "keyed": false,
+   "size": [
+    905,
+    930
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_02.png",
+   "to": "public/data/reskin/ocd/e7512bf49783b414.webp",
+   "keyed": false,
+   "size": [
+    936,
+    883
+   ],
+   "from": [
+    1291,
+    1218
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_03.png",
+   "to": "public/data/reskin/ocd/7a5028c6da029b64.webp",
+   "keyed": false,
+   "size": [
+    839,
+    883
+   ],
+   "from": [
+    1221,
+    1289
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_04.png",
+   "to": "public/data/reskin/ocd/9ac4ed2e416f8cc4.webp",
+   "keyed": false,
+   "size": [
+    839,
+    883
+   ],
+   "from": [
+    1222,
+    1287
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_07.png",
+   "to": "public/data/reskin/ocd/8a9e125ebddd7b74.webp",
+   "keyed": false,
+   "size": [
+    839,
+    883
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_08.png",
+   "to": "public/data/reskin/ocd/6b35c988a4f1dde4.webp",
+   "keyed": false,
+   "size": [
+    839,
+    883
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_09.png",
+   "to": "public/data/reskin/ocd/23e3b61365df2e24.webp",
+   "keyed": false,
+   "size": [
+    847,
+    842
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_dirt_01.png",
+   "to": "public/data/reskin/ocd/937ae2ed671fb134.webp",
+   "keyed": false,
+   "size": [
+    864,
+    880
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_master.png",
+   "to": "public/data/reskin/ocd/c81311cb898d3474.webp",
+   "keyed": false,
+   "size": [
+    839,
+    883
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_04.png",
+   "to": "public/data/reskin/ocd/759de316b42f4fc4.webp",
+   "keyed": false,
+   "size": [
+    439,
+    131
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_06.png",
+   "to": "public/data/reskin/ocd/398a4a1a7158cbf4.webp",
+   "keyed": false,
+   "size": [
+    247,
+    159
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_08.png",
+   "to": "public/data/reskin/ocd/a7450ab382433cd4.webp",
+   "keyed": false,
+   "size": [
+    182,
+    175
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_09.png",
+   "to": "public/data/reskin/ocd/6a49179c0061e514.webp",
+   "keyed": false,
+   "size": [
+    251,
+    115
+   ],
+   "from": [
+    1853,
+    849
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_10.png",
+   "to": "public/data/reskin/ocd/63b7198991bfaf44.webp",
+   "keyed": false,
+   "size": [
+    167,
+    142
+   ],
+   "from": [
+    1360,
+    1157
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_bg_01.png",
+   "to": "public/data/reskin/ocd/81fc8737a19caa54.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_bg_02.png",
+   "to": "public/data/reskin/ocd/9fc4ff016971a1a4.webp",
+   "keyed": false,
+   "size": [
+    1440,
+    2700
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_02.png",
+   "to": "public/data/reskin/ocd/64795c9d4467f674.webp",
+   "keyed": false,
+   "size": [
+    983,
+    635
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_03.png",
+   "to": "public/data/reskin/ocd/d44d3a29aeb297f4.webp",
+   "keyed": false,
+   "size": [
+    979,
+    608
+   ],
+   "from": [
+    1592,
+    988
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_05.png",
+   "to": "public/data/reskin/ocd/f460cbfd8bb69b44.webp",
+   "keyed": false,
+   "size": [
+    979,
+    608
+   ],
+   "from": [
+    1592,
+    988
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_06.png",
+   "to": "public/data/reskin/ocd/5551927e26676db4.webp",
+   "keyed": false,
+   "size": [
+    979,
+    608
+   ],
+   "from": [
+    1592,
+    988
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_09.png",
+   "to": "public/data/reskin/ocd/53b5f5f8b6d40c54.webp",
+   "keyed": false,
+   "size": [
+    704,
+    454
+   ],
+   "from": [
+    1562,
+    1007
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_10.png",
+   "to": "public/data/reskin/ocd/c0af4a0328628024.webp",
+   "keyed": false,
+   "size": [
+    703,
+    454
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_dirt_01.png",
+   "to": "public/data/reskin/ocd/b250cf811f98e6a4.webp",
+   "keyed": false,
+   "size": [
+    675,
+    403
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_master.png",
+   "to": "public/data/reskin/ocd/05905112dc197ce4.webp",
+   "keyed": false,
+   "size": [
+    983,
+    635
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_04.png",
+   "to": "public/data/reskin/ocd/ef611d70be3c47f4.webp",
+   "keyed": false,
+   "size": [
+    561,
+    421
+   ],
+   "from": [
+    1447,
+    1087
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_06.png",
+   "to": "public/data/reskin/ocd/fad26317bea4eda4.webp",
+   "keyed": false,
+   "size": [
+    561,
+    421
+   ],
+   "from": [
+    1447,
+    1087
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_07.png",
+   "to": "public/data/reskin/ocd/35f042f638a07724.webp",
+   "keyed": false,
+   "size": [
+    561,
+    421
+   ],
+   "from": [
+    1447,
+    1087
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_08.png",
+   "to": "public/data/reskin/ocd/5346c32bd7695f04.webp",
+   "keyed": false,
+   "size": [
+    561,
+    421
+   ],
+   "from": [
+    1447,
+    1087
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_11.png",
+   "to": "public/data/reskin/ocd/b5642b1f7ed4b0d4.webp",
+   "keyed": false,
+   "size": [
+    355,
+    500
+   ],
+   "from": [
+    1057,
+    1488
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_13.png",
+   "to": "public/data/reskin/ocd/cf74d8d1b3ac5b34.webp",
+   "keyed": false,
+   "size": [
+    615,
+    240
+   ],
+   "from": [
+    2009,
+    783
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_14.png",
+   "to": "public/data/reskin/ocd/763bb8aa850a1594.webp",
+   "keyed": false,
+   "size": [
+    615,
+    240
+   ],
+   "from": [
+    2009,
+    783
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_15.png",
+   "to": "public/data/reskin/ocd/ef879e3c80cf1714.webp",
+   "keyed": false,
+   "size": [
+    615,
+    240
+   ],
+   "from": [
+    2009,
+    783
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_18.png",
+   "to": "public/data/reskin/ocd/16369c5de86b4824.webp",
+   "keyed": false,
+   "size": [
+    404,
+    300
+   ],
+   "from": [
+    1455,
+    1081
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_bg_01.png",
+   "to": "public/data/reskin/sprites/bg_1__8fcebf05.webp",
+   "keyed": false,
+   "size": [
+    852,
+    1500
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_body_01.png",
+   "to": "public/data/reskin/sprites/bike_axit_froam__a34c9283.webp",
+   "keyed": false,
+   "size": [
+    736,
+    578
+   ],
+   "from": [
+    1415,
+    1111
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_body_02.png",
+   "to": "public/data/reskin/sprites/bike_options_1__5e9fa94f.webp",
+   "keyed": false,
+   "size": [
+    736,
+    578
+   ],
+   "from": [
+    1415,
+    1111
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_body_03.png",
+   "to": "public/data/reskin/sprites/bike_options_2__6bc0d04f.webp",
+   "keyed": false,
+   "size": [
+    736,
+    578
+   ],
+   "from": [
+    1415,
+    1111
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_body_04.png",
+   "to": "public/data/reskin/sprites/bike_options_3__cf8e7cac.webp",
+   "keyed": false,
+   "size": [
+    736,
+    578
+   ],
+   "from": [
+    1415,
+    1111
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_body_05.png",
+   "to": "public/data/reskin/sprites/bicycle_seat_selecet__79b8201a.webp",
+   "keyed": false,
+   "size": [
+    852,
+    475
+   ],
+   "from": [
+    1681,
+    936
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_01.png",
+   "to": "public/data/reskin/sprites/wheel_1__9d051aaa.webp",
+   "keyed": false,
+   "size": [
+    327,
+    394
+   ],
+   "from": [
+    1142,
+    1377
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_02.png",
+   "to": "public/data/reskin/sprites/wheel_2__98a5fbd7.webp",
+   "keyed": false,
+   "size": [
+    258,
+    348
+   ],
+   "from": [
+    1080,
+    1456
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_03.png",
+   "to": "public/data/reskin/sprites/bicycle_seat_2__67f03fac.webp",
+   "keyed": false,
+   "size": [
+    382,
+    229
+   ],
+   "from": [
+    1620,
+    971
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_04.png",
+   "to": "public/data/reskin/sprites/bicycle_seat_3__78b4e852.webp",
+   "keyed": false,
+   "size": [
+    390,
+    222
+   ],
+   "from": [
+    1662,
+    946
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_05.png",
+   "to": "public/data/reskin/sprites/bicycle_seat_4__13980f9a.webp",
+   "keyed": false,
+   "size": [
+    403,
+    203
+   ],
+   "from": [
+    1767,
+    890
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_06.png",
+   "to": "public/data/reskin/sprites/bicycle_seat__77e7971a.webp",
+   "keyed": false,
+   "size": [
+    389,
+    201
+   ],
+   "from": [
+    1744,
+    901
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_07.png",
+   "to": "public/data/reskin/sprites/spray_paint__ea4b9a00.webp",
+   "keyed": false,
+   "size": [
+    236,
+    317
+   ],
+   "from": [
+    1082,
+    1453
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_08.png",
+   "to": "public/data/reskin/sprites/spray_bottle__52d5ccd2.webp",
+   "keyed": false,
+   "size": [
+    217,
+    231
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_10.png",
+   "to": "public/data/reskin/sprites/tool_thumb_sandpaper__8748728a.webp",
+   "keyed": false,
+   "size": [
+    242,
+    157
+   ],
+   "from": [
+    1557,
+    1010
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_11.png",
+   "to": "public/data/reskin/sprites/polisher__077ead40.webp",
+   "keyed": false,
+   "size": [
+    256,
+    140
+   ],
+   "from": [
+    1695,
+    928
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_12.png",
+   "to": "public/data/reskin/sprites/dryer__4605fcb8.webp",
+   "keyed": false,
+   "size": [
+    132,
+    228
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_13.png",
+   "to": "public/data/reskin/sprites/hard_shiner__e5801f35.webp",
+   "keyed": false,
+   "size": [
+    89,
+    254
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_bg_01.png",
+   "to": "public/data/reskin/sprites/bg_lv22__75e8b846.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_bg_02.png",
+   "to": "public/data/reskin/sprites/bg_step-10__a64df1a8.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_master.png",
+   "to": "public/data/reskin/sprites/11__83a250b1.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    2048
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_03.png",
+   "to": "public/data/reskin/sprites/2__d6823f9b.webp",
+   "keyed": false,
+   "size": [
+    1316,
+    659
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_06.png",
+   "to": "public/data/reskin/sprites/5__71edfe19.webp",
+   "keyed": false,
+   "size": [
+    1316,
+    659
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_08.png",
+   "to": "public/data/reskin/sprites/7__0140fd5a.webp",
+   "keyed": false,
+   "size": [
+    1316,
+    659
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_09.png",
+   "to": "public/data/reskin/sprites/8__68478ef2.webp",
+   "keyed": false,
+   "size": [
+    1316,
+    659
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_10.png",
+   "to": "public/data/reskin/sprites/10_1__a942f920.webp",
+   "keyed": false,
+   "size": [
+    1316,
+    659
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_11.png",
+   "to": "public/data/reskin/sprites/10_3__6cef0ae5.webp",
+   "keyed": false,
+   "size": [
+    1316,
+    659
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_13.png",
+   "to": "public/data/reskin/sprites/tool-step-10_3__6e965f52.webp",
+   "keyed": false,
+   "size": [
+    271,
+    616
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_14.png",
+   "to": "public/data/reskin/sprites/tool-step-10_1__1b7dbc38.webp",
+   "keyed": false,
+   "size": [
+    571,
+    289
+   ],
+   "from": [
+    1763,
+    892
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_15.png",
+   "to": "public/data/reskin/sprites/tool-step-10_4__cd036cdf.webp",
+   "keyed": false,
+   "size": [
+    472,
+    253
+   ],
+   "from": [
+    1713,
+    918
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_16.png",
+   "to": "public/data/reskin/sprites/nilon_1__ca7a8de1.webp",
+   "keyed": false,
+   "size": [
+    462,
+    200
+   ],
+   "from": [
+    1905,
+    826
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_17.png",
+   "to": "public/data/reskin/sprites/nilon_1__4b095303.webp",
+   "keyed": false,
+   "size": [
+    461,
+    196
+   ],
+   "from": [
+    1923,
+    818
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_18.png",
+   "to": "public/data/reskin/sprites/tool-step-10_2__d6630491.webp",
+   "keyed": false,
+   "size": [
+    369,
+    234
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_19.png",
+   "to": "public/data/reskin/sprites/10_2_new1__acc81f0e.webp",
+   "keyed": false,
+   "size": [
+    257,
+    288
+   ],
+   "from": [
+    1184,
+    1328
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_20.png",
+   "to": "public/data/reskin/sprites/icon-door1__ad762fb7.webp",
+   "keyed": false,
+   "size": [
+    439,
+    156
+   ],
+   "from": [
+    2103,
+    748
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_21.png",
+   "to": "public/data/reskin/sprites/10_2_old1__2a8bac21.webp",
+   "keyed": false,
+   "size": [
+    248,
+    271
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_24.png",
+   "to": "public/data/reskin/sprites/layer-22__77cfbcf2.webp",
+   "keyed": false,
+   "size": [
+    426,
+    153
+   ],
+   "from": [
+    2092,
+    751
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_25.png",
+   "to": "public/data/reskin/sprites/nilon_2__1d97e9cc.webp",
+   "keyed": false,
+   "size": [
+    309,
+    208
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_27.png",
+   "to": "public/data/reskin/sprites/10_2_new__227c0916.webp",
+   "keyed": false,
+   "size": [
+    184,
+    224
+   ],
+   "from": [
+    1136,
+    1384
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_28.png",
+   "to": "public/data/reskin/sprites/layer-21_1__15aa4749.webp",
+   "keyed": false,
+   "size": [
+    256,
+    153
+   ],
+   "from": [
+    1622,
+    970
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_29.png",
+   "to": "public/data/reskin/sprites/icon-door__0d6b98c1.webp",
+   "keyed": false,
+   "size": [
+    284,
+    127
+   ],
+   "from": [
+    1875,
+    839
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_30.png",
+   "to": "public/data/reskin/sprites/10_2_old2__5c166a46.webp",
+   "keyed": false,
+   "size": [
+    153,
+    183
+   ],
+   "from": [
+    1147,
+    1372
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_bg_01.png",
+   "to": "public/data/reskin/sprites/garage_empty__ef8082b2.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1122,
+    1402
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_01.png",
+   "to": "public/data/reskin/sprites/tray__efa86192.webp",
+   "keyed": false,
+   "size": [
+    1774,
+    887
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_02.png",
+   "to": "public/data/reskin/sprites/tray_front__2ccb3452.webp",
+   "keyed": false,
+   "size": [
+    1774,
+    887
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_03.png",
+   "to": "public/data/reskin/sprites/filter_cover__ff868f9a.webp",
+   "keyed": false,
+   "size": [
+    1312,
+    1199
+   ],
+   "from": [
+    1312,
+    1199
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_04.png",
+   "to": "public/data/reskin/sprites/filter_cover_ph__48a4c366.webp",
+   "keyed": false,
+   "size": [
+    1312,
+    1199
+   ],
+   "from": [
+    1312,
+    1199
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_05.png",
+   "to": "public/data/reskin/sprites/body_service_clean__e164b978.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1122,
+    1402
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_06.png",
+   "to": "public/data/reskin/sprites/body_service_dirty__6dd07108.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1122,
+    1402
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_07.png",
+   "to": "public/data/reskin/sprites/body_service_foam__c9e7be4f.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_08.png",
+   "to": "public/data/reskin/sprites/bag_empty__22b3c88d.webp",
+   "keyed": false,
+   "size": [
+    1402,
+    1122
+   ],
+   "from": [
+    1402,
+    1122
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_09.png",
+   "to": "public/data/reskin/sprites/bag_repaired_work__3cbd5b77.webp",
+   "keyed": false,
+   "size": [
+    1402,
+    1122
+   ],
+   "from": [
+    1402,
+    1122
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_10.png",
+   "to": "public/data/reskin/sprites/bag_torn__26e14236.webp",
+   "keyed": false,
+   "size": [
+    1402,
+    1122
+   ],
+   "from": [
+    1402,
+    1122
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_12.png",
+   "to": "public/data/reskin/sprites/repair_patch_ph__89b51870.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_13.png",
+   "to": "public/data/reskin/sprites/washer__7b431f98.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_14.png",
+   "to": "public/data/reskin/sprites/pin__f2a284fe.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_16.png",
+   "to": "public/data/reskin/sprites/loose_nut__ca30a523.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_18.png",
+   "to": "public/data/reskin/sprites/filter_clean__69009374.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_20.png",
+   "to": "public/data/reskin/sprites/bag_mounted_patched__98b6f373.webp",
+   "keyed": false,
+   "size": [
+    1448,
+    1086
+   ],
+   "from": [
+    1448,
+    1086
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_21.png",
+   "to": "public/data/reskin/sprites/bag_mounted_patched_ph__5d33f0f2.webp",
+   "keyed": false,
+   "size": [
+    1448,
+    1086
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_22.png",
+   "to": "public/data/reskin/sprites/wheel__9bd3069b.webp",
+   "keyed": false,
+   "size": [
+    1184,
+    1328
+   ],
+   "from": [
+    1184,
+    1328
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_25.png",
+   "to": "public/data/reskin/sprites/filter_clean_installed__da5008f3.webp",
+   "keyed": false,
+   "size": [
+    712,
+    801
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_dirt_01.png",
+   "to": "public/data/reskin/sprites/grass_clump__a6046d96.webp",
+   "keyed": false,
+   "size": [
+    2048,
+    683
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_dirt_02.png",
+   "to": "public/data/reskin/sprites/grass_pile__61cda9f0.webp",
+   "keyed": false,
+   "size": [
+    900,
+    400
+   ],
+   "from": [
+    1881,
+    836
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_dirt_03.png",
+   "to": "public/data/reskin/sprites/grass_chunk_0__c99dcd87.webp",
+   "keyed": false,
+   "size": [
+    300,
+    190
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_dirt_04.png",
+   "to": "public/data/reskin/sprites/grass_chunk_1__bf31aafc.webp",
+   "keyed": false,
+   "size": [
+    250,
+    170
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_dirt_05.png",
+   "to": "public/data/reskin/sprites/grass_chunk_2__4e3498f8.webp",
+   "keyed": false,
+   "size": [
+    220,
+    150
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_master.png",
+   "to": "public/data/reskin/sprites/grip_new__8c4ceb68.webp",
+   "keyed": false,
+   "size": [
+    1774,
+    887
+   ],
+   "from": [
+    1774,
+    887
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_03.png",
+   "to": "public/data/reskin/sprites/mower_ground_shadow__157ad04b.webp",
+   "keyed": false,
+   "size": [
+    512,
+    171
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_bg_01.png",
+   "to": "public/data/reskin/sprites/bg__3b3f45ff.webp",
+   "keyed": false,
+   "size": [
+    852,
+    1500
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_body_01.png",
+   "to": "public/data/reskin/sprites/cabinet_dirty_1__cf8d5776.webp",
+   "keyed": false,
+   "size": [
+    958,
+    1401
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_body_02.png",
+   "to": "public/data/reskin/sprites/cabinet_clean__6ef23145.webp",
+   "keyed": false,
+   "size": [
+    958,
+    1401
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_body_03.png",
+   "to": "public/data/reskin/sprites/cabinet_dirty_2__737cbe33.webp",
+   "keyed": false,
+   "size": [
+    958,
+    1393
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_master.png",
+   "to": "public/data/reskin/sprites/cabinet_clean_1__320b5dc9.webp",
+   "keyed": false,
+   "size": [
+    958,
+    1401
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_part_02.png",
+   "to": "public/data/reskin/sprites/tool_rack_dirty_2__fa47205c.webp",
+   "keyed": false,
+   "size": [
+    635,
+    630
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_part_03.png",
+   "to": "public/data/reskin/sprites/tool_rack_dirty_3__704207e4.webp",
+   "keyed": false,
+   "size": [
+    635,
+    630
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_bg_01.png",
+   "to": "public/data/reskin/sprites/garage_empty__7e95d836.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1122,
+    1402
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_01.png",
+   "to": "public/data/reskin/sprites/body_front_dirty_sidehandle__932f906b.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_02.png",
+   "to": "public/data/reskin/sprites/body_front_dirty_foamy__a1cc17f7.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1122,
+    1402
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_03.png",
+   "to": "public/data/reskin/sprites/body_front_rinsed_v2__17c60a51.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1122,
+    1402
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_04.png",
+   "to": "public/data/reskin/sprites/body_front_open_bay_v2__9a498d15.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1122,
+    1402
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_07.png",
+   "to": "public/data/reskin/sprites/drawer_work_overhead_clean_v3__252c6696.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_08.png",
+   "to": "public/data/reskin/sprites/drawer_work_overhead_dirty_noliner__7f6338f7.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_10.png",
+   "to": "public/data/reskin/sprites/drawer_deep_pull_v2__26b253ab.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_11.png",
+   "to": "public/data/reskin/sprites/drawer_deep_pull_clean__3c0a7b7f.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_12.png",
+   "to": "public/data/reskin/sprites/tool_collection_tray_overhead__b7be56c0.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_14.png",
+   "to": "public/data/reskin/sprites/handle_side_old__83bee130.webp",
+   "keyed": false,
+   "size": [
+    1486,
+    849
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_15.png",
+   "to": "public/data/reskin/sprites/handle_side_new__b4da7c56.webp",
+   "keyed": false,
+   "size": [
+    1486,
+    849
+   ],
+   "from": [
+    1659,
+    948
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_16.png",
+   "to": "public/data/reskin/sprites/cabinet_side_body__b55c76dd.webp",
+   "keyed": false,
+   "size": [
+    739,
+    994
+   ],
+   "from": [
+    1081,
+    1455
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_01.png",
+   "to": "public/data/reskin/sprites/sticker_front__ac2d0202.webp",
+   "keyed": false,
+   "size": [
+    1610,
+    977
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_02.png",
+   "to": "public/data/reskin/sprites/liner_foam_overhead__c618c477.webp",
+   "keyed": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_03.png",
+   "to": "public/data/reskin/sprites/glue_front_residue__016a4fe6.webp",
+   "keyed": false,
+   "size": [
+    1609,
+    977
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_04.png",
+   "to": "public/data/reskin/sprites/handle_screw_head_rusty__e8fcfd49.webp",
+   "keyed": false,
+   "size": [
+    758,
+    774
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_05.png",
+   "to": "public/data/reskin/sprites/tool_tape__5327f32c.webp",
+   "keyed": false,
+   "size": [
+    468,
+    512
+   ],
+   "from": [
+    1199,
+    1312
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_06.png",
+   "to": "public/data/reskin/sprites/handle_bar_rusty_5__d1f2a075.webp",
+   "keyed": false,
+   "size": [
+    845,
+    45
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_07.png",
+   "to": "public/data/reskin/sprites/handle_bar_rusty_2__6eadc044.webp",
+   "keyed": false,
+   "size": [
+    848,
+    44
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_08.png",
+   "to": "public/data/reskin/sprites/handle_bar_rusty_4__d0d02ca3.webp",
+   "keyed": false,
+   "size": [
+    848,
+    44
+   ],
+   "from": [
+    2172,
+    724
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_09.png",
+   "to": "public/data/reskin/sprites/handle_bar_rusty_3__19e8af65.webp",
+   "keyed": false,
+   "size": [
+    847,
+    44
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_dirt_10.png",
+   "to": "public/data/reskin/sprites/handle_bar_rusty_1__2f992e8c.webp",
+   "keyed": false,
+   "size": [
+    848,
+    43
+   ],
+   "from": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_master.png",
+   "to": "public/data/reskin/sprites/body_front_clean_sidehandle__27b946bc.webp",
+   "keyed": false,
+   "size": [
+    1122,
+    1402
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_01.png",
+   "to": "public/data/reskin/sprites/drawer_face_outline__ba2ad63b.webp",
+   "keyed": false,
+   "size": [
+    863,
+    407
+   ],
+   "from": [
+    1828,
+    860
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_02.png",
+   "to": "public/data/reskin/sprites/tool_wrench__203063fb.webp",
+   "keyed": false,
+   "size": [
+    341,
+    512
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_03.png",
+   "to": "public/data/reskin/sprites/tool_pliers__a924af1a.webp",
+   "keyed": false,
+   "size": [
+    341,
+    512
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_04.png",
+   "to": "public/data/reskin/sprites/tool_hammer__114011f8.webp",
+   "keyed": false,
+   "size": [
+    341,
+    512
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_05.png",
+   "to": "public/data/reskin/sprites/tool_screwdriver__1fb815ba.webp",
+   "keyed": false,
+   "size": [
+    256,
+    512
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_06.png",
+   "to": "public/data/reskin/sprites/tool_knife__16038adb.webp",
+   "keyed": false,
+   "size": [
+    256,
+    512
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_07.png",
+   "to": "public/data/reskin/sprites/d__911a02a2.webp",
+   "keyed": false,
+   "size": [
+    177,
+    512
+   ],
+   "from": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_08.png",
+   "to": "public/data/reskin/sprites/cabinet_cast_shadow__76831508.webp",
+   "keyed": false,
+   "size": [
+    612,
+    111
+   ],
+   "from": [
+    2170,
+    725
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_09.png",
+   "to": "public/data/reskin/sprites/Hand__a5a79ae9.webp",
+   "keyed": false,
+   "size": [
+    170,
+    173
+   ],
+   "from": [
+    1254,
+    1254
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o24_giuong/spine_sew_tear.png",
+   "why": "status failed: The sprite sheet has excess vertical padding and altered sewing piece outlines, so the atlas rectangles do not align."
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_01.png",
+   "why": "status failed: All three renders retained visible floor pixels outside the rug."
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_03.png",
+   "why": "status failed: Missing soap foam after three attempts; kept the closest generated PNG."
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_04.png",
+   "why": "status failed: Missing dense soap foam after three attempts; kept the closest generated PNG."
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_11.png",
+   "why": "status failed: Missing the wet, soiled appearance after three attempts; kept the closest PNG."
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_12.png",
+   "why": "status failed: Missing soap foam after three attempts; kept the version with matching scrub marks."
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_13.png",
+   "why": "status failed: Missing swirled soap foam after three attempts; kept the closest PNG."
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/spine_dirty_water_5ad03717.png",
+   "why": "status failed: The closest version shows foam progression but replaces the dirty water layer with a decorated rug and changes the atlas outlines."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_04.png",
+   "why": "status failed: All attempts replace the bubble and liquid pattern with a full cabinet surface."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_07.png",
+   "why": "status failed: The reference is a dark isolated layer, but all attempts generate a full opaque wardrobe."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_08.png",
+   "why": "status failed: All attempts render a complete wardrobe in place of the dark reference layer."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_12.png",
+   "why": "status failed: The narrow panel is rendered clean and loses the dense encrusted clusters shown in the reference."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_13.png",
+   "why": "status failed: All attempts omit the thick scrubbed foam visible across the reference."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_14.png",
+   "why": "status failed: The output is a clean cabinet and omits the dense white foam covering the reference."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_24.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.66)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_29.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.75)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_30.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.41)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_31.png",
+   "why": "status failed: The closest cleanly isolated result adds a divider across the single inset and moves the handle above its reference position."
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_32.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.41)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_33.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.44)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_34.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.44)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_35.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.41)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_36.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.44)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_37.png",
+   "why": "the original fills the frame (backdrop) but the new picture is a cut-out (0.41)"
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_bg_03.png",
+   "why": "status failed: Cả ba ảnh đều thêm tường đứng làm lệch góc nhìn từ trên xuống của ảnh gốc."
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_05.png",
+   "why": "status failed: Ba lần tạo đều thiếu lớp bột trắng phủ trên ảnh tham chiếu."
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_body_06.png",
+   "why": "status failed: Ba lần tạo đều thiếu hiệu ứng lông ướt sẫm và giọt nước của ảnh tham chiếu."
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_01.png",
+   "why": "status failed: The reference is a shadow mask; all three generations produced a textured plush sprite."
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_02.png",
+   "why": "status failed: The reference is a shadow layer; all three generations produced a textured plush piece."
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_03.png",
+   "why": "status failed: All three generations gave the discarded banana peel a sewn plush finish instead of an organic peel texture."
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_05.png",
+   "why": "status failed: All three generations produced a clean sock; the reference shows dirt and wear."
+  },
+  {
+   "file": "public/reskin/Bedroom/o27_gau_bong/o27_gau_bong_part_07.png",
+   "why": "status failed: All three generations rendered a plush slipper in place of the crumpled transparent debris."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_01.png",
+   "why": "status failed: Ảnh tham chiếu hiển thị mảng xanh, thiếu hình dáng và trạng thái để đối chiếu."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_04.png",
+   "why": "status failed: Bản sạch gần nhất thiếu giọt nước; các bản còn lại thêm mốc và mạng nhện."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_07.png",
+   "why": "status failed: Cả ba ảnh đều thiếu lớp bọt trắng phủ kín điều hòa."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_08.png",
+   "why": "status failed: Cả ba ảnh đều thiếu giọt nước trên vỏ điều hòa."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_body_11.png",
+   "why": "status failed: Thiếu các vệt bọt xoáy trên bề mặt."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_01.png",
+   "why": "status failed: The reference is a shadow mask; all three generations produced the air conditioner body."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_02.png",
+   "why": "status failed: The reference is a shadow mask; all three generations produced the air conditioner body."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_03.png",
+   "why": "status failed: The reference is a shadow mask; all three generations produced the air conditioner body."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_05.png",
+   "why": "status failed: The generated filter is missing the soap foam shown in the reference after three attempts."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_09.png",
+   "why": "status failed: Missing visible water droplets and wet sheen after three attempts."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_10.png",
+   "why": "status failed: The reference is a shadow mask; all three generations produced a physical vent."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_12.png",
+   "why": "status failed: All three generations produced a clean vent; the reference shows discoloration and accumulated grime."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_16.png",
+   "why": "status failed: Missing the soap foam shown in the reference after three attempts."
+  },
+  {
+   "file": "public/reskin/Bedroom/o28_may_dieu_hoa/o28_may_dieu_hoa_part_17.png",
+   "why": "status failed: Missing the scrubbed, soiled layer visible in the reference after three attempts."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_01.png",
+   "why": "status failed: Ba lần tạo đều vẽ nguyên xe thay vì lớp bụi bẩn độc lập."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_02.png",
+   "why": "status failed: Cả ba ảnh đều có nguyên xe và rác ngoài vùng rỉ sét tham chiếu."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_03.png",
+   "why": "status failed: Cả ba ảnh đều vẽ nguyên xe thay vì lớp phủ độc lập."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_04.png",
+   "why": "status failed: Cả ba ảnh đều vẽ xe hoàn chỉnh và thêm chi tiết ngoài vùng lớp phủ."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_05.png",
+   "why": "status failed: Cả ba ảnh đều vẽ nguyên xe thay vì lớp phủ độc lập."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_06.png",
+   "why": "status failed: Cả ba ảnh đều chứa nguyên xe và thêm vật thể ngoài vùng lớp phủ."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_07.png",
+   "why": "status failed: Cả ba bản đều vẽ nguyên xe và thêm rác bên ngoài vùng lớp phủ tham chiếu."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_08.png",
+   "why": "status failed: Cả ba bản đều vẽ nguyên xe và thêm vật thể ngoài vùng lớp phủ."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_09.png",
+   "why": "status failed: Ba bản vẽ nguyên xe và thiếu trạng thái ướt của lớp tham chiếu."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_dirt_10.png",
+   "why": "status failed: All three generations produced a full bicycle instead of the narrow nozzle shown in the reference."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_master.png",
+   "why": "design sheet only (master of a dirty picture)"
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/o19_xe_dap_part_09.png",
+   "why": "status failed: Missing soap lather after three attempts."
+  },
+  {
+   "file": "public/reskin/Garage/o19_xe_dap/spine_bike.png",
+   "why": "status failed: The repaint changes the source silhouette and the placement of details required by the animation."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_01.png",
+   "why": "status failed: Cả ba bản thêm dải thân xe đặc thay cho quầng sáng đèn pha."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_02.png",
+   "why": "status failed: Cả ba bản đều tạo xe sạch thay vì giữ trạng thái bẩn của ảnh tham chiếu."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_04.png",
+   "why": "status failed: Bản tốt nhất giữ trạng thái xe bẩn nhưng thiếu lớp bọt phủ của ảnh tham chiếu."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_05.png",
+   "why": "status failed: Ba bản đều thiếu lớp bọt xà phòng với vệt chà như ảnh tham chiếu."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_07.png",
+   "why": "status failed: Bản tốt nhất giữ kính che băng dính nhưng thêm bóng nền và rêu lá, lệch trạng thái sơn nứt của mẫu."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_22.png",
+   "why": "status failed: The reference displays a blank white layer; all three generations produced a complete car."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_23.png",
+   "why": "status failed: The reference displays a blank white layer; the generated part cannot be matched to its silhouette."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_26.png",
+   "why": "status failed: All three generations replaced the wooden branch with a glossy vehicle trim piece."
+  },
+  {
+   "file": "public/reskin/Garage/o20_o_to/o20_o_to_part_31.png",
+   "why": "status failed: All three generations rendered a solid painted panel in place of the damaged glass shown in the reference."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_11.png",
+   "why": "status failed: The best render added the entire mower over the isolated fabric panel."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_15.png",
+   "why": "status failed: All three renders show the full mower instead of the isolated hex bolt."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_17.png",
+   "why": "status failed: All three renders show the full mower instead of the isolated coil spring."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_19.png",
+   "why": "status failed: All three renders show the full mower instead of the torn fabric bag shell."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_23.png",
+   "why": "status failed: Reference preview has no visible outline. All renders show the full mower and placement could not be verified."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_24.png",
+   "why": "status failed: All three renders show the full mower instead of the isolated dirty filter."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_01.png",
+   "why": "status failed: The reference shows a black layer; all three generations produced a full lawn mower."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_02.png",
+   "why": "status failed: The reference shows a black contact layer; all three generations produced a motor cover."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_04.png",
+   "why": "status failed: The reference shows a black layer; all three generations produced a physical motor cover."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_05.png",
+   "why": "status failed: The reference shows a black layer; all three generations produced a physical motor cover."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_06.png",
+   "why": "status failed: The reference shows a black mask; none of the three generations reproduced that layer."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_07.png",
+   "why": "status failed: The reference shows a black mask; all three generations produced a physical grass bag."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_08.png",
+   "why": "status failed: The reference shows a black layer; all three generations rendered physical mower parts."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_09.png",
+   "why": "status failed: The reference shows a black mask; none of the three generations reproduced that layer."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_10.png",
+   "why": "status failed: The reference shows a black mask; none of the three generations reproduced that layer."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_11.png",
+   "why": "status failed: The reference shows a black mask; all three generations produced a full lawn mower."
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_part_12.png",
+   "why": "status failed: The reference shows a black mask; all three generations produced a full lawn mower."
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_dirt_01.png",
+   "why": "status failed: Generator drew whole rack instead of isolated foam overlay in three attempts."
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_dirt_02.png",
+   "why": "status failed: Generator baked dirt into the original silver rack instead of drawing a separate layer in three attempts."
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/o22_gia_treo_dung_cu_part_01.png",
+   "why": "status failed: Cả ba bản đều tạo tủ sạch và thiếu lớp rêu của ảnh tham chiếu."
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/spine_clear_cobwebs.png",
+   "why": "status failed: The generated atlas replaces semitransparent cobwebs with solid pegboard panels in all three attempts."
+  },
+  {
+   "file": "public/reskin/Garage/o22_gia_treo_dung_cu/spine_climbing_vine.png",
+   "why": "status failed: The atlas adds solid pegboards and tools inside the vine silhouettes after three attempts."
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_05.png",
+   "why": "status failed: All three renders include the full cabinet instead of the five isolated drawer handles."
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_06.png",
+   "why": "status failed: Reference shows only the floor, whereas all three renders added a cabinet."
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_09.png",
+   "why": "status failed: All three renders show the whole tool cabinet instead of the isolated torn liner."
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_body_13.png",
+   "why": "status failed: All three renders added the cabinet to a reference scene that has no cabinet."
+  },
+  {
+   "file": "public/reskin/Garage/o23_tu_do_nghe/o23_tu_do_nghe_part_10.png",
+   "why": "status failed: All three generations produced a clean football; the reference shows cracked and worn leather."
+  }
+ ],
+ "rooms": []
+}

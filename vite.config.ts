@@ -19,6 +19,8 @@ export default defineConfig({
         rmSync(resolve(__dirname, 'dist/rooms'), { recursive: true, force: true });
         // public/reskin: the same for the in-level reskin art (docs/Reskin_ChatGPT.xlsx)
         rmSync(resolve(__dirname, 'dist/reskin'), { recursive: true, force: true });
+        // public/newroom: the drop folder of the new living room art (docs/LivingRoom_New)
+        rmSync(resolve(__dirname, 'dist/newroom'), { recursive: true, force: true });
       },
     },
   ],

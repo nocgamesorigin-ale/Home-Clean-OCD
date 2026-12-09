@@ -1368,30 +1368,209 @@
   },
   {
    "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_master.png",
-   "replaces": null,
-   "src": "public/data/sprites/Layer_2__2fcbe145.webp",
+   "replaces": "ghe_08__dc41cb60",
+   "src": "public/data/sprites/ghe_08__dc41cb60.webp",
    "source": "hc",
    "level": "L_Sofa",
    "object": 2,
    "role": "master",
-   "w": 1024,
-   "h": 1536,
+   "w": 701,
+   "h": 447,
    "pivot": [
     0.5,
     0.5
-   ],
-   "note": "design only (the base picture is not clean)"
+   ]
   },
   {
    "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_01.png",
-   "replaces": "Layer_2__2fcbe145",
-   "src": "public/data/sprites/Layer_2__2fcbe145.webp",
+   "replaces": "ghe_04__d6472a4f",
+   "src": "public/data/sprites/ghe_04__d6472a4f.webp",
    "source": "hc",
    "level": "L_Sofa",
    "object": 2,
    "role": "body",
-   "w": 1024,
-   "h": 1536,
+   "w": 709,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_02.png",
+   "replaces": "ghe_03__4711fb81",
+   "src": "public/data/sprites/ghe_03__4711fb81.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 701,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_03.png",
+   "replaces": "ghe_09__0b985eba",
+   "src": "public/data/sprites/ghe_09__0b985eba.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 701,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_04.png",
+   "replaces": "ghe_12__27b9383b",
+   "src": "public/data/sprites/ghe_12__27b9383b.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 701,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_05.png",
+   "replaces": "ghe_05__c21c81d4",
+   "src": "public/data/sprites/ghe_05__c21c81d4.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 701,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_06.png",
+   "replaces": "ghe_10__72b57478",
+   "src": "public/data/sprites/ghe_10__72b57478.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 701,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_07.png",
+   "replaces": "ghe_15__2be84f73",
+   "src": "public/data/sprites/ghe_15__2be84f73.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 701,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_08.png",
+   "replaces": "ghe_11__f3d8593c",
+   "src": "public/data/sprites/ghe_11__f3d8593c.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 701,
+   "h": 447,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_09.png",
+   "replaces": "ghe_14__bee5312b",
+   "src": "public/data/sprites/ghe_14__bee5312b.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 727,
+   "h": 387,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_10.png",
+   "replaces": "ghe_13__dad8b09b",
+   "src": "public/data/sprites/ghe_13__dad8b09b.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 690,
+   "h": 395,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_11.png",
+   "replaces": "ghe_01__96d2d047",
+   "src": "public/data/sprites/ghe_01__96d2d047.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 706,
+   "h": 379,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_12.png",
+   "replaces": "ghe_03-2__5132e4aa",
+   "src": "public/data/sprites/ghe_03-2__5132e4aa.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 690,
+   "h": 369,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_body_13.png",
+   "replaces": "ghe_02__8704bbd6",
+   "src": "public/data/sprites/ghe_02__8704bbd6.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "body",
+   "w": 690,
+   "h": 368,
    "pivot": [
     0.5,
     0.5
@@ -1399,21 +1578,6 @@
   },
   {
    "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_01.png",
-   "replaces": "Layer_3__432656da",
-   "src": "public/data/sprites/Layer_3__432656da.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 1024,
-   "h": 391,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_02.png",
    "replaces": "shadow__679e2ded",
    "src": "public/data/sprites/shadow__679e2ded.webp",
    "source": "hc",
@@ -1428,217 +1592,7 @@
    ]
   },
   {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_03.png",
-   "replaces": "ghe_04__d6472a4f",
-   "src": "public/data/sprites/ghe_04__d6472a4f.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 709,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_04.png",
-   "replaces": "ghe_03__4711fb81",
-   "src": "public/data/sprites/ghe_03__4711fb81.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_05.png",
-   "replaces": "ghe_08__dc41cb60",
-   "src": "public/data/sprites/ghe_08__dc41cb60.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_06.png",
-   "replaces": "ghe_09__0b985eba",
-   "src": "public/data/sprites/ghe_09__0b985eba.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_07.png",
-   "replaces": "ghe_12__27b9383b",
-   "src": "public/data/sprites/ghe_12__27b9383b.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_08.png",
-   "replaces": "ghe_05__c21c81d4",
-   "src": "public/data/sprites/ghe_05__c21c81d4.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_09.png",
-   "replaces": "ghe_10__72b57478",
-   "src": "public/data/sprites/ghe_10__72b57478.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_10.png",
-   "replaces": "ghe_15__2be84f73",
-   "src": "public/data/sprites/ghe_15__2be84f73.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_11.png",
-   "replaces": "ghe_11__f3d8593c",
-   "src": "public/data/sprites/ghe_11__f3d8593c.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 701,
-   "h": 447,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_12.png",
-   "replaces": "ghe_14__bee5312b",
-   "src": "public/data/sprites/ghe_14__bee5312b.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 727,
-   "h": 387,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_13.png",
-   "replaces": "ghe_13__dad8b09b",
-   "src": "public/data/sprites/ghe_13__dad8b09b.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 690,
-   "h": 395,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_14.png",
-   "replaces": "ghe_01__96d2d047",
-   "src": "public/data/sprites/ghe_01__96d2d047.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 706,
-   "h": 379,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_15.png",
-   "replaces": "ghe_03-2__5132e4aa",
-   "src": "public/data/sprites/ghe_03-2__5132e4aa.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 690,
-   "h": 369,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_16.png",
-   "replaces": "ghe_02__8704bbd6",
-   "src": "public/data/sprites/ghe_02__8704bbd6.webp",
-   "source": "hc",
-   "level": "L_Sofa",
-   "object": 2,
-   "role": "part",
-   "w": 690,
-   "h": 368,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_17.png",
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_02.png",
    "replaces": "ghe_06__50da6bbe",
    "src": "public/data/sprites/ghe_06__50da6bbe.webp",
    "source": "hc",
@@ -1653,7 +1607,7 @@
    ]
   },
   {
-   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_18.png",
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_part_03.png",
    "replaces": "keo__6c981423",
    "src": "public/data/sprites/keo__6c981423.webp",
    "source": "hc",
@@ -1692,6 +1646,36 @@
    "role": "dirt",
    "w": 477,
    "h": 115,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_bg_01.png",
+   "replaces": "Layer_2__2fcbe145",
+   "src": "public/data/sprites/Layer_2__2fcbe145.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "bg",
+   "w": 1024,
+   "h": 1536,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/LivingRoom/o02_ghe_sofa/o02_ghe_sofa_bg_02.png",
+   "replaces": "Layer_3__432656da",
+   "src": "public/data/sprites/Layer_3__432656da.webp",
+   "source": "hc",
+   "level": "L_Sofa",
+   "object": 2,
+   "role": "bg",
+   "w": 1024,
+   "h": 391,
    "pivot": [
     0.5,
     0.5
@@ -1944,66 +1928,6 @@
   },
   {
    "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_04.png",
-   "replaces": "vent_filter_3__1ba99add",
-   "src": "public/data/sprites/vent_filter_3__1ba99add.webp",
-   "source": "hc",
-   "level": "L_HoodVent",
-   "object": 11,
-   "role": "body",
-   "w": 493,
-   "h": 553,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_05.png",
-   "replaces": "vent_filter_2__592e387a",
-   "src": "public/data/sprites/vent_filter_2__592e387a.webp",
-   "source": "hc",
-   "level": "L_HoodVent",
-   "object": 11,
-   "role": "body",
-   "w": 501,
-   "h": 542,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_06.png",
-   "replaces": "vent_clean__73c104f8",
-   "src": "public/data/sprites/vent_clean__73c104f8.webp",
-   "source": "hc",
-   "level": "L_HoodVent",
-   "object": 11,
-   "role": "body",
-   "w": 499,
-   "h": 542,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_07.png",
-   "replaces": "vent_dirty__556ce6e0",
-   "src": "public/data/sprites/vent_dirty__556ce6e0.webp",
-   "source": "hc",
-   "level": "L_HoodVent",
-   "object": 11,
-   "role": "body",
-   "w": 499,
-   "h": 541,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_body_08.png",
    "replaces": "baking_powder__2420ff51",
    "src": "public/data/sprites/baking_powder__2420ff51.webp",
    "source": "hc",
@@ -2139,21 +2063,6 @@
   },
   {
    "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_04.png",
-   "replaces": "vent_wet__37812d5a",
-   "src": "public/data/sprites/vent_wet__37812d5a.webp",
-   "source": "hc",
-   "level": "L_HoodVent",
-   "object": 11,
-   "role": "dirt",
-   "w": 499,
-   "h": 542,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_dirt_05.png",
    "replaces": "vent_soap__be4e63f3",
    "src": "public/data/sprites/vent_soap__be4e63f3.webp",
    "source": "hc",
@@ -2207,6 +2116,81 @@
    "role": "bg",
    "w": 582,
    "h": 1024,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_04.png",
+   "replaces": "vent_filter_3__1ba99add",
+   "src": "public/data/sprites/vent_filter_3__1ba99add.webp",
+   "source": "hc",
+   "level": "L_HoodVent",
+   "object": 11,
+   "role": "bg",
+   "w": 493,
+   "h": 553,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_05.png",
+   "replaces": "vent_filter_2__592e387a",
+   "src": "public/data/sprites/vent_filter_2__592e387a.webp",
+   "source": "hc",
+   "level": "L_HoodVent",
+   "object": 11,
+   "role": "bg",
+   "w": 501,
+   "h": 542,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_06.png",
+   "replaces": "vent_clean__73c104f8",
+   "src": "public/data/sprites/vent_clean__73c104f8.webp",
+   "source": "hc",
+   "level": "L_HoodVent",
+   "object": 11,
+   "role": "bg",
+   "w": 499,
+   "h": 542,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_07.png",
+   "replaces": "vent_wet__37812d5a",
+   "src": "public/data/sprites/vent_wet__37812d5a.webp",
+   "source": "hc",
+   "level": "L_HoodVent",
+   "object": 11,
+   "role": "bg",
+   "w": 499,
+   "h": 542,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o11_may_hut_mui/o11_may_hut_mui_bg_08.png",
+   "replaces": "vent_dirty__556ce6e0",
+   "src": "public/data/sprites/vent_dirty__556ce6e0.webp",
+   "source": "hc",
+   "level": "L_HoodVent",
+   "object": 11,
+   "role": "bg",
+   "w": 499,
+   "h": 541,
    "pivot": [
     0.5,
     0.5
@@ -3221,21 +3205,6 @@
   },
   {
    "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_03.png",
-   "replaces": "tu_02__96009947",
-   "src": "public/data/sprites/tu_02__96009947.webp",
-   "source": "hc",
-   "level": "L_SinkCabinet",
-   "object": 8,
-   "role": "body",
-   "w": 1023,
-   "h": 585,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_04.png",
    "replaces": "kitchen_cabinet_3__e546b252",
    "src": "public/data/sprites/kitchen_cabinet_3__e546b252.webp",
    "source": "hc",
@@ -3250,22 +3219,7 @@
    ]
   },
   {
-   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_05.png",
-   "replaces": "kitchen_cabinet_2__2760a590",
-   "src": "public/data/sprites/kitchen_cabinet_2__2760a590.webp",
-   "source": "hc",
-   "level": "L_SinkCabinet",
-   "object": 8,
-   "role": "body",
-   "w": 852,
-   "h": 484,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_06.png",
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_body_04.png",
    "replaces": "window__96073db2",
    "src": "public/data/sprites/window__96073db2.webp",
    "source": "hc",
@@ -3679,6 +3633,36 @@
    "role": "dirt",
    "w": 211,
    "h": 256,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_bg_01.png",
+   "replaces": "tu_02__96009947",
+   "src": "public/data/sprites/tu_02__96009947.webp",
+   "source": "hc",
+   "level": "L_SinkCabinet",
+   "object": 8,
+   "role": "bg",
+   "w": 1023,
+   "h": 585,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Kitchen/o08_tu_bep_ben_duoi/o08_tu_bep_ben_duoi_bg_02.png",
+   "replaces": "kitchen_cabinet_2__2760a590",
+   "src": "public/data/sprites/kitchen_cabinet_2__2760a590.webp",
+   "source": "hc",
+   "level": "L_SinkCabinet",
+   "object": 8,
+   "role": "bg",
+   "w": 852,
+   "h": 484,
    "pivot": [
     0.5,
     0.5
@@ -4260,14 +4244,14 @@
   },
   {
    "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_master.png",
-   "replaces": "mat_na_05__ec4472ba",
-   "src": "public/data/sprites/mat_na_05__ec4472ba.webp",
+   "replaces": "mat_na_04__5b51b70a",
+   "src": "public/data/sprites/mat_na_04__5b51b70a.webp",
    "source": "hc",
    "level": "L_VentilationFan_Reskin",
    "object": 16,
    "role": "master",
    "w": 605,
-   "h": 596,
+   "h": 587,
    "pivot": [
     0.5,
     0.5
@@ -4320,21 +4304,6 @@
   },
   {
    "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_04.png",
-   "replaces": "mat_na_01__ac44d0d6",
-   "src": "public/data/sprites/mat_na_01__ac44d0d6.webp",
-   "source": "hc",
-   "level": "L_VentilationFan_Reskin",
-   "object": 16,
-   "role": "body",
-   "w": 605,
-   "h": 596,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_05.png",
    "replaces": "mat_na_06__f76d6340",
    "src": "public/data/sprites/mat_na_06__f76d6340.webp",
    "source": "hc",
@@ -4349,22 +4318,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_06.png",
-   "replaces": "mat_na_04__5b51b70a",
-   "src": "public/data/sprites/mat_na_04__5b51b70a.webp",
-   "source": "hc",
-   "level": "L_VentilationFan_Reskin",
-   "object": 16,
-   "role": "body",
-   "w": 605,
-   "h": 587,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_07.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_05.png",
    "replaces": "khung__cd87fe08",
    "src": "public/data/sprites/khung__cd87fe08.webp",
    "source": "hc",
@@ -4379,7 +4333,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_08.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_06.png",
    "replaces": "khung_quat__94a63761",
    "src": "public/data/sprites/khung_quat__94a63761.webp",
    "source": "hc",
@@ -4394,7 +4348,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_09.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_07.png",
    "replaces": "engine_02__bdef26a1",
    "src": "public/data/sprites/engine_02__bdef26a1.webp",
    "source": "hc",
@@ -4409,7 +4363,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_10.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_08.png",
    "replaces": "engine_01__ccd4b996",
    "src": "public/data/sprites/engine_01__ccd4b996.webp",
    "source": "hc",
@@ -4424,7 +4378,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_11.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_09.png",
    "replaces": "engine_04__b1c599d5",
    "src": "public/data/sprites/engine_04__b1c599d5.webp",
    "source": "hc",
@@ -4439,7 +4393,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_12.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_10.png",
    "replaces": "giot_nuoc_01__0d23fe32",
    "src": "public/data/sprites/giot_nuoc_01__0d23fe32.webp",
    "source": "hc",
@@ -4454,7 +4408,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_13.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_11.png",
    "replaces": "quat_01__62bfb5ab",
    "src": "public/data/sprites/quat_01__62bfb5ab.webp",
    "source": "hc",
@@ -4469,7 +4423,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_14.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_12.png",
    "replaces": "quat_02__2f9c1583",
    "src": "public/data/sprites/quat_02__2f9c1583.webp",
    "source": "hc",
@@ -4484,7 +4438,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_15.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_13.png",
    "replaces": "quat_04__c442fc5a",
    "src": "public/data/sprites/quat_04__c442fc5a.webp",
    "source": "hc",
@@ -4499,7 +4453,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_16.png",
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_body_14.png",
    "replaces": "quat_03__7a083ede",
    "src": "public/data/sprites/quat_03__7a083ede.webp",
    "source": "hc",
@@ -4688,6 +4642,36 @@
    "role": "bg",
    "w": 1024,
    "h": 1536,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_bg_05.png",
+   "replaces": "mat_na_01__ac44d0d6",
+   "src": "public/data/sprites/mat_na_01__ac44d0d6.webp",
+   "source": "hc",
+   "level": "L_VentilationFan_Reskin",
+   "object": 16,
+   "role": "bg",
+   "w": 605,
+   "h": 596,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o16_quat_gio/o16_quat_gio_bg_06.png",
+   "replaces": "mat_na_05__ec4472ba",
+   "src": "public/data/sprites/mat_na_05__ec4472ba.webp",
+   "source": "hc",
+   "level": "L_VentilationFan_Reskin",
+   "object": 16,
+   "role": "bg",
+   "w": 605,
+   "h": 596,
    "pivot": [
     0.5,
     0.5
@@ -5481,14 +5465,14 @@
   },
   {
    "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_master.png",
-   "replaces": "bon_tam_sach__c916b8d9",
-   "src": "public/data/sprites/bon_tam_sach__c916b8d9.webp",
+   "replaces": "bon_tam_sach__8df8a9e0",
+   "src": "public/data/sprites/bon_tam_sach__8df8a9e0.webp",
    "source": "hc",
    "level": "L_Bathtub_Reskin",
    "object": 13,
    "role": "master",
-   "w": 1024,
-   "h": 456,
+   "w": 902,
+   "h": 791,
    "pivot": [
     0.5,
     0.5
@@ -5519,21 +5503,6 @@
    "role": "body",
    "w": 808,
    "h": 1007,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_body_03.png",
-   "replaces": "bon_tam_sach__8df8a9e0",
-   "src": "public/data/sprites/bon_tam_sach__8df8a9e0.webp",
-   "source": "hc",
-   "level": "L_Bathtub_Reskin",
-   "object": 13,
-   "role": "body",
-   "w": 902,
-   "h": 791,
    "pivot": [
     0.5,
     0.5
@@ -5834,6 +5803,21 @@
    "role": "bg",
    "w": 683,
    "h": 1024,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Bathroom/o13_bon_tam/o13_bon_tam_bg_02.png",
+   "replaces": "bon_tam_sach__c916b8d9",
+   "src": "public/data/sprites/bon_tam_sach__c916b8d9.webp",
+   "source": "hc",
+   "level": "L_Bathtub_Reskin",
+   "object": 13,
+   "role": "bg",
+   "w": 1024,
+   "h": 456,
    "pivot": [
     0.5,
     0.5
@@ -7955,12 +7939,27 @@
   },
   {
    "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_master.png",
+   "replaces": "body_service_clean__e164b978",
+   "src": "public/data/sprites/body_service_clean__e164b978.webp",
+   "source": "cpo",
+   "level": "C_48",
+   "object": 21,
+   "role": "master",
+   "w": 1122,
+   "h": 1402,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_01.png",
    "replaces": "grip_new__8c4ceb68",
    "src": "public/data/sprites/grip_new__8c4ceb68.webp",
    "source": "cpo",
    "level": "C_48",
    "object": 21,
-   "role": "master",
+   "role": "body",
    "w": 1774,
    "h": 887,
    "pivot": [
@@ -7969,7 +7968,7 @@
    ]
   },
   {
-   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_01.png",
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_02.png",
    "replaces": "tray__efa86192",
    "src": "public/data/sprites/tray__efa86192.webp",
    "source": "cpo",
@@ -7984,7 +7983,7 @@
    ]
   },
   {
-   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_02.png",
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_03.png",
    "replaces": "tray_front__2ccb3452",
    "src": "public/data/sprites/tray_front__2ccb3452.webp",
    "source": "cpo",
@@ -7999,7 +7998,7 @@
    ]
   },
   {
-   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_03.png",
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_04.png",
    "replaces": "filter_cover__ff868f9a",
    "src": "public/data/sprites/filter_cover__ff868f9a.webp",
    "source": "cpo",
@@ -8014,7 +8013,7 @@
    ]
   },
   {
-   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_04.png",
+   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_05.png",
    "replaces": "filter_cover_ph__48a4c366",
    "src": "public/data/sprites/filter_cover_ph__48a4c366.webp",
    "source": "cpo",
@@ -8023,21 +8022,6 @@
    "role": "body",
    "w": 1312,
    "h": 1199,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Garage/o21_may_cat_co/o21_may_cat_co_body_05.png",
-   "replaces": "body_service_clean__e164b978",
-   "src": "public/data/sprites/body_service_clean__e164b978.webp",
-   "source": "cpo",
-   "level": "C_48",
-   "object": 21,
-   "role": "body",
-   "w": 1122,
-   "h": 1402,
    "pivot": [
     0.5,
     0.5
@@ -9878,28 +9862,12 @@
   },
   {
    "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_master.png",
-   "replaces": null,
-   "src": "public/data/sprites/Layer_2__2fcbe145.webp",
-   "source": "hc",
-   "level": "L_Wardrobe_Bedroom",
-   "object": 26,
-   "role": "master",
-   "w": 1024,
-   "h": 1536,
-   "pivot": [
-    0.5,
-    0.5
-   ],
-   "note": "design only (the base picture is not clean)"
-  },
-  {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_01.png",
    "replaces": "wardrobe_clean_close__706cf4fc",
    "src": "public/data/sprites/wardrobe_clean_close__706cf4fc.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "master",
    "w": 594,
    "h": 891,
    "pivot": [
@@ -9908,13 +9876,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_02.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_01.png",
    "replaces": "wardrobe_clean__16435ca4",
    "src": "public/data/sprites/wardrobe_clean__16435ca4.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 594,
    "h": 891,
    "pivot": [
@@ -9923,13 +9891,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_03.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_02.png",
    "replaces": "back_wardrobe_clean__5e393cce",
    "src": "public/data/sprites/back_wardrobe_clean__5e393cce.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 594,
    "h": 891,
    "pivot": [
@@ -9938,13 +9906,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_04.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_03.png",
    "replaces": "back_wardrobe_wood_alcohol__28325d05",
    "src": "public/data/sprites/back_wardrobe_wood_alcohol__28325d05.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 594,
    "h": 891,
    "pivot": [
@@ -9953,13 +9921,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_05.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_04.png",
    "replaces": "back_wardrobe_spray__61fff0d8",
    "src": "public/data/sprites/back_wardrobe_spray__61fff0d8.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 594,
    "h": 891,
    "pivot": [
@@ -9968,13 +9936,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_06.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_05.png",
    "replaces": "option_2__6ac916cf",
    "src": "public/data/sprites/option_2__6ac916cf.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 587,
    "h": 875,
    "pivot": [
@@ -9983,13 +9951,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_07.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_06.png",
    "replaces": "Layer_4_copy__f33f5247",
    "src": "public/data/sprites/Layer_4_copy__f33f5247.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 485,
    "h": 1032,
    "pivot": [
@@ -9998,13 +9966,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_08.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_07.png",
    "replaces": "Layer_49__cb261bda",
    "src": "public/data/sprites/Layer_49__cb261bda.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 547,
    "h": 904,
    "pivot": [
@@ -10013,13 +9981,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_09.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_08.png",
    "replaces": "option_1__f222e3d7",
    "src": "public/data/sprites/option_1__f222e3d7.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 546,
    "h": 891,
    "pivot": [
@@ -10028,13 +9996,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_10.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_09.png",
    "replaces": "Layer_29__afbf4fda",
    "src": "public/data/sprites/Layer_29__afbf4fda.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 478,
    "h": 1004,
    "pivot": [
@@ -10043,13 +10011,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_11.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_10.png",
    "replaces": "option_3__9b7fd0e8",
    "src": "public/data/sprites/option_3__9b7fd0e8.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 526,
    "h": 880,
    "pivot": [
@@ -10058,13 +10026,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_12.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_11.png",
    "replaces": "Layer_43__e9163b43",
    "src": "public/data/sprites/Layer_43__e9163b43.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 444,
    "h": 1036,
    "pivot": [
@@ -10073,13 +10041,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_13.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_12.png",
    "replaces": "Layer_40__ce80e42e",
    "src": "public/data/sprites/Layer_40__ce80e42e.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 431,
    "h": 1032,
    "pivot": [
@@ -10088,13 +10056,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_14.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_13.png",
    "replaces": "Layer_39__b8c9b1f9",
    "src": "public/data/sprites/Layer_39__b8c9b1f9.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 427,
    "h": 1032,
    "pivot": [
@@ -10103,13 +10071,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_15.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_14.png",
    "replaces": "Layer_41__a23ab4df",
    "src": "public/data/sprites/Layer_41__a23ab4df.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 418,
    "h": 1016,
    "pivot": [
@@ -10118,13 +10086,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_16.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_15.png",
    "replaces": "Layer_22__6fb7d088",
    "src": "public/data/sprites/Layer_22__6fb7d088.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 415,
    "h": 1021,
    "pivot": [
@@ -10133,13 +10101,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_17.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_16.png",
    "replaces": "Layer_46__5754a38c",
    "src": "public/data/sprites/Layer_46__5754a38c.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 415,
    "h": 1019,
    "pivot": [
@@ -10148,13 +10116,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_18.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_17.png",
    "replaces": "Layer_37__1f8b7f75",
    "src": "public/data/sprites/Layer_37__1f8b7f75.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 416,
    "h": 1016,
    "pivot": [
@@ -10163,13 +10131,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_19.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_18.png",
    "replaces": "Layer_50__153ead7a",
    "src": "public/data/sprites/Layer_50__153ead7a.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 416,
    "h": 1016,
    "pivot": [
@@ -10178,13 +10146,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_20.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_19.png",
    "replaces": "Layer_15__a0ab1a55",
    "src": "public/data/sprites/Layer_15__a0ab1a55.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 416,
    "h": 1016,
    "pivot": [
@@ -10193,13 +10161,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_21.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_20.png",
    "replaces": "Layer_38__cf93c911",
    "src": "public/data/sprites/Layer_38__cf93c911.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 416,
    "h": 1016,
    "pivot": [
@@ -10208,13 +10176,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_22.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_21.png",
    "replaces": "Layer_17__2bd3b998",
    "src": "public/data/sprites/Layer_17__2bd3b998.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 416,
    "h": 1016,
    "pivot": [
@@ -10223,13 +10191,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_23.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_22.png",
    "replaces": "Layer_21__34c1ccf8",
    "src": "public/data/sprites/Layer_21__34c1ccf8.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 415,
    "h": 1017,
    "pivot": [
@@ -10238,28 +10206,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_24.png",
-   "replaces": "Layer_27__a1534e14",
-   "src": "public/data/sprites/Layer_27__a1534e14.webp",
-   "source": "hc",
-   "level": "L_Wardrobe_Bedroom",
-   "object": 26,
-   "role": "part",
-   "w": 411,
-   "h": 996,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_25.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_23.png",
    "replaces": "r_door_dirty__022094e0",
    "src": "public/data/sprites/r_door_dirty__022094e0.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 301,
    "h": 724,
    "pivot": [
@@ -10268,13 +10221,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_26.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_24.png",
    "replaces": "r_door_wood_alcohol__ff889d8d",
    "src": "public/data/sprites/r_door_wood_alcohol__ff889d8d.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 301,
    "h": 724,
    "pivot": [
@@ -10283,13 +10236,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_27.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_25.png",
    "replaces": "l_door_dirty__466ced1f",
    "src": "public/data/sprites/l_door_dirty__466ced1f.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 301,
    "h": 723,
    "pivot": [
@@ -10298,13 +10251,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_28.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_26.png",
    "replaces": "l_door_wood_alcohol__98f72144",
    "src": "public/data/sprites/l_door_wood_alcohol__98f72144.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 301,
    "h": 723,
    "pivot": [
@@ -10313,13 +10266,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_29.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_27.png",
    "replaces": "Layer_59__3061072c",
    "src": "public/data/sprites/Layer_59__3061072c.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 891,
    "pivot": [
@@ -10328,13 +10281,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_30.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_28.png",
    "replaces": "Layer_51__0ce2f894",
    "src": "public/data/sprites/Layer_51__0ce2f894.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 891,
    "pivot": [
@@ -10343,13 +10296,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_31.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_29.png",
    "replaces": "Layer_53__fb2d8efc",
    "src": "public/data/sprites/Layer_53__fb2d8efc.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 891,
    "pivot": [
@@ -10358,13 +10311,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_32.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_30.png",
    "replaces": "Layer_55__804ee86a",
    "src": "public/data/sprites/Layer_55__804ee86a.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 891,
    "pivot": [
@@ -10373,13 +10326,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_33.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_31.png",
    "replaces": "Layer_57__861be29c",
    "src": "public/data/sprites/Layer_57__861be29c.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 891,
    "pivot": [
@@ -10388,13 +10341,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_34.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_32.png",
    "replaces": "Layer_52__c703326f",
    "src": "public/data/sprites/Layer_52__c703326f.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 890,
    "pivot": [
@@ -10403,13 +10356,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_35.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_33.png",
    "replaces": "Layer_54__facf78cc",
    "src": "public/data/sprites/Layer_54__facf78cc.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 890,
    "pivot": [
@@ -10418,13 +10371,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_36.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_34.png",
    "replaces": "Layer_56__379a8cb8",
    "src": "public/data/sprites/Layer_56__379a8cb8.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 890,
    "pivot": [
@@ -10433,13 +10386,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_37.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_35.png",
    "replaces": "Layer_58__c3742dce",
    "src": "public/data/sprites/Layer_58__c3742dce.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 226,
    "h": 890,
    "pivot": [
@@ -10448,13 +10401,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_38.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_body_36.png",
    "replaces": "Layer_7__181edc81",
    "src": "public/data/sprites/Layer_7__181edc81.webp",
    "source": "hc",
    "level": "L_Wardrobe_Bedroom",
    "object": 26,
-   "role": "part",
+   "role": "body",
    "w": 335,
    "h": 580,
    "pivot": [
@@ -10463,7 +10416,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_39.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_01.png",
    "replaces": "Layer_5__d47054b3",
    "src": "public/data/sprites/Layer_5__d47054b3.webp",
    "source": "hc",
@@ -10478,7 +10431,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_40.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_02.png",
    "replaces": "Layer_6__8320fa4b",
    "src": "public/data/sprites/Layer_6__8320fa4b.webp",
    "source": "hc",
@@ -10493,7 +10446,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_41.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_03.png",
    "replaces": "door_clean__fc6fd631",
    "src": "public/data/sprites/door_clean__fc6fd631.webp",
    "source": "hc",
@@ -10508,7 +10461,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_42.png",
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_part_04.png",
    "replaces": "Layer_25__a3136b59",
    "src": "public/data/sprites/Layer_25__a3136b59.webp",
    "source": "hc",
@@ -10568,6 +10521,21 @@
    ]
   },
   {
+   "file": "public/reskin/Bedroom/o26_tu_quan_ao/o26_tu_quan_ao_bg_02.png",
+   "replaces": "Layer_27__a1534e14",
+   "src": "public/data/sprites/Layer_27__a1534e14.webp",
+   "source": "hc",
+   "level": "L_Wardrobe_Bedroom",
+   "object": 26,
+   "role": "bg",
+   "w": 411,
+   "h": 996,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
    "file": "public/reskin/Tools/spine/spine_turn_the_screwdriver.png",
    "replaces": "Turn_the_screwdriver_skel__Turn_the_screwdriver",
    "src": "public/data/spine/Turn_the_screwdriver_skel__Turn_the_screwdriver.webp",
@@ -10581,88 +10549,12 @@
   },
   {
    "file": "public/reskin/Bedroom/o25_tham/o25_tham_master.png",
-   "replaces": null,
-   "src": "public/data/sprites/Layer_10__0055ab57.webp",
-   "source": "hc",
-   "level": "L_Carpet",
-   "object": 25,
-   "role": "master",
-   "w": 1024,
-   "h": 1536,
-   "pivot": [
-    0.5,
-    0.5
-   ],
-   "note": "design only (the base picture is not clean)"
-  },
-  {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_01.png",
-   "replaces": "Layer_10__0055ab57",
-   "src": "public/data/sprites/Layer_10__0055ab57.webp",
-   "source": "hc",
-   "level": "L_Carpet",
-   "object": 25,
-   "role": "body",
-   "w": 1024,
-   "h": 1536,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_01.png",
-   "replaces": "Layer_32__847d6ac1",
-   "src": "public/data/sprites/Layer_32__847d6ac1.webp",
-   "source": "hc",
-   "level": "L_Carpet",
-   "object": 25,
-   "role": "part",
-   "w": 700,
-   "h": 713,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_02.png",
-   "replaces": "Layer_34__5b05b3b5",
-   "src": "public/data/sprites/Layer_34__5b05b3b5.webp",
-   "source": "hc",
-   "level": "L_Carpet",
-   "object": 25,
-   "role": "part",
-   "w": 662,
-   "h": 692,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_03.png",
-   "replaces": "Layer_27__fde474f7",
-   "src": "public/data/sprites/Layer_27__fde474f7.webp",
-   "source": "hc",
-   "level": "L_Carpet",
-   "object": 25,
-   "role": "part",
-   "w": 772,
-   "h": 482,
-   "pivot": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_04.png",
    "replaces": "Layer_17__b486895f",
    "src": "public/data/sprites/Layer_17__b486895f.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "master",
    "w": 771,
    "h": 475,
    "pivot": [
@@ -10671,13 +10563,58 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_05.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_01.png",
+   "replaces": "Layer_32__847d6ac1",
+   "src": "public/data/sprites/Layer_32__847d6ac1.webp",
+   "source": "hc",
+   "level": "L_Carpet",
+   "object": 25,
+   "role": "body",
+   "w": 700,
+   "h": 713,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_02.png",
+   "replaces": "Layer_34__5b05b3b5",
+   "src": "public/data/sprites/Layer_34__5b05b3b5.webp",
+   "source": "hc",
+   "level": "L_Carpet",
+   "object": 25,
+   "role": "body",
+   "w": 662,
+   "h": 692,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_03.png",
+   "replaces": "Layer_27__fde474f7",
+   "src": "public/data/sprites/Layer_27__fde474f7.webp",
+   "source": "hc",
+   "level": "L_Carpet",
+   "object": 25,
+   "role": "body",
+   "w": 772,
+   "h": 482,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_04.png",
    "replaces": "Layer_15__831629c6",
    "src": "public/data/sprites/Layer_15__831629c6.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10686,13 +10623,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_06.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_05.png",
    "replaces": "Layer_21__80b1c385",
    "src": "public/data/sprites/Layer_21__80b1c385.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10701,13 +10638,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_07.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_06.png",
    "replaces": "Layer_11__3cb0d3d4",
    "src": "public/data/sprites/Layer_11__3cb0d3d4.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10716,13 +10653,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_08.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_07.png",
    "replaces": "Layer_31__783265ff",
    "src": "public/data/sprites/Layer_31__783265ff.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10731,13 +10668,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_09.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_08.png",
    "replaces": "Layer_30__7c75ea42",
    "src": "public/data/sprites/Layer_30__7c75ea42.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10746,13 +10683,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_10.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_09.png",
    "replaces": "Layer_14__be543f7b",
    "src": "public/data/sprites/Layer_14__be543f7b.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10761,13 +10698,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_11.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_10.png",
    "replaces": "Layer_16__1b1442ee",
    "src": "public/data/sprites/Layer_16__1b1442ee.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10776,13 +10713,13 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_12.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_11.png",
    "replaces": "Layer_18__49550f3b",
    "src": "public/data/sprites/Layer_18__49550f3b.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
    "pivot": [
@@ -10791,15 +10728,30 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o25_tham/o25_tham_part_13.png",
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_body_12.png",
    "replaces": "Layer_23__67a69321",
    "src": "public/data/sprites/Layer_23__67a69321.webp",
    "source": "hc",
    "level": "L_Carpet",
    "object": 25,
-   "role": "part",
+   "role": "body",
    "w": 768,
    "h": 471,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "public/reskin/Bedroom/o25_tham/o25_tham_bg_01.png",
+   "replaces": "Layer_10__0055ab57",
+   "src": "public/data/sprites/Layer_10__0055ab57.webp",
+   "source": "hc",
+   "level": "L_Carpet",
+   "object": 25,
+   "role": "bg",
+   "w": 1024,
+   "h": 1536,
    "pivot": [
     0.5,
     0.5
@@ -10819,28 +10771,12 @@
   },
   {
    "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_master.png",
-   "replaces": null,
-   "src": "public/data/sprites/Layer_2__2fcbe145.webp",
-   "source": "hc",
-   "level": "L_Bed_New",
-   "object": 24,
-   "role": "master",
-   "w": 1024,
-   "h": 1536,
-   "pivot": [
-    0.5,
-    0.5
-   ],
-   "note": "design only (the base picture is not clean)"
-  },
-  {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_01.png",
    "replaces": "giuong_15__9829e552",
    "src": "public/data/sprites/giuong_15__9829e552.webp",
    "source": "hc",
    "level": "L_Bed_New",
    "object": 24,
-   "role": "body",
+   "role": "master",
    "w": 836,
    "h": 769,
    "pivot": [
@@ -10849,7 +10785,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_02.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_01.png",
    "replaces": "giuong_14__16a3cf7f",
    "src": "public/data/sprites/giuong_14__16a3cf7f.webp",
    "source": "hc",
@@ -10864,7 +10800,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_03.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_02.png",
    "replaces": "giuong_16__91f7c753",
    "src": "public/data/sprites/giuong_16__91f7c753.webp",
    "source": "hc",
@@ -10879,7 +10815,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_04.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_03.png",
    "replaces": "giuong_08__845e02dd",
    "src": "public/data/sprites/giuong_08__845e02dd.webp",
    "source": "hc",
@@ -10894,7 +10830,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_05.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_04.png",
    "replaces": "giuong_10__fadaed8a",
    "src": "public/data/sprites/giuong_10__fadaed8a.webp",
    "source": "hc",
@@ -10909,7 +10845,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_06.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_05.png",
    "replaces": "giuong_03__f76f7874",
    "src": "public/data/sprites/giuong_03__f76f7874.webp",
    "source": "hc",
@@ -10924,7 +10860,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_07.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_06.png",
    "replaces": "giuong_07__600975d6",
    "src": "public/data/sprites/giuong_07__600975d6.webp",
    "source": "hc",
@@ -10939,7 +10875,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_08.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_07.png",
    "replaces": "giuong_02__a8b88b3b",
    "src": "public/data/sprites/giuong_02__a8b88b3b.webp",
    "source": "hc",
@@ -10954,7 +10890,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_09.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_08.png",
    "replaces": "giuong_11__7d0411ec",
    "src": "public/data/sprites/giuong_11__7d0411ec.webp",
    "source": "hc",
@@ -10969,7 +10905,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_10.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_09.png",
    "replaces": "giuong_06__721fb659",
    "src": "public/data/sprites/giuong_06__721fb659.webp",
    "source": "hc",
@@ -10984,7 +10920,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_11.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_10.png",
    "replaces": "giuong_04__368f18da",
    "src": "public/data/sprites/giuong_04__368f18da.webp",
    "source": "hc",
@@ -10999,7 +10935,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_12.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_11.png",
    "replaces": "giuong_05__7ba29930",
    "src": "public/data/sprites/giuong_05__7ba29930.webp",
    "source": "hc",
@@ -11014,7 +10950,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_13.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_12.png",
    "replaces": "giuong_12__9cc45c8f",
    "src": "public/data/sprites/giuong_12__9cc45c8f.webp",
    "source": "hc",
@@ -11029,7 +10965,7 @@
    ]
   },
   {
-   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_14.png",
+   "file": "public/reskin/Bedroom/o24_giuong/o24_giuong_body_13.png",
    "replaces": "giuong_13__07b13808",
    "src": "public/data/sprites/giuong_13__07b13808.webp",
    "source": "hc",

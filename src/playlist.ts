@@ -1,6 +1,8 @@
 // Play order of the design sheet "Item + Step": rooms and their objects, each one taken from
 // this game (src "hc", a level file) or from the Cleaning-OCD game copied into /ocd (src "ocd",
 // its level id). public/ocd/js/playlist.js reads the same file and progress key.
+import { ocdSrc, reskinReady, spriteSrc } from './engine/reskin';
+
 const BASE = import.meta.env.BASE_URL;
 
 /** A picture: 'h:<sprite key>' (data/sprites), 'o:<file>' (the Cleaning-OCD copy) or 'r:<room>/<file>'
@@ -73,9 +75,10 @@ try {
 }
 
 export const picUrl = (p: Pic): string =>
-  p.startsWith('o:') ? `${BASE}ocd/assets/sp/${p.slice(2)}` : p.startsWith('r:') ? `${BASE}data/rooms/${p.slice(2)}` : `${BASE}data/sprites/${p.replace(/^h:/, '')}.webp`;
+  p.startsWith('o:') ? ocdSrc(p.slice(2)) : p.startsWith('r:') ? `${BASE}data/rooms/${p.slice(2)}` : spriteSrc(p.replace(/^h:/, ''));
 
 export async function loadPlaylist(): Promise<PRoom[]> {
+  await reskinReady;
   const r = await fetch(BASE + 'data/playlist.json');
   if (!r.ok) throw new Error('playlist.json');
   const rooms = ((await r.json()) as { rooms: PRoom[] }).rooms;

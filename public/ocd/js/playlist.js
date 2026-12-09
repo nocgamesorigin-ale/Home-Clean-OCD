@@ -18,7 +18,10 @@ const PL = {
   ready: null,
   /** a room picture ('h:' sprite key, 'o:' this game's sprite, 'r:' room art) as a URL from /ocd/ */
   pic(p) {
-    return p.startsWith('o:') ? 'assets/sp/' + p.slice(2) : p.startsWith('r:') ? '../data/rooms/' + p.slice(2) : '../data/sprites/' + p.replace(/^h:/, '') + '.webp';
+    if (p.startsWith('o:')) return spPath(p.slice(2));
+    if (p.startsWith('r:')) return '../data/rooms/' + p.slice(2);
+    const k = p.replace(/^h:/, '');
+    return RESKIN.sprites.has(k) ? '../data/reskin/sprites/' + k + '.webp' : '../data/sprites/' + k + '.webp';
   },
   /** Every clean look of the object (skin 1 = its clean picture), as in src/playlist.ts skinsOf. */
   skins() {

@@ -49,6 +49,17 @@ exported to JSON and replayed by a small runtime that implements the game's own 
   The work is split into 4 people: three with two rooms each (all their objects, room art and animation,
   `ROOM_GROUPS`) + one for every tool (`make_plan`), ordered in phases 1–6 (animation last), with no input made by someone else.
   Each person: `docs/reskin_team/<person>/` = Reskin.xlsx + tasks.json + CODEX.md (for a Codex agent).
+  Big fully opaque pictures (wall + floor) are backdrops, never the master: `tools/reskin_opaque.py` (venv, Pillow)
+  writes `docs/reskin/opaque.json`; wrong automatic masters are fixed by hand in `MASTER_BASE`.
+  The team's art goes into the game with `tools/reskin_import.py` (venv with Pillow: `../.venv-reskin`):
+  done jobs are checked, keyed (magenta), cut to the original aspect, scaled to the original size and
+  saved in `public/data/reskin/` (sprites/, ocd/, spine/) + `manifest.json`; `src/engine/reskin.ts` and
+  `public/ocd/js/core.js` (`RESKIN`) prefer those pictures, `?reskin=0` shows the originals. Room art is
+  copied to `public/rooms/` (old copies in `public/rooms/_old/`) then `node tools/rooms-import.mjs <Room>`
+  (one room per run). The new living room (levels `C_N01..06`, `tools/newroom_*.py`, `docs/LivingRoom_New/`) is on the
+  branch `phong-khach-moi`; main keeps the old LivingRoom. Persons 1–3 used the first map: `docs/reskin/reskin_map_v1.json`
+  (person 1 imported 2026-12-07, its old-LivingRoom room art included); person 4 (tools) used the current map (2026-12-08).
+  Report: `docs/reskin/import_report.json`; what is still missing: `docs/reskin_missing/`.
 - Feel rules shared by both games: a cleaning step completes at 85% (`AUTO_DONE` in runtime.ts,
   `ENOUGH` / `needOf` in `public/ocd/js/steps.js` for many-object steps: blow, scrape, vacuum); a done
   cleaning step plays `Success_Short` + sparkle + a praise word (`rt.onStepDone` → `praise()` in main.ts);

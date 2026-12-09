@@ -1,10 +1,18 @@
 // ===== Core: math, tweens, assets, audio =====
 'use strict';
 const A = 'assets/';
+// Reskin art made by the team (tools/reskin_import.py): pictures listed in ../data/reskin/manifest.json
+// replace the originals; ?reskin=0 shows the originals.
+const RESKIN = { sprites: new Set(), ocd: new Set() };
+RESKIN.ready = new URLSearchParams(location.search).get('reskin') === '0' ? Promise.resolve() :
+  fetch('../data/reskin/manifest.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(m => {
+    RESKIN.sprites = new Set(m.sprites || []); RESKIN.ocd = new Set(m.ocd || []);
+  }).catch(() => { });
+const spPath = f => RESKIN.ocd.has(f) ? '../data/reskin/ocd/' + f : A + 'sp/' + f;
 const G = {
   time: 0, dt: 0, tweens: [], frameWaiters: [], gen: 0,
   sprites: null, spines: null, so: null, audioMap: null,
-  muted: false, vib: true,
+  muted: (() => { try { return localStorage.getItem('sound.off') === '1'; } catch (e) { return false; } })(), vib: true,
 };
 
 // ---------- math ----------
@@ -83,7 +91,8 @@ const spriteImg = new Map(); // guid -> HTMLImageElement
 async function loadSprite(g) {
   if (!g || spriteImg.has(g)) return;
   const s = G.sprites[g]; if (!s) return;
-  const im = await loadImg(A + 'sp/' + s.f);
+  await RESKIN.ready;
+  const im = await loadImg(spPath(s.f));
   spriteImg.set(g, im);
 }
 const getJSON = u => fetch(u).then(r => r.json());
@@ -128,6 +137,6 @@ const Audio2 = {
     const g = this.ctx.createGain(); g.gain.value = G.muted ? 0 : 0.25; s.connect(g).connect(this.ctx.destination); s.start();
     this.bgm = g;
   },
-  setMuted(m) { G.muted = m; if (this.bgm) this.bgm.gain.value = m ? 0 : 0.25; if (m) this.stopLoop(); },
+  setMuted(m) { G.muted = m; try { localStorage.setItem('sound.off', m ? '1' : '0'); } catch (e) { } if (this.bgm) this.bgm.gain.value = m ? 0 : 0.25; if (m) this.stopLoop(); },
 };
 function vibrate(ms = 15) { if (G.vib && navigator.vibrate) try { navigator.vibrate(ms); } catch (e) { } }
