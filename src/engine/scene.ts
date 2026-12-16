@@ -6,7 +6,6 @@ import { Assets, Container, MaskFilter, Matrix, NineSliceSprite, Point, RenderLa
 import { Physics, Spine } from '@esotericsoftware/spine-pixi-v8';
 import { isRef, num, refs, type CompData, type LevelData, type NodeData, type Ref, type SpriteMeta } from './types';
 import { FOAM_KEY } from './scratch';
-import { reskinReady, spinePages, spriteSrc } from './reskin';
 
 const BASE = import.meta.env.BASE_URL + 'data/';
 
@@ -151,13 +150,12 @@ export class Scene {
     // soap layers are filled with the original foam picture
     if (nodes.some((n) => n.comps.some((c) => c?.t === 'ScratchCardManager'))) spriteKeys.add(FOAM_KEY);
     const jobs: Promise<unknown>[] = [];
-    await reskinReady;
-    for (const k of spriteKeys) if (spriteMeta[k]) jobs.push(Assets.load({ alias: 's:' + k, src: spriteSrc(k) }));
+    for (const k of spriteKeys) if (spriteMeta[k]) jobs.push(Assets.load({ alias: 's:' + k, src: `${BASE}sprites/${k}.webp` }));
     for (const k of skeletons)
       jobs.push(
         Assets.load([
           { alias: 'k:' + k, src: `${BASE}spine/${k}.skel` },
-          { alias: 'a:' + k, src: `${BASE}spine/${k}.atlas`, data: spinePages(k) ? { images: spinePages(k) } : undefined },
+          { alias: 'a:' + k, src: `${BASE}spine/${k}.atlas` },
         ]),
       );
     let settled = 0;
